@@ -19,7 +19,7 @@
     <meta property="og:title" content="URL Decoder & Encoder - Decode Percent Encoded Strings">
     <meta property="og:description" content="Free online URL Decoder & Encoder tool. Decode percent-encoded URLs, query string parameters, or encode URLs accurately.">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Text Case Converter">
+    <meta property="og:site_name" content="The Converter Tool">
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
@@ -49,7 +49,7 @@
 
 <header class="site-header">
     <div class="container nav">
-        <a href="index.html" class="logo">Text<span>Case</span></a>
+        <a href="index.html" class="logo">The Converter <span>Tool</span></a>
         <nav>
             <a href="index.html">Case Converter</a>
             <a href="character-counter.html">Character Counter</a>
@@ -258,6 +258,55 @@
             </details>
         </div>
     </section>
+    <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Why do spaces in URLs sometimes appear as %20 and other times as a plus (+)?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Standard RFC 3986 URI percent-encoding represents a space as %20. However, when HTML forms submit data using the application/x-www-form-urlencoded media type, spaces are traditionally encoded as plus signs (+). Both formats are widely recognized by web servers."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What characters are considered \"reserved\" in URLs?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Under RFC 3986, reserved characters have special structural meanings in URLs. They include !, #, $, &, ', (, ), *, +, ,, /, :, ;, =, ?, @, [, and ]. When used as literal text data rather than delimiters, they must be percent-encoded."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can this tool decode malformed or partially encoded URLs?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. If a URL contains valid percent encodings, the tool translates them immediately. If an invalid percent sequence (such as a solitary % without two hexadecimal digits) is encountered, a clear visual alert informs you to check your input."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does this URL decoder handle international characters and emojis?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The decoder uses complete UTF-8 multi-byte decoding. International scripts (Cyrillic, Arabic, Chinese, Japanese), accented characters, and emojis (e.g., %F0%9F%9A%80 → 🚀) are decoded accurately."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is my URL data stored on your server?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. All decoding and encoding happens 100% locally in your browser using JavaScript. No URLs, query parameters, API keys, or private tokens are ever transmitted to or logged on our servers."
+            }
+        }
+    ]
+}
+    </script>
+
 
     <section class="tools-section">
         <div class="container">

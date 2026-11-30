@@ -766,3 +766,42 @@ nav a.active::after {
 
 
 
+
+/* SEO content tables - added Nov 2026 */
+.content-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 0 35px;
+    font-size: 15px;
+    display: block;
+    overflow-x: auto;
+}
+.content-section thead { display: table-header-group; }
+.content-section tbody { display: table-row-group; }
+.content-section tr { display: table-row; }
+.content-section th,
+.content-section td {
+    text-align: left;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    vertical-align: top;
+}
+.content-section th {
+    background: rgba(110, 231, 255, 0.1);
+    color: var(--text);
+    font-weight: 700;
+}
+.content-section td { color: var(--muted); }
+.content-section td:first-child { color: var(--text); font-weight: 600; white-space: nowrap; }
+.content-section ol,
+.content-section ul { color: var(--muted); margin: 0 0 35px; padding-left: 24px; }
+.content-section li { margin-bottom: 8px; }
+.content-section a { color: var(--accent); }
+.content-section h2 { margin-top: 40px; }
+.content-section h2:first-child { margin-top: 0; }
+@media (max-width: 650px) {
+    .logo { font-size: 19px; }
+    .content-section table { font-size: 14px; }
+    .content-section th,
+    .content-section td { padding: 10px 10px; }
+}

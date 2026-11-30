@@ -19,7 +19,7 @@
     <meta property="og:title" content="Base64 Decoder - Decode Base64 Strings Online">
     <meta property="og:description" content="Free online Base64 Decoder tool. Safely decode Base64 encoded strings back into readable UTF-8 text online with instant validation.">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Text Case Converter">
+    <meta property="og:site_name" content="The Converter Tool">
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
@@ -49,7 +49,7 @@
 
 <header class="site-header">
     <div class="container nav">
-        <a href="index.html" class="logo">Text<span>Case</span></a>
+        <a href="index.html" class="logo">The Converter <span>Tool</span></a>
         <nav>
             <a href="index.html">Case Converter</a>
             <a href="character-counter.html">Character Counter</a>
@@ -233,6 +233,55 @@
             </details>
         </div>
     </section>
+    <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "How does Base64 decoding work?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Base64 decoding translates groups of four 6-bit Base64 characters (24 bits total) back into three 8-bit bytes (ASCII or UTF-8 characters). Each character from the Base64 alphabet corresponds to a numerical value from 0 to 63, which is converted to binary and concatenated into original characters."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Why does Base64 text often end with equal signs (= or ==)?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The equal sign (=) is a padding indicator used in RFC 4648. Because Base64 operates on 24-bit blocks (3 bytes), strings that do not divide evenly by 3 bytes use = (for 2 remaining bytes) or == (for 1 remaining byte) to complete the 4-character block."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can this tool decode URL-Safe Base64 strings?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. URL-safe Base64 substitutes hyphen (-) for plus (+) and underscore (_) for forward slash (/) to avoid URL percent-encoding conflicts. This decoder automatically normalizes URL-safe characters and restores missing padding before decoding."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does this decoder handle special characters, non-English text, and emojis?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The decoder uses full UTF-8 byte reconstruction. This ensures accents (such as é, ñ, ç), Asian logograms, Cyrillic characters, and emojis (such as 🚀) decode accurately without garbled characters or question marks."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is my data uploaded or stored on any server?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. All decoding runs entirely client-side inside your browser using HTML5 and JavaScript. Your input text and decoded data are never transmitted to external servers or logged anywhere."
+            }
+        }
+    ]
+}
+    </script>
+
 
     <section class="tools-section">
         <div class="container">

@@ -19,7 +19,7 @@
     <meta property="og:title" content="Base64 Encoder - Encode Text to Base64 Online">
     <meta property="og:description" content="Free online Base64 Encoder tool. Safely convert UTF-8 text strings into standard or URL-safe Base64 encoding.">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Text Case Converter">
+    <meta property="og:site_name" content="The Converter Tool">
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
@@ -49,7 +49,7 @@
 
 <header class="site-header">
     <div class="container nav">
-        <a href="index.html" class="logo">Text<span>Case</span></a>
+        <a href="index.html" class="logo">The Converter <span>Tool</span></a>
         <nav>
             <a href="index.html">Case Converter</a>
             <a href="character-counter.html">Character Counter</a>
@@ -232,6 +232,55 @@
             </details>
         </div>
     </section>
+    <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "What is Base64 encoding used for?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Base64 is used to encode binary data or complex character sets into standard ASCII characters. This ensures the data can travel through systems that only support text—such as email headers, URLs, XML documents, and JSON payloads—without corruption or character loss."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is Base64 a form of encryption?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Base64 is an encoding format, not encryption. It provides zero confidentiality because anyone can instantly decode a Base64 string back to its original form without a password or key. Never rely on Base64 to secure sensitive data like passwords."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What is the difference between standard Base64 and URL-Safe Base64?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Standard Base64 uses + and /, which have reserved meanings in URL query strings and web addresses (where + represents a space). URL-Safe Base64 (RFC 4648 §5) replaces + with hyphen (-), / with underscore (_), and typically omits trailing padding (=) so strings can be safely placed in URLs without percent-encoding."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Why does Base64 output appear larger than the original text?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Base64 encoding increases data size by approximately 33%. Because 3 bytes (24 bits) are converted into 4 characters (32 bits), every 3 bytes of input produce 4 bytes of output."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does this tool support Unicode and emojis?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The tool encodes text using UTF-8 byte serialization before converting to Base64. This means foreign languages, accents, mathematical notation, and emojis are completely supported."
+            }
+        }
+    ]
+}
+    </script>
+
 
     <section class="tools-section">
         <div class="container">

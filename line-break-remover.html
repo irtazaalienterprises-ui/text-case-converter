@@ -21,7 +21,7 @@
     <meta property="og:description" content="Free online Line Break Remover tool. Remove unwanted newlines, replace line breaks with spaces or commas, and preserve paragraph structure.">
     <meta property="og:url" content="https://theconvertertool.com/line-break-remover.html">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Text Case Converter">
+    <meta property="og:site_name" content="The Converter Tool">
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
@@ -49,7 +49,7 @@
 
 <header class="site-header">
     <div class="container nav">
-        <a href="index.html" class="logo">Text<span>Case</span></a>
+        <a href="index.html" class="logo">The Converter <span>Tool</span></a>
         <nav>
             <a href="index.html">Case Converter</a>
             <a href="character-counter.html">Character Counter</a>
@@ -159,23 +159,53 @@
         </div>
     </section>
 
-    <section id="about" class="content-section">
+        <section id="about" class="content-section">
         <div class="container narrow">
-            <h2>What is a Line Break Remover?</h2>
+            <h2>What is a line break remover?</h2>
             <p>
-                A line break remover eliminates unwanted line returns, paragraph breaks, and hard wraps from text copied out of PDF files, emails, or terminal logs, converting fragments back into continuous paragraphs.
+                You copy a paragraph out of a PDF and it comes back broken — every line ends in the middle of a sentence, and the whole thing reads like a list instead of a paragraph. That is because PDFs put a hard break at the end of every printed line. A line break remover joins those lines back together, so the text flows the way it was meant to.
+            </p>
+            <p>
+                It does the same job for text copied from emails, chat windows, and terminal logs. Anything that was wrapped to fit a narrow column can be turned back into normal, continuous paragraphs in a couple of clicks.
             </p>
 
-            <h2>Why Use Line Break Remover?</h2>
-            <p>
-                - <strong>Fix PDF Copy-Pasting:</strong> PDFs often insert forced hard breaks at the end of every column line.<br>
-                - <strong>Custom Delimiters:</strong> Convert lists into comma-separated strings (`item1, item2, item3`).<br>
-                - <strong>Preserve Paragraphs:</strong> Removes single line breaks while keeping paragraph blocks intact.
-            </p>
+            <h2>How to use this line break remover</h2>
+            <p>It takes less than a minute:</p>
+            <ol>
+                <li><strong>Paste your text</strong> into the input box — a PDF paragraph, a copied email, a column of items, whatever you have.</li>
+                <li><strong>Pick what replaces each break.</strong> A single space is the usual choice. Comma and space turns a list into one line of comma-separated items.</li>
+                <li><strong>Leave “Preserve Paragraph Breaks” checked</strong> if you want the gaps between paragraphs to stay. Uncheck it and everything becomes one block.</li>
+                <li><strong>Copy or download</strong> the result. The stats underneath show how many lines you started with and how many are left.</li>
+            </ol>
+
+            <h2>What each replacement does</h2>
+            <table>
+                <thead>
+                    <tr><th>Replacement</th><th>What it does</th><th>Best for</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Single Space</td><td>Joins lines with one space</td><td>Fixing PDF paragraphs and wrapped text</td></tr>
+                    <tr><td>Comma &amp; Space (, )</td><td>Joins lines with “, ”</td><td>Turning a column list into “item1, item2, item3”</td></tr>
+                    <tr><td>No Space / Join</td><td>Glues lines together directly</td><td>Long links or code split across lines</td></tr>
+                    <tr><td>Custom Delimiter</td><td>Joins lines with whatever you type, like ; or |</td><td>Building data rows and pipe-separated lists</td></tr>
+                    <tr><td>Preserve Paragraphs</td><td>Keeps double line breaks, removes single ones</td><td>Keeping paragraphs apart while fixing the lines inside them</td></tr>
+                </tbody>
+            </table>
+
+            <h2>A quick example</h2>
+            <p>Text copied from a PDF often looks like this:</p>
+            <p><em>The quick brown fox<br>jumps over the lazy dog<br>and runs into the forest.</em></p>
+            <p>Run it through the tool with “Single Space” and you get one clean sentence: “The quick brown fox jumps over the lazy dog and runs into the forest.” A shopping list pasted the same way — apple, banana, orange, each on its own line — becomes “apple, banana, orange” with the comma option, ready to paste into a form or a spreadsheet cell.</p>
+
+            <h2>Who uses a line break remover?</h2>
+            <p>Students fixing quotes copied from journal PDFs. Writers cleaning up text pasted from an email or a chat. Anyone who has ever pasted a list into a form and watched it break. Developers use it too, for joining lines of data before feeding them into a script. If you copy text from one place to another more than once a week, this is one of those small tools you end up coming back to.</p>
+
+            <h2>Why use this line break remover?</h2>
+            <p>It is free, with no account and nothing to install. It runs entirely in your browser, so your text is never uploaded or saved anywhere. And it does the one thing it promises — no extra clutter, no sign-up wall, just clean text back in seconds.</p>
         </div>
     </section>
 
-    <section id="faq" class="faq-section">
+        <section id="faq" class="faq-section">
         <div class="container narrow">
             <h2>Frequently Asked Questions</h2>
 
@@ -186,10 +216,87 @@
 
             <details>
                 <summary>Can I convert a column list into a comma-separated list?</summary>
-                <p>Yes. Select the "Comma & Space" option, and every line in your list will be joined into a comma-separated sentence.</p>
+                <p>Yes. Select the "Comma &amp; Space" option, and every line in your list will be joined into a comma-separated sentence.</p>
+            </details>
+
+            <details>
+                <summary>Does it remove empty lines too?</summary>
+                <p>Yes, blank lines inside a paragraph are dropped when the lines are joined. The gap between two paragraphs only survives if "Preserve Paragraph Breaks" is checked — otherwise the whole thing becomes one block.</p>
+            </details>
+
+            <details>
+                <summary>What is the difference between "Single Space" and "Join"?</summary>
+                <p>"Single Space" puts one space where each break was, which is what you want for normal sentences. "Join" puts nothing at all, so "hello" and "world" become "helloworld". Only use Join for things that should have no gap, like a long link or a line of code that was split in two.</p>
+            </details>
+
+            <details>
+                <summary>Is my text uploaded or stored anywhere?</summary>
+                <p>No. Everything runs in your browser. Your text is never uploaded, stored, or shared. Close the page and it is gone.</p>
+            </details>
+
+            <details>
+                <summary>Does this work on mobile?</summary>
+                <p>Yes. It works on Android, iPhone, tablets, and computers. Just open the page, paste your text, and tap Remove Line Breaks.</p>
             </details>
         </div>
     </section>
+    <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "How do I preserve paragraph breaks while fixing line breaks?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ensure \"Preserve Paragraph Breaks\" is checked. This keeps double newlines while removing single line wraps within paragraphs."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can I convert a column list into a comma-separated list?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Select the \"Comma & Space\" option, and every line in your list will be joined into a comma-separated sentence."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does it remove empty lines too?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, blank lines inside a paragraph are dropped when the lines are joined. The gap between two paragraphs only survives if \"Preserve Paragraph Breaks\" is checked — otherwise the whole thing becomes one block."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What is the difference between \"Single Space\" and \"Join\"?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "\"Single Space\" puts one space where each break was, which is what you want for normal sentences. \"Join\" puts nothing at all, so \"hello\" and \"world\" become \"helloworld\". Only use Join for things that should have no gap, like a long link or a line of code that was split in two."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is my text uploaded or stored anywhere?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Everything runs in your browser. Your text is never uploaded, stored, or shared. Close the page and it is gone."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does this work on mobile?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. It works on Android, iPhone, tablets, and computers. Just open the page, paste your text, and tap Remove Line Breaks."
+            }
+        }
+    ]
+}
+    </script>
+
 
     <section class="tools-section">
         <div class="container">

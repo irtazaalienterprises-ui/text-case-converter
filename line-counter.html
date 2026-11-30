@@ -21,7 +21,7 @@
     <meta property="og:description" content="Free online Line Counter tool. Accurately count total lines, non-empty lines, empty lines, and add line numbers automatically.">
     <meta property="og:url" content="https://theconvertertool.com/line-counter.html">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Text Case Converter">
+    <meta property="og:site_name" content="The Converter Tool">
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
@@ -49,7 +49,7 @@
 
 <header class="site-header">
     <div class="container nav">
-        <a href="index.html" class="logo">Text<span>Case</span></a>
+        <a href="index.html" class="logo">The Converter <span>Tool</span></a>
         <nav>
             <a href="index.html">Case Converter</a>
             <a href="character-counter.html">Character Counter</a>
@@ -82,7 +82,7 @@
             <div class="badge">FREE ONLINE TEXT TOOL</div>
             <h1>Line <span>Counter</span></h1>
             <p class="hero-text">
-                Count total lines, non-empty lines, empty lines, and automatically format line numbers.
+                Count lines, spot the empty ones, and add line numbers in one click — free, instant, and private.
             </p>
 
             <section id="counter" class="converter-card">
@@ -143,17 +143,43 @@
 
     <section id="about" class="content-section">
         <div class="container narrow">
-            <h2>What is a Line Counter?</h2>
+            <h2>What is a line counter?</h2>
             <p>
-                A line counter counts newline breaks (`\n`) in a block of text, code, or list. It distinguishes between total lines, filled lines, and blank lines to help developers, writers, and data analysts verify line counts.
+                A line counter counts the lines in your text — every time you press Enter, that is a new line. It sounds simple, but it is one of those things you need more often than you expect. A list of names. A block of code. A poem. A set of addresses. How many lines are there, really? Paste it here and find out in a second.
+            </p>
+            <p>
+                This tool splits the count into total lines, non-empty lines, and empty lines. Because a list with 50 lines and 20 blanks is not really a 50-line list. It also shows total characters, total words, and average characters per line, so you get the full picture at a glance.
             </p>
 
-            <h2>Useful Features</h2>
-            <p>
-                - <strong>Total Lines:</strong> Counts every line separated by enter/return keys.<br>
-                - <strong>Non-Empty Lines:</strong> Counts lines containing actual text characters.<br>
-                - <strong>Line Numbering:</strong> Prepends numbers (1., 2., 3.) to each line automatically.
-            </p>
+            <h2>What does it count?</h2>
+            <table>
+                <thead>
+                    <tr><th>Count</th><th>What it means</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Total Lines</td><td>Every line, including blank ones</td></tr>
+                    <tr><td>Non-Empty Lines</td><td>Lines that actually have text in them</td></tr>
+                    <tr><td>Empty Lines</td><td>Blank lines, or lines with only spaces</td></tr>
+                    <tr><td>Avg Chars / Line</td><td>How long your lines are on average</td></tr>
+                    <tr><td>Total Words</td><td>Words across all lines</td></tr>
+                </tbody>
+            </table>
+
+            <h2>How to use this line counter</h2>
+            <p>It takes less than a minute:</p>
+            <ol>
+                <li><strong>Paste or type your text</strong> into the box above — a list, some code, a poem, anything.</li>
+                <li><strong>Check the counts live</strong> — total, non-empty, and empty lines update as you type.</li>
+                <li><strong>Use the quick actions</strong> — remove empty lines, or add line numbers (1., 2., 3.) with one click.</li>
+                <li><strong>Copy or download</strong> your text when you are done, or clear it and start again.</li>
+            </ol>
+            <p>Your text stays in your browser. It is not uploaded or saved anywhere.</p>
+
+            <h2>Who uses a line counter?</h2>
+            <p>Developers count lines of code. Writers count lines in a poem or a script. Data analysts check a list of entries before they import it. Teachers count lines in a student's work. Anyone with a long list that needs tidying up — remove the blanks, number the rest, and it is ready to use.</p>
+
+            <h2>Why use this line counter?</h2>
+            <p>It is free, with no account and nothing to install. It counts live, separates empty lines from real ones, and lets you number or clean up your list in one click. A small tool for a job that comes up again and again.</p>
         </div>
     </section>
 
@@ -162,16 +188,51 @@
             <h2>Frequently Asked Questions</h2>
 
             <details>
+                <summary>Is this line counter free?</summary>
+                <p>Yes, completely free. No account, no trial, no catch. Count as many lines as you like.</p>
+            </details>
+
+            <details>
                 <summary>How are empty lines calculated?</summary>
-                <p>Empty lines are lines that contain no text or only whitespace characters.</p>
+                <p>Empty lines are lines with no text in them, or only spaces. They are counted separately, so you can see how many of your lines are actually blank.</p>
             </details>
 
             <details>
                 <summary>Can I add or remove line numbers?</summary>
-                <p>Yes. Use the "Toggle Line Numbers" button to instantly number or un-number every line in your document.</p>
+                <p>Yes. Use the “Toggle Line Numbers” button to number every line (1., 2., 3.) — or remove the numbers again — in one click.</p>
+            </details>
+
+            <details>
+                <summary>Can I remove empty lines?</summary>
+                <p>Yes. The “Remove Empty Lines” button deletes all blank lines from your text, leaving only the lines with content.</p>
+            </details>
+
+            <details>
+                <summary>Is my text stored or sent anywhere?</summary>
+                <p>No. Everything runs in your browser. Your text is never uploaded, stored, or shared. Close the page and it is gone.</p>
+            </details>
+
+            <details>
+                <summary>Does this work on mobile?</summary>
+                <p>Yes. It works on Android, iPhone, tablets, and computers. Just open the page, paste your text, and check the count.</p>
             </details>
         </div>
     </section>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": "Is this line counter free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, completely free. No account, no trial, no catch. Count as many lines as you like."}},
+            {"@type": "Question", "name": "How are empty lines calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Empty lines are lines with no text in them, or only spaces. They are counted separately."}},
+            {"@type": "Question", "name": "Can I add or remove line numbers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Use the Toggle Line Numbers button to number every line, or remove the numbers again, in one click."}},
+            {"@type": "Question", "name": "Can I remove empty lines?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Remove Empty Lines button deletes all blank lines from your text, leaving only the lines with content."}},
+            {"@type": "Question", "name": "Is my text stored or sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser. Your text is never uploaded, stored, or shared. Close the page and it is gone."}},
+            {"@type": "Question", "name": "Does this work on mobile?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It works on Android, iPhone, tablets, and computers. Just open the page, paste your text, and check the count."}}
+        ]
+    }
+    </script>
 
     <section class="tools-section">
         <div class="container">

@@ -19,7 +19,7 @@
     <meta property="og:title" content="Word Frequency Counter - Analyze Word Occurrences Online">
     <meta property="og:description" content="Free online Word Frequency Counter tool. Analyze word occurrences, vocabulary density, top keywords, and filter stop words accurately.">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Text Case Converter">
+    <meta property="og:site_name" content="The Converter Tool">
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
@@ -49,7 +49,7 @@
 
 <header class="site-header">
     <div class="container nav">
-        <a href="index.html" class="logo">Text<span>Case</span></a>
+        <a href="index.html" class="logo">The Converter <span>Tool</span></a>
         <nav>
             <a href="index.html">Case Converter</a>
             <a href="character-counter.html">Character Counter</a>
@@ -253,6 +253,55 @@
             </details>
         </div>
     </section>
+    <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "How is keyword density calculated?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Keyword density is calculated by dividing the number of times a specific word appears by the total word count of the document, then multiplying by 100 to get a percentage: (Word Count / Total Words) × 100."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What is a healthy keyword density for SEO?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most SEO experts recommend a primary keyword density between 1% and 2.5%. Anything significantly above 3% risks triggering search engine spam algorithms for keyword stuffing, while under 0.5% may not adequately signal topical focus."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Why should I enable \"Ignore Stop Words\"?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Enabling \"Ignore Stop Words\" excludes common grammatical words (such as the, a, an, in, of, to, is, and). Without this filter, common conjunctions and prepositions dominate the top rankings, masking your actual subject matter keywords."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How does the \"Case Sensitive\" toggle affect results?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "When unchecked (default), words like \"Content\", \"content\", and \"CONTENT\" are grouped together as one word. When checked, each capitalization variation is counted as a distinct word entry."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is there a limit on how much text I can analyze?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. The word frequency analyzer runs efficiently in client-side JavaScript and can effortlessly analyze long essays, blog posts, transcripts, and articles containing tens of thousands of words."
+            }
+        }
+    ]
+}
+    </script>
+
 
     <section class="tools-section">
         <div class="container">

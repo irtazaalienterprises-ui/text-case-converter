@@ -19,7 +19,7 @@
     <meta property="og:title" content="HTML Entity Encoder & Decoder - Encode Special HTML Characters">
     <meta property="og:description" content="Free online HTML Entity Encoder & Decoder tool. Convert special HTML characters into Named, Decimal, or Hexadecimal HTML entities online.">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Text Case Converter">
+    <meta property="og:site_name" content="The Converter Tool">
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
@@ -49,7 +49,7 @@
 
 <header class="site-header">
     <div class="container nav">
-        <a href="index.html" class="logo">Text<span>Case</span></a>
+        <a href="index.html" class="logo">The Converter <span>Tool</span></a>
         <nav>
             <a href="index.html">Case Converter</a>
             <a href="character-counter.html">Character Counter</a>
@@ -271,6 +271,55 @@
             </details>
         </div>
     </section>
+    <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Which characters MUST be escaped in standard HTML?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The four essential characters that must always be escaped in HTML body text and attributes are: ampersand (& → &amp;), less-than (< → &lt;), greater-than (> → &gt;), and double quote in attributes (\" → &quot;)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What is the difference between named, decimal, and hexadecimal entities?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Named entities use mnemonic English words (like &lt;), making them easy for developers to recognize. Decimal (&#60;) and hexadecimal (&#x3C;) entities use the character's numerical Unicode code point, ensuring universal compatibility across XML, SVG, and legacy rendering engines."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does encoding HTML entities prevent Cross-Site Scripting (XSS)?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. By converting characters like <, >, and & into entity references, browsers treat user-supplied input as harmless text rather than executable markup or JavaScript."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Why does an unescaped ampersand (&) break HTML validators?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "In HTML syntax, the ampersand character (&) is reserved exclusively to start an entity reference. When a browser encounters an isolated & followed by plain text, it attempts to parse it as an entity, triggering parsing warnings and validator errors."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can this tool decode HTML entities back into regular characters?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Simply paste your entity-encoded HTML into the tool and click Decode Entities. All named, decimal, and hex entity codes are instantly converted back into readable characters."
+            }
+        }
+    ]
+}
+    </script>
+
 
     <section class="tools-section">
         <div class="container">

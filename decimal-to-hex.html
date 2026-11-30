@@ -19,7 +19,7 @@
     <meta property="og:title" content="Decimal to Hex Converter - Convert Base 10 to Hexadecimal Online">
     <meta property="og:description" content="Free online Decimal to Hexadecimal (Hex) Converter. Convert base-10 decimal numbers to hex with prefix, case, and padding controls.">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Text Case Converter">
+    <meta property="og:site_name" content="The Converter Tool">
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
@@ -49,7 +49,7 @@
 
 <header class="site-header">
     <div class="container nav">
-        <a href="index.html" class="logo">Text<span>Case</span></a>
+        <a href="index.html" class="logo">The Converter <span>Tool</span></a>
         <nav>
             <a href="index.html">Case Converter</a>
             <a href="character-counter.html">Character Counter</a>
@@ -177,26 +177,55 @@
         </div>
     </section>
 
-    <section id="about" class="content-section">
+        <section id="about" class="content-section">
         <div class="container narrow">
-            <h2>What is Decimal to Hexadecimal Conversion?</h2>
+            <h2>What is decimal to hexadecimal conversion?</h2>
             <p>
-                Decimal (Base-10) is the standard numbering system used by humans, consisting of digits 0 through 9. Hexadecimal (Base-16) uses 16 symbols: 0-9 and letters A through F (where A=10, B=11, C=12, D=13, E=14, F=15). Interested in how base-2 numbers represent characters in addition to numbers? Learn <a href="text-to-binary-article.html">how ASCII and binary encoding work</a> in our comprehensive guide.
+                We count in tens — decimal, base 10, digits 0 to 9. Computers count in sixteens — hexadecimal, base 16, digits 0 to 9 plus the letters A to F, where A is 10, B is 11, C is 12, D is 13, E is 14, and F is 15. Converting between the two is something programmers do all the time, and doing it by hand gets slow fast, especially with big numbers.
+            </p>
+            <p>
+                Hex turns up everywhere once you start looking: colours on the web (<code>#FF5733</code> is just three hex numbers for red, green, and blue), memory addresses, error codes, and character codes — the letter A is decimal 65, which is hex 0x41. Learn <a href="text-to-binary-article.html">how ASCII and binary encoding work</a> in our comprehensive guide if you want the full picture.
             </p>
 
-            <h2>Decimal to Hex Conversion Table</h2>
-            <p>
-                - Decimal <strong>0</strong> = Hex <code>0x00</code><br>
-                - Decimal <strong>10</strong> = Hex <code>0x0A</code><br>
-                - Decimal <strong>15</strong> = Hex <code>0x0F</code><br>
-                - Decimal <strong>255</strong> = Hex <code>0xFF</code> (8-bit max)<br>
-                - Decimal <strong>65,535</strong> = Hex <code>0xFFFF</code> (16-bit max)<br>
-                - Decimal <strong>16,777,215</strong> = Hex <code>0xFFFFFF</code> (24-bit RGB max)
-            </p>
+            <h2>How to use this decimal to hex converter</h2>
+            <p>It converts as you type:</p>
+            <ol>
+                <li><strong>Type a decimal number</strong> — or paste several, separated by spaces, commas, or line breaks, and each one is converted on its own line.</li>
+                <li><strong>Pick a prefix</strong> — 0x, #, or none — and upper or lowercase letters.</li>
+                <li><strong>Set the padding</strong> if you need a fixed width: 8-bit pads to two digits, 16-bit to four, 32-bit to eight.</li>
+                <li><strong>Copy the result.</strong> The stats also show the binary form and the byte count for the first number.</li>
+            </ol>
+
+            <h2>Decimal to hex conversion table</h2>
+            <table>
+                <thead>
+                    <tr><th>Decimal</th><th>Hex</th><th>Where you see it</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>0</td><td>0x00</td><td>Zero, in any system</td></tr>
+                    <tr><td>10</td><td>0x0A</td><td>A single hex digit rolling over</td></tr>
+                    <tr><td>15</td><td>0x0F</td><td>The biggest single hex digit</td></tr>
+                    <tr><td>65</td><td>0x41</td><td>The letter “A” in ASCII</td></tr>
+                    <tr><td>255</td><td>0xFF</td><td>8-bit maximum — full white in RGB</td></tr>
+                    <tr><td>1024</td><td>0x400</td><td>One kilobyte</td></tr>
+                    <tr><td>65535</td><td>0xFFFF</td><td>16-bit maximum</td></tr>
+                    <tr><td>16777215</td><td>0xFFFFFF</td><td>24-bit RGB maximum — white as #FFFFFF</td></tr>
+                    <tr><td>3735928559</td><td>0xDEADBEEF</td><td>The classic test value programmers use to spot memory errors</td></tr>
+                </tbody>
+            </table>
+
+            <h2>Where hex turns up in real life</h2>
+            <p>Web designers read colours in hex every day — #FF0000 is red, #00FF00 is green, #0000FF is blue. Developers read memory addresses and debug values in hex because two hex digits fit neatly into one byte. Students meet it in computer science classes, usually right after binary. And if you have ever wondered why a colour picker shows letters mixed in with numbers, now you know: those letters are just the numbers 10 to 15.</p>
+
+            <h2>Who uses a decimal to hex converter?</h2>
+            <p>Developers converting values while debugging. Designers working out colour codes. Students learning number systems for an exam. Anyone who has copied a long decimal number out of a log file and needed its hex form without reaching for a calculator.</p>
+
+            <h2>Why use this decimal to hex converter?</h2>
+            <p>It is free, with no account and nothing to install. It converts whole batches at once, handles very large numbers, and shows the binary form too. Everything runs in your browser, so your numbers are never uploaded or saved.</p>
         </div>
     </section>
 
-    <section id="faq" class="faq-section">
+        <section id="faq" class="faq-section">
         <div class="container narrow">
             <h2>Frequently Asked Questions</h2>
 
@@ -214,8 +243,80 @@
                 <summary>How does this tool handle invalid input?</summary>
                 <p>If non-digit characters or negative values are entered, an alert warning appears instantly to help you correct your input.</p>
             </details>
+
+            <details>
+                <summary>What does the padding option do?</summary>
+                <p>Padding adds leading zeros so the result is always the same length. With 8-bit padding, 15 becomes 0x0F instead of 0xF. With 16-bit padding it becomes 0x000F, and with 32-bit padding, 0x0000000F.</p>
+            </details>
+
+            <details>
+                <summary>Does it work with very large numbers?</summary>
+                <p>Yes. The converter handles numbers far beyond the usual 32-bit limit. Try 3735928559 and you will get 0xDEADBEEF — the classic test value programmers use.</p>
+            </details>
+
+            <details>
+                <summary>Can I convert negative numbers?</summary>
+                <p>No, this tool only converts whole, non-negative numbers. A minus sign or any non-digit character triggers an alert so you can fix the input.</p>
+            </details>
         </div>
     </section>
+    <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Why do hex numbers start with \"0x\"?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The \"0x\" prefix is a programming convention (used in C, C++, Java, JavaScript, Python) to notify compilers and interpreters that the following digits represent hexadecimal numbers rather than decimal."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can I convert multiple decimal numbers at once?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Enter numbers separated by spaces, commas, or line breaks, and the converter will format each number on a new line."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How does this tool handle invalid input?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "If non-digit characters or negative values are entered, an alert warning appears instantly to help you correct your input."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What does the padding option do?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Padding adds leading zeros so the result is always the same length. With 8-bit padding, 15 becomes 0x0F instead of 0xF. With 16-bit padding it becomes 0x000F, and with 32-bit padding, 0x0000000F."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does it work with very large numbers?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The converter handles numbers far beyond the usual 32-bit limit. Try 3735928559 and you will get 0xDEADBEEF — the classic test value programmers use."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can I convert negative numbers?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No, this tool only converts whole, non-negative numbers. A minus sign or any non-digit character triggers an alert so you can fix the input."
+            }
+        }
+    ]
+}
+    </script>
+
 
     <section class="tools-section">
         <div class="container">
