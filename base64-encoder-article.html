@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn what Base64 encoding is, why it exists, when to use it, and how to encode and decode text safely with a free online Base64 encoder and decoder.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Base64 Encoder Guide: What Base64 Is & How to Encode and Decode | The Converter Tool">
+    <meta property="og:description" content="Learn what Base64 encoding is, why it exists, when to use it, and how to encode and decode text safely with a free online Base64 encoder and decoder.">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="The Converter Tool">
+    <meta property="og:url" content="https://theconvertertool.com/base64-encoder-article.html">
+    <meta property="og:image" content="https://theconvertertool.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://theconvertertool.com/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Base64 Encoder Guide: What Base64 Is & How to Encode and Decode | The Converter Tool">
+    <meta name="twitter:description" content="Learn what Base64 encoding is, why it exists, when to use it, and how to encode and decode text safely with a free online Base64 encoder and decoder.">
+    <link rel="canonical" href="https://theconvertertool.com/base64-encoder-article.html">
+    <title>Base64 Encoder Guide: What Base64 Is & How to Encode and Decode | The Converter Tool</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Article JSON-LD Schema -->
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Base64 Encoder Guide: What Base64 Is & How to Encode and Decode | The Converter Tool",
+    "description": "Learn what Base64 encoding is, why it exists, when to use it, and how to encode and decode text safely with a free online Base64 encoder and decoder.",
+    "url": "https://theconvertertool.com/base64-encoder-article.html",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "author": {
+        "@type": "Organization",
+        "name": "The Converter Tool",
+        "url": "https://theconvertertool.com/"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "The Converter Tool",
+        "url": "https://theconvertertool.com/",
+        "logo": "https://theconvertertool.com/favicon.ico"
+    },
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://theconvertertool.com/base64-encoder-article.html"
+    }
+}
+    </script>
+
+    <!-- FAQ JSON-LD Schema -->
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "What is Base64 encoding used for?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Base64 is used to send binary data through text-only systems. Common uses include email attachments, images embedded in web pages as data URIs, binary data in JSON APIs, and authentication tokens. It rewrites data using 64 safe characters so nothing gets damaged in transit."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is Base64 the same as encryption?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Base64 is encoding, not encryption. It changes how data looks, but anyone can decode it in seconds without a key. Never use Base64 to protect a password or a secret. Real security needs encryption, not encoding."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Why does Base64 output end with = signs?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The = signs are padding. Base64 converts three bytes into four characters, so when the input does not divide evenly into groups of three bytes, padding is added to make the output a multiple of four characters. One missing byte adds one = sign, and two missing bytes add ==."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How much bigger does Base64 make my data?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Base64 output is about 33 percent larger than the input, because three bytes become four characters. A 3 MB file becomes about 4 MB in Base64. For large files it is usually better to send the binary data directly."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is the Base64 encoder free to use?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, our Base64 Encoder and Base64 Decoder are completely free. There is no account, no signup and no limit. Your text is processed in your own browser and is never uploaded or stored."
+            }
+        }
+    ]
+}
+    </script>
+    <style>
+/* Editorial Knowledge Base Styling */
+body { line-height: 1.7; }
+.hero { padding: 38px 0 28px !important; text-align: center; }
+.hero .badge {
+    display: inline-block;
+    padding: 6px 14px;
+    background: rgba(101, 217, 242, 0.12);
+    border: 1px solid rgba(101, 217, 242, 0.35);
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: var(--accent, #65d9f2);
+    margin-bottom: 14px;
+}
+.hero h1 {
+    font-size: clamp(2rem, 4.2vw, 2.75rem) !important;
+    line-height: 1.2 !important;
+    margin: 0 auto 14px !important;
+    letter-spacing: -0.025em;
+    max-width: 920px;
+}
+.hero .hero-subtitle {
+    max-width: 780px;
+    margin: 0 auto !important;
+    font-size: 1.08rem;
+    line-height: 1.6;
+    color: var(--text-muted, #94a3b8);
+}
+.content-section { padding: 28px 0 52px !important; }
+.content-section .container.narrow { max-width: 880px !important; }
+.content-section h2 {
+    font-size: clamp(1.35rem, 2.5vw, 1.7rem) !important;
+    line-height: 1.3 !important;
+    margin: 40px 0 16px !important;
+    letter-spacing: -0.015em;
+    color: var(--heading, #f8fafc);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-bottom: 8px;
+}
+.content-section h2:first-of-type { margin-top: 0 !important; }
+.content-section h3 {
+    font-size: 1.22rem !important;
+    margin: 24px 0 10px !important;
+    color: var(--accent, #65d9f2);
+}
+.content-section p { margin: 0 0 14px !important; line-height: 1.75 !important; }
+.content-section ol, .content-section ul { margin: 10px 0 20px !important; padding-left: 1.5rem !important; }
+.content-section li { margin-bottom: 8px !important; line-height: 1.65 !important; }
+
+/* Call-to-Action (CTA) Box */
+.cta-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: linear-gradient(135deg, rgba(101, 217, 242, 0.12) 0%, rgba(30, 41, 59, 0.7) 100%);
+    border: 1px solid rgba(101, 217, 242, 0.35);
+    border-radius: 12px;
+    padding: 22px 26px;
+    margin: 28px 0 34px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+.cta-content { display: flex; align-items: flex-start; gap: 16px; flex: 1; }
+.cta-icon { font-size: 2.2rem; line-height: 1; }
+.cta-text .cta-title { margin: 0 0 6px !important; font-size: 1.25rem !important; font-weight: 700; color: #fff !important; }
+.cta-text p { margin: 0 !important; font-size: 0.95rem; line-height: 1.5 !important; color: var(--text-muted, #94a3b8); }
+.cta-button {
+    display: inline-block;
+    white-space: nowrap;
+    padding: 12px 22px;
+    background: var(--accent, #65d9f2);
+    color: #0b1120 !important;
+    font-weight: 700;
+    font-size: 0.98rem;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(101, 217, 242, 0.35);
+}
+@media (max-width: 680px) {
+    .cta-banner { flex-direction: column; align-items: stretch; text-align: left; padding: 18px; }
+    .cta-button { text-align: center; width: 100%; box-sizing: border-box; }
+}
+
+/* Data Tables */
+.table-wrapper { overflow-x: auto; margin: 18px 0 28px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, 0.1); }
+.content-section table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.95rem; }
+.content-section th { background: rgba(255, 255, 255, 0.05); color: #fff; font-weight: 700; padding: 12px 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+.content-section td { padding: 12px 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+.content-section tr:last-child td { border-bottom: none; }
+.content-section tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.02); }
+
+/* Empirical Test Case Card */
+.test-card {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-left: 4px solid var(--accent, #65d9f2);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 16px 0 22px;
+}
+.test-card h3 { margin: 0 0 8px; font-size: 1.08rem; color: #fff; }
+.test-card code { background: rgba(0, 0, 0, 0.3); padding: 3px 6px; border-radius: 4px; font-size: 0.92rem; color: #65d9f2; }
+.test-stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-top: 10px; }
+.test-stat-item { background: rgba(0,0,0,0.2); padding: 8px 10px; border-radius: 6px; text-align: center; }
+.test-stat-item strong { display: block; font-size: 1.15rem; color: #fff; }
+.test-stat-item span { font-size: 0.78rem; color: var(--text-muted, #94a3b8); }
+
+/* Step-by-Step Card */
+.steps-card {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 22px 26px;
+    margin: 18px 0 28px;
+}
+.steps-card ol { margin: 0; padding-left: 1.4rem; }
+.steps-card li { margin-bottom: 14px; }
+.steps-card li:last-child { margin-bottom: 0; }
+
+/* FAQ Accordions */
+.content-section details { padding: 14px 18px; margin: 10px 0; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 9px; background: rgba(255, 255, 255, 0.02); }
+.content-section summary { cursor: pointer; font-weight: 650; font-size: 1.05rem; color: #fff; }
+.content-section details p { margin: 12px 0 0 !important; color: var(--text-muted, #94a3b8); }
+
+/* Comparison preview */
+.comparison-layout { display: flex; flex-direction: column; align-items: center; gap: 14px; margin: 22px auto 32px; max-width: 780px; }
+.comparison-layout .article-example-image { width: 100%; margin: 0 !important; display: flex; justify-content: center; }
+.comparison-layout .comparison-shot { display: block; width: 100%; max-width: 720px; height: auto; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.2); }
+.versus-divider { display: flex; align-items: center; justify-content: center; gap: 14px; width: 100%; color: var(--accent, #65d9f2); font-size: 13px; font-weight: 900; letter-spacing: 2px; }
+.versus-divider::before, .versus-divider::after { content: ""; height: 1px; flex: 1; max-width: 180px; background: linear-gradient(90deg, transparent, rgba(101,217,242,0.5), transparent); }
+
+.tools-grid { gap: 14px !important; margin-top: 14px; }
+    </style>
+</head>
+<body>
+<header class="site-header">
+    <div class="container nav">
+        <a href="index.html" class="logo">Text<span>Case</span></a>
+        <nav>
+            <a href="index.html">Case Converter</a>
+            <a href="character-counter.html">Character Counter</a>
+            <a href="word-counter.html">Word Counter</a>
+            <a href="sentence-counter.html">Sentence Counter</a>
+            <a href="reading-time-calculator.html">Reading Time</a>
+            <a href="decimal-to-hex.html">Decimal to Hex</a>
+            <a href="text-to-binary.html">Text to Binary</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+<section class="hero">
+    <div class="container">
+        <span class="badge">GUIDE &amp; TUTORIAL</span>
+        <h1>Base64 Encoder Guide: What Base64 Is and How to Use It</h1>
+        <p class="hero-subtitle">
+            A practical guide to Base64: what it is, why computers need it, how encoding works step by step, and when to use it (and when not to). Try the free encoder and decoder right now.
+        </p>
+    </div>
+</section>
+
+<section class="content-section">
+    <div class="container narrow">
+
+
+        <!-- Top Call to Action -->
+        <aside class="cta-banner" role="region" aria-label="Tool Link">
+            <div class="cta-content">
+                <div class="cta-icon" aria-hidden="true">B64</div>
+                <div class="cta-text">
+                    <div class="cta-title">Need to encode or decode Base64 right now?</div>
+                    <p>Use our free, private online tools to convert text to Base64 or decode Base64 back to readable text in seconds.</p>
+                </div>
+            </div>
+            <a href="base64-encoder.html" class="cta-button">Open Base64 Encoder &rarr;</a>
+        </aside>
+
+        <h2>What Is Base64?</h2>
+        <p>Base64 is a way of turning any data into plain text made of 64 safe characters: the letters A to Z, a to z, the digits 0 to 9, and the two symbols + and /. It was designed for a simple problem. Much of the internet only handles text safely, but computers also need to send things that are not text, like images, files and encrypted data. Base64 bridges that gap by rewriting binary data as ordinary letters and numbers that can travel through email, web pages and APIs without getting damaged.</p>
+        <p>You have probably seen Base64 without knowing it. It shows up in email attachments, in the long strings inside web tokens, in images embedded directly into web pages, and in configuration files. A typical Base64 string looks like this: <code>SGVsbG8gV29ybGQh</code>. That is the word "Hello World!" written in Base64. It looks meaningless to a person, but any computer can turn it back into the original text in an instant.</p>
+        <p>One thing to understand early: Base64 is encoding, not encryption. Anyone who sees a Base64 string can decode it. It hides nothing. It exists to make data transport-safe, not secret.</p>
+
+        <h2>How Does Base64 Encoding Work?</h2>
+        <p>Base64 works by regrouping the bits of your data. Normal text is stored as bytes, and each byte is 8 bits. Base64 takes three bytes at a time (24 bits) and splits them into four groups of 6 bits. Each 6-bit group is a number from 0 to 63, and each number maps to one character in the 64-character alphabet. That is why three bytes of input always become four characters of output.</p>
+        <p>When the input does not divide evenly into groups of three bytes, the encoder adds padding with the <code>=</code> sign. One missing byte gets one <code>=</code>, and two missing bytes get <code>==</code>. That padding tells the decoder exactly how many bytes were in the original data.</p>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr><th>Text</th><th>Base64</th><th>Why</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>M</td><td>TQ==</td><td>1 byte, two padding signs</td></tr>
+                    <tr><td>Ma</td><td>TWE=</td><td>2 bytes, one padding sign</td></tr>
+                    <tr><td>Man</td><td>TWFu</td><td>3 bytes, no padding needed</td></tr>
+                    <tr><td>Hi</td><td>SGk=</td><td>2 bytes, one padding sign</td></tr>
+                    <tr><td>Hello</td><td>SGVsbG8=</td><td>5 bytes, one padding sign</td></tr>
+                    <tr><td>Hello World!</td><td>SGVsbG8gV29ybGQh</td><td>12 bytes, no padding needed</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p>Notice that the output is always a multiple of four characters long. That is a useful check: if a Base64 string is not a multiple of four characters, something is wrong with it. Also notice the size cost. Because three bytes become four characters, Base64 output is about 33 percent larger than the input. That is the price of making data text-safe.</p>
+
+        <h2>Why Does Base64 Exist?</h2>
+        <p>Base64 was created for email. Early email systems only handled plain ASCII text, and they would corrupt or reject binary data like images and files. The MIME standard solved this by encoding attachments in Base64, so a photo could travel inside an ordinary text email and arrive intact. That is still how email attachments work today.</p>
+        <p>Since then, Base64 has found many more jobs:</p>
+        <ul>
+            <li><strong>Data URIs:</strong> small images can be embedded directly into HTML or CSS as a Base64 string, so a web page loads without a separate image request.</li>
+            <li><strong>APIs and JSON:</strong> JSON only handles text, so binary data sent through an API is usually Base64 encoded first.</li>
+            <li><strong>Authentication tokens:</strong> web tokens such as JWTs carry Base64 encoded data in their structure, so they can travel safely in HTTP headers.</li>
+            <li><strong>Configuration files:</strong> keys, certificates and binary settings are often stored as Base64 text inside config files.</li>
+            <li><strong>Embedding files in code:</strong> developers sometimes store a small file as a Base64 string inside source code, so the file travels with the program.</li>
+        </ul>
+        <p>In every case the idea is the same. The data itself does not change. It is just rewritten in an alphabet that every text system can carry without damage.</p>
+
+        <h2>Base64 vs Hex vs URL Encoding</h2>
+        <p>Base64 is not the only way to make data text-safe. Hex encoding and URL encoding do similar jobs, and it helps to know which one fits your situation.</p>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr><th>Encoding</th><th>Alphabet</th><th>Size growth</th><th>Best for</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Base64</td><td>A-Z, a-z, 0-9, +, /</td><td>About 33%</td><td>Email, APIs, data URIs, tokens</td></tr>
+                    <tr><td>Hex</td><td>0-9, a-f</td><td>100% (doubles)</td><td>Hashes, colours, debugging bytes</td></tr>
+                    <tr><td>URL encoding</td><td>Letters, digits, %XX</td><td>Varies</td><td>Query strings and web addresses</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p>Base64 is the most compact of the three for general data, which is why it is the default for email and APIs. Hex is easier for humans to read byte by byte, which is why hashes and colour codes use it. URL encoding only escapes the characters that are unsafe in a web address, and leaves ordinary letters alone. If your Base64 string needs to live inside a URL, use the URL-safe variant, which replaces + with - and / with _. You can convert between text formats with our <a href="url-decoder.html">URL Decoder</a> and our <a href="text-to-binary.html">Text to Binary Converter</a> when you need to see the raw bits.</p>
+
+        <h2>When NOT to Use Base64</h2>
+        <p>Base64 is a handy tool, but it is the wrong tool in a few common situations:</p>
+        <ul>
+            <li><strong>To hide a password or a secret:</strong> Base64 is not encryption. Anyone can decode it in seconds. Never encode a password and call it secure. Real security needs real encryption.</li>
+            <li><strong>For large files:</strong> the 33 percent size increase adds up fast. A 10 MB file becomes about 13.3 MB in Base64. For large files, send the binary data directly.</li>
+            <li><strong>For text that is already safe:</strong> plain English text does not need encoding. Encoding it only makes it unreadable to humans for no benefit.</li>
+            <li><strong>For database storage of binary data:</strong> most databases have proper binary columns. Storing Base64 text in a database wastes space and slows queries down.</li>
+        </ul>
+        <p>The rule is simple. Use Base64 when a text-only system has to carry binary data. For anything else, use the right tool for the job.</p>
+
+        <h2>How to Use the Free Base64 Encoder and Decoder</h2>
+        <p>Encoding and decoding takes seconds:</p>
+        <div class="steps-card">
+            <ol>
+                <li><strong>To encode:</strong> open the <a href="base64-encoder.html">Base64 Encoder</a>, paste or type your text, and the encoded result appears instantly. Copy it or download it as a text file.</li>
+                <li><strong>To decode:</strong> open the <a href="base64-decoder.html">Base64 Decoder</a>, paste the Base64 string, and the original text appears right away. Invalid input shows a clear error so you know the string is incomplete or damaged.</li>
+                <li><strong>Check the result:</strong> compare a short sample by hand if the data matters. A missing padding sign or a single wrong character will break the decode.</li>
+                <li><strong>Keep it private:</strong> everything runs in your browser. Your text is never uploaded to a server, which matters when you are working with tokens or config data.</li>
+            </ol>
+        </div>
+
+        <h2>URL-Safe Base64</h2>
+        <p>Standard Base64 uses + and /, and both of those characters have special meanings inside a web address. The + sign can be read as a space, and the / sign marks a path separator. That is why a URL-safe version of Base64 exists. It replaces + with a hyphen (-) and / with an underscore (_), and usually drops the padding signs. Web tokens and signed URLs use this variant. If you are pasting a Base64 string into a URL and it keeps breaking, switch to the URL-safe alphabet and the problem usually goes away.</p>
+
+        <h2>Conclusion</h2>
+        <p>Base64 is one of those quiet pieces of the internet that does a lot of work without anyone noticing. It lets binary data travel through text-only systems, from email attachments to API tokens, and it does it with a simple idea: rewrite the data in 64 safe characters. Remember that it is encoding, not encryption, watch out for the size increase on large files, and use the URL-safe variant when your string has to live in a web address. Try it yourself with our <a href="base64-encoder.html">free Base64 Encoder</a> and <a href="base64-decoder.html">Base64 Decoder</a>, and explore the rest of our free conversion tools while you are here.</p>
+
+        <!-- Bottom Call to Action -->
+        <aside class="cta-banner" role="region" aria-label="Tool Link">
+            <div class="cta-content">
+                <div class="cta-icon" aria-hidden="true">B64</div>
+                <div class="cta-text">
+                    <div class="cta-title">Ready to encode or decode Base64?</div>
+                    <p>Try the official Base64 Encoder and Decoder now, 100% free, browser-local, and privacy-protected.</p>
+                </div>
+            </div>
+            <a href="base64-encoder.html" class="cta-button">Launch Base64 Encoder &rarr;</a>
+        </aside>
+
+
+        <h2>Frequently Asked Questions</h2>
+        <details>
+            <summary>What is Base64 encoding used for?</summary>
+            <p>Base64 is used to send binary data through text-only systems. Common uses include email attachments, images embedded in web pages as data URIs, binary data in JSON APIs, and authentication tokens. It rewrites data using 64 safe characters so nothing gets damaged in transit.</p>
+        </details>
+        <details>
+            <summary>Is Base64 the same as encryption?</summary>
+            <p>No. Base64 is encoding, not encryption. It changes how data looks, but anyone can decode it in seconds without a key. Never use Base64 to protect a password or a secret. Real security needs encryption, not encoding.</p>
+        </details>
+        <details>
+            <summary>Why does Base64 output end with = signs?</summary>
+            <p>The = signs are padding. Base64 converts three bytes into four characters, so when the input does not divide evenly into groups of three bytes, padding is added to make the output a multiple of four characters. One missing byte adds one = sign, and two missing bytes add ==.</p>
+        </details>
+        <details>
+            <summary>How much bigger does Base64 make my data?</summary>
+            <p>Base64 output is about 33 percent larger than the input, because three bytes become four characters. A 3 MB file becomes about 4 MB in Base64. For large files it is usually better to send the binary data directly.</p>
+        </details>
+        <details>
+            <summary>Is the Base64 encoder free to use?</summary>
+            <p>Yes, our Base64 Encoder and Base64 Decoder are completely free. There is no account, no signup and no limit. Your text is processed in your own browser and is never uploaded or stored.</p>
+        </details>
+
+        <h2>Explore Related Text Tools</h2>
+        <div class="tools-grid">
+            <a href="base64-encoder.html" class="tool-card-item"><div><h3>Base64 Encoder</h3><p>Encode text into standard or URL-safe Base64 format.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="base64-decoder.html" class="tool-card-item"><div><h3>Base64 Decoder</h3><p>Decode Base64 strings back to readable text.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="url-decoder.html" class="tool-card-item"><div><h3>URL Decoder</h3><p>Decode URL-encoded strings and query parameters.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="html-entity-encoder.html" class="tool-card-item"><div><h3>HTML Entity Encoder</h3><p>Encode special characters into HTML entities.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="text-to-binary.html" class="tool-card-item"><div><h3>Text to Binary Converter</h3><p>Convert text into 8-bit binary code.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="decimal-to-hex.html" class="tool-card-item"><div><h3>Decimal to Hex Converter</h3><p>Convert decimal numbers to hexadecimal.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+        </div>
+
+    </div>
+</section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 theconvertertool.com. All rights reserved.</p>
+        <p class="footer-links" style="margin-top: 8px; font-size: 0.88rem;">
+            <a href="about.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">About</a> |
+            <a href="contact.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">Contact</a> |
+            <a href="privacy-policy.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">Privacy Policy</a> |
+            <a href="terms.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">Terms of Use</a>
+        </p>
+    </div>
+</footer>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SXGC2PG51C"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag("js", new Date());
+gtag("config", "G-SXGC2PG51C");
+</script>
+<script src="js/common.js" defer></script>
+</body>
+</html>
