@@ -95,3 +95,71 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     });
 });
+
+// Cookie consent banner
+// Shows a small bottom bar until the visitor accepts or declines.
+// The choice is stored in localStorage so the banner stays hidden on later visits.
+(function () {
+    var CHOICE_KEY = "tct-cookie-choice";
+
+    function getChoice() {
+        try {
+            return window.localStorage.getItem(CHOICE_KEY);
+        } catch (err) {
+            return null;
+        }
+    }
+
+    function saveChoice(choice) {
+        try {
+            window.localStorage.setItem(CHOICE_KEY, choice);
+        } catch (err) {
+            // Storage unavailable (for example private mode): the banner simply shows again next visit.
+        }
+    }
+
+    function showBanner() {
+        if (getChoice()) {
+            return;
+        }
+
+        var style = document.createElement("style");
+        style.textContent = [
+            "#cookie-banner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000; background: #07111f; color: #f5f7fb; border-top: 1px solid rgba(110, 231, 255, 0.35); padding: 14px 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; font-size: 14px; line-height: 1.5; box-shadow: 0 -4px 24px rgba(0, 0, 0, 0.35); }",
+            "#cookie-banner p { margin: 0; flex: 1 1 260px; }",
+            "#cookie-banner a { color: #6ee7ff; }",
+            "#cookie-banner .cookie-banner-buttons { display: flex; gap: 10px; flex: 0 0 auto; }",
+            "#cookie-banner .cookie-btn { cursor: pointer; border-radius: 8px; padding: 8px 18px; font-size: 14px; font-weight: 600; }",
+            "#cookie-banner .cookie-accept { background: #6ee7ff; color: #06101d; border: 1px solid #6ee7ff; }",
+            "#cookie-banner .cookie-decline { background: transparent; color: #f5f7fb; border: 1px solid #9eabc0; }",
+            "@media (max-width: 650px) { #cookie-banner { padding: 12px 14px; } #cookie-banner .cookie-banner-buttons { flex: 1 1 100%; } #cookie-banner .cookie-btn { flex: 1; } }"
+        ].join("\n");
+        document.head.appendChild(style);
+
+        var banner = document.createElement("div");
+        banner.id = "cookie-banner";
+        banner.setAttribute("role", "dialog");
+        banner.setAttribute("aria-label", "Cookie consent");
+        banner.innerHTML = "<p>We use cookies to understand how visitors use this site and improve it. You can read more in our <a href=\"privacy-policy.html\">Privacy policy</a>.</p>" +
+            "<div class=\"cookie-banner-buttons\">" +
+            "<button type=\"button\" class=\"cookie-btn cookie-accept\">Accept</button>" +
+            "<button type=\"button\" class=\"cookie-btn cookie-decline\">Decline</button>" +
+            "</div>";
+        document.body.appendChild(banner);
+
+        banner.querySelector(".cookie-accept").addEventListener("click", function () {
+            saveChoice("accepted");
+            banner.remove();
+        });
+        banner.querySelector(".cookie-decline").addEventListener("click", function () {
+            saveChoice("declined");
+            banner.remove();
+        });
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", showBanner);
+    } else {
+        showBanner();
+    }
+})();
