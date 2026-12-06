@@ -282,6 +282,10 @@ body { line-height: 1.7; }
             <a href="base64-encoder.html" class="cta-button">Open Base64 Encoder &rarr;</a>
         </aside>
 
+        <div class="comparison-layout">
+            <figure class="article-example-image"><img class="comparison-shot" src="images/base64-encoder.webp" alt="Base64 Encoder tool converting sample text into Base64"></figure>
+        </div>
+
         <h2>What Is Base64?</h2>
         <p>Base64 is a way of turning any data into plain text made of 64 safe characters: the letters A to Z, a to z, the digits 0 to 9, and the two symbols + and /. It was designed for a simple problem. Much of the internet only handles text safely, but computers also need to send things that are not text, like images, files and encrypted data. Base64 bridges that gap by rewriting binary data as ordinary letters and numbers that can travel through email, web pages and APIs without getting damaged.</p>
         <p>You have probably seen Base64 without knowing it. It shows up in email attachments, in the long strings inside web tokens, in images embedded directly into web pages, and in configuration files. A typical Base64 string looks like this: <code>SGVsbG8gV29ybGQh</code>. That is the word "Hello World!" written in Base64. It looks meaningless to a person, but any computer can turn it back into the original text in an instant.</p>
@@ -333,7 +337,7 @@ body { line-height: 1.7; }
                 </tbody>
             </table>
         </div>
-        <p>Base64 is the most compact of the three for general data, which is why it is the default for email and APIs. Hex is easier for humans to read byte by byte, which is why hashes and colour codes use it. URL encoding only escapes the characters that are unsafe in a web address, and leaves ordinary letters alone. If your Base64 string needs to live inside a URL, use the URL-safe variant, which replaces + with - and / with _. You can convert between text formats with our <a href="url-decoder.html">URL Decoder</a> and our <a href="text-to-binary.html">Text to Binary Converter</a> when you need to see the raw bits.</p>
+        <p>Base64 is the most compact of the three for general data, which is why it is the default for email and APIs. Hex is easier for humans to read byte by byte, which is why hashes and colour codes use it. URL encoding only escapes the characters that are unsafe in a web address, and leaves ordinary letters alone. If your Base64 string needs to live inside a URL, use the URL-safe variant, which replaces + with - and / with _. You can convert between text formats with our <a href="url-decoder.html">URL Decoder</a> and our <a href="text-to-binary.html">Text to Binary Converter</a> when you need to see the raw bits. When you need to show code or special characters on a web page instead, our <a href="html-entity-encoder.html">HTML Entity Encoder</a> converts them into named, decimal or hex entities.</p>
 
         <h2>When NOT to Use Base64</h2>
         <p>Base64 is a handy tool, but it is the wrong tool in a few common situations:</p>

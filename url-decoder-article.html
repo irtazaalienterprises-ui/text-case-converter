@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn what percent-encoding is, why URLs show %20 and %3A, and how to decode or encode any URL safely with a free online URL decoder.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="URL Decoder Guide: Decode Percent-Encoded URLs and Query Strings | The Converter Tool">
+    <meta property="og:description" content="Learn what percent-encoding is, why URLs show %20 and %3A, and how to decode or encode any URL safely with a free online URL decoder.">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="The Converter Tool">
+    <meta property="og:url" content="https://theconvertertool.com/url-decoder-article.html">
+    <meta property="og:image" content="https://theconvertertool.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://theconvertertool.com/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="URL Decoder Guide: Decode Percent-Encoded URLs and Query Strings | The Converter Tool">
+    <meta name="twitter:description" content="Learn what percent-encoding is, why URLs show %20 and %3A, and how to decode or encode any URL safely with a free online URL decoder.">
+    <link rel="canonical" href="https://theconvertertool.com/url-decoder-article.html">
+    <title>URL Decoder Guide: Decode Percent-Encoded URLs and Query Strings | The Converter Tool</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Article JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "URL Decoder Guide: Decode Percent-Encoded URLs and Query Strings | The Converter Tool",
+        "description": "Learn what percent-encoding is, why URLs show %20 and %3A, and how to decode or encode any URL safely with a free online URL decoder.",
+        "url": "https://theconvertertool.com/url-decoder-article.html",
+        "datePublished": "2026-12-07",
+        "dateModified": "2026-12-07",
+        "author": {
+            "@type": "Organization",
+            "name": "The Converter Tool",
+            "url": "https://theconvertertool.com/"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "The Converter Tool",
+            "url": "https://theconvertertool.com/",
+            "logo": "https://theconvertertool.com/favicon.ico"
+        },
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://theconvertertool.com/url-decoder-article.html"
+        }
+    }
+    </script>
+
+    <!-- FAQ JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Why do spaces in URLs sometimes appear as %20 and other times as a plus?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Both mean a space, but in different places. In a query string, web forms encode a space as a plus, so \"hello+world\" means \"hello world\". Everywhere else in a URL, a space is encoded as %20. If you want a space that works in every part of an address, use %20."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What characters are considered reserved in URLs?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Reserved characters have a special job in a URL: : / ? # [ ] @ ! $ & ' ( ) * + , ; and =. They mark the scheme, the path, the query string and the fragment. When one of them is part of your data instead of structure, it must be encoded, or the browser will read it as structure."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Can this tool decode malformed or partially encoded URLs?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. The tool decodes every valid percent code it finds and leaves the rest alone. A lone percent sign with no two hex digits after it stays as it is, so a half-encoded address still decodes as far as it safely can."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Does the URL decoder handle international characters and emojis?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Non-English characters and emojis are encoded as UTF-8 byte sequences, and the decoder reads those sequences back into the original characters, so an encoded emoji comes back as the emoji itself."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is my URL data stored on your server?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. Decoding runs entirely in your browser. Your links are never uploaded, stored or logged, so tracking IDs and tokens in your URLs stay private."
+                }
+            }
+        ]
+    }
+    </script>
+    <style>
+/* Editorial Knowledge Base Styling */
+body { line-height: 1.7; }
+.hero { padding: 38px 0 28px !important; text-align: center; }
+.hero .badge {
+    display: inline-block;
+    padding: 6px 14px;
+    background: rgba(101, 217, 242, 0.12);
+    border: 1px solid rgba(101, 217, 242, 0.35);
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: var(--accent, #65d9f2);
+    margin-bottom: 14px;
+}
+.hero h1 {
+    font-size: clamp(2rem, 4.2vw, 2.75rem) !important;
+    line-height: 1.2 !important;
+    margin: 0 auto 14px !important;
+    letter-spacing: -0.025em;
+    max-width: 920px;
+}
+.hero .hero-subtitle {
+    max-width: 780px;
+    margin: 0 auto !important;
+    font-size: 1.08rem;
+    line-height: 1.6;
+    color: var(--text-muted, #94a3b8);
+}
+.content-section { padding: 28px 0 52px !important; }
+.content-section .container.narrow { max-width: 880px !important; }
+.content-section h2 {
+    font-size: clamp(1.35rem, 2.5vw, 1.7rem) !important;
+    line-height: 1.3 !important;
+    margin: 40px 0 16px !important;
+    letter-spacing: -0.015em;
+    color: var(--heading, #f8fafc);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-bottom: 8px;
+}
+.content-section h2:first-of-type { margin-top: 0 !important; }
+.content-section h3 {
+    font-size: 1.22rem !important;
+    margin: 24px 0 10px !important;
+    color: var(--accent, #65d9f2);
+}
+.content-section p { margin: 0 0 14px !important; line-height: 1.75 !important; }
+.content-section ol, .content-section ul { margin: 10px 0 20px !important; padding-left: 1.5rem !important; }
+.content-section li { margin-bottom: 8px !important; line-height: 1.65 !important; }
+
+/* Call-to-Action (CTA) Box */
+.cta-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: linear-gradient(135deg, rgba(101, 217, 242, 0.12) 0%, rgba(30, 41, 59, 0.7) 100%);
+    border: 1px solid rgba(101, 217, 242, 0.35);
+    border-radius: 12px;
+    padding: 22px 26px;
+    margin: 28px 0 34px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+.cta-content { display: flex; align-items: flex-start; gap: 16px; flex: 1; }
+.cta-icon { font-size: 2.2rem; line-height: 1; }
+.cta-text .cta-title { margin: 0 0 6px !important; font-size: 1.25rem !important; font-weight: 700; color: #fff !important; }
+.cta-text p { margin: 0 !important; font-size: 0.95rem; line-height: 1.5 !important; color: var(--text-muted, #94a3b8); }
+.cta-button {
+    display: inline-block;
+    white-space: nowrap;
+    padding: 12px 22px;
+    background: var(--accent, #65d9f2);
+    color: #0b1120 !important;
+    font-weight: 700;
+    font-size: 0.98rem;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(101, 217, 242, 0.35);
+}
+@media (max-width: 680px) {
+    .cta-banner { flex-direction: column; align-items: stretch; text-align: left; padding: 18px; }
+    .cta-button { text-align: center; width: 100%; box-sizing: border-box; }
+}
+
+/* Data Tables */
+.table-wrapper { overflow-x: auto; margin: 18px 0 28px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, 0.1); }
+.content-section table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.95rem; }
+.content-section th { background: rgba(255, 255, 255, 0.05); color: #fff; font-weight: 700; padding: 12px 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+.content-section td { padding: 12px 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+.content-section tr:last-child td { border-bottom: none; }
+.content-section tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.02); }
+
+/* Empirical Test Case Card */
+.test-card {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-left: 4px solid var(--accent, #65d9f2);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 16px 0 22px;
+}
+.test-card h3 { margin: 0 0 8px; font-size: 1.08rem; color: #fff; }
+.test-card code { background: rgba(0, 0, 0, 0.3); padding: 3px 6px; border-radius: 4px; font-size: 0.92rem; color: #65d9f2; }
+.test-stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-top: 10px; }
+.test-stat-item { background: rgba(0,0,0,0.2); padding: 8px 10px; border-radius: 6px; text-align: center; }
+.test-stat-item strong { display: block; font-size: 1.15rem; color: #fff; }
+.test-stat-item span { font-size: 0.78rem; color: var(--text-muted, #94a3b8); }
+
+/* Step-by-Step Card */
+.steps-card {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 22px 26px;
+    margin: 18px 0 28px;
+}
+.steps-card ol { margin: 0; padding-left: 1.4rem; }
+.steps-card li { margin-bottom: 14px; }
+.steps-card li:last-child { margin-bottom: 0; }
+
+/* FAQ Accordions */
+.content-section details { padding: 14px 18px; margin: 10px 0; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 9px; background: rgba(255, 255, 255, 0.02); }
+.content-section summary { cursor: pointer; font-weight: 650; font-size: 1.05rem; color: #fff; }
+.content-section details p { margin: 12px 0 0 !important; color: var(--text-muted, #94a3b8); }
+
+/* Comparison preview */
+.comparison-layout { display: flex; flex-direction: column; align-items: center; gap: 14px; margin: 22px auto 32px; max-width: 780px; }
+.comparison-layout .article-example-image { width: 100%; margin: 0 !important; display: flex; justify-content: center; }
+.comparison-layout .comparison-shot { display: block; width: 100%; max-width: 720px; height: auto; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.2); }
+.versus-divider { display: flex; align-items: center; justify-content: center; gap: 14px; width: 100%; color: var(--accent, #65d9f2); font-size: 13px; font-weight: 900; letter-spacing: 2px; }
+.versus-divider::before, .versus-divider::after { content: ""; height: 1px; flex: 1; max-width: 180px; background: linear-gradient(90deg, transparent, rgba(101,217,242,0.5), transparent); }
+
+.tools-grid { gap: 14px !important; margin-top: 14px; }
+    </style>
+</head>
+<body>
+<header class="site-header">
+    <div class="container nav">
+        <a href="index.html" class="logo">Text<span>Case</span></a>
+        <nav>
+            <a href="index.html">Case Converter</a>
+            <a href="character-counter.html">Character Counter</a>
+            <a href="word-counter.html">Word Counter</a>
+            <a href="sentence-counter.html">Sentence Counter</a>
+            <a href="reading-time-calculator.html">Reading Time</a>
+            <a href="decimal-to-hex.html">Decimal to Hex</a>
+            <a href="text-to-binary.html">Text to Binary</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+<section class="hero">
+    <div class="container">
+        <span class="badge">GUIDE &amp; TUTORIAL</span>
+        <h1>URL Decoder Guide: Decode Percent-Encoded URLs and Query Strings</h1>
+        <p class="hero-subtitle">
+            A practical guide to URL decoding: what percent-encoding means, when to decode, when to encode, and how to fix a messy link.
+        </p>
+    </div>
+</section>
+
+<section class="content-section">
+    <div class="container narrow">
+
+
+        <!-- Top Call to Action -->
+        <aside class="cta-banner" role="region" aria-label="Tool Link">
+            <div class="cta-content">
+                <div class="cta-icon" aria-hidden="true">%</div>
+                <div class="cta-text">
+                    <div class="cta-title">Need to decode a URL right now?</div>
+                    <p>Use our free, private online decoder to turn percent-encoded addresses back into readable URLs in real time.</p>
+                </div>
+            </div>
+            <a href="url-decoder.html" class="cta-button">Open URL Decoder Tool &rarr;</a>
+        </aside>
+
+        <div class="comparison-layout">
+            <figure class="article-example-image"><img class="comparison-shot" src="images/url-decoder.webp" alt="URL Decoder tool showing a percent-encoded address decoded into a readable URL"></figure>
+        </div>
+
+        <h2>What Is URL Decoding?</h2>
+        <p>URL decoding is the process of turning a percent-encoded web address back into its readable form. When a URL contains characters that are not allowed in an address, such as spaces or non-English letters, they are replaced with a percent sign followed by two hexadecimal digits. A space becomes %20, a colon becomes %3A, and a slash becomes %2F. Decoding reverses that, so "hello%20world" becomes "hello world" again.</p>
+        <p>You see encoded URLs everywhere: in links shared on social media, in email newsletters, in analytics reports and in browser address bars after a redirect. Most of the time your browser hides the encoding from you and shows the readable version. But when you copy a link out of a tool, a spreadsheet or a log file, you often get the raw encoded form, and that is when a decoder earns its keep.</p>
+        <p>Our <a href="url-decoder.html">free URL decoder</a> decodes percent-encoded URLs, query strings and parameters instantly, and it encodes too, so you can go in either direction. Everything runs in your browser, so your links are never uploaded or stored.</p>
+
+        <h2>Why URLs Get Encoded</h2>
+        <p>URLs were designed for a small set of safe characters: letters, numbers and a few symbols. Anything outside that set has to be encoded, or the address breaks. There are four common reasons an address ends up encoded:</p>
+        <ul>
+            <li><strong>Spaces:</strong> a space is not allowed in a URL at all. A search for "hello world" becomes "hello%20world" in the address bar, and the server decodes it back when the request arrives.</li>
+            <li><strong>Reserved characters:</strong> characters like ?, &amp;, = and # have special jobs in a URL. A question mark starts the query string, an ampersand separates parameters, a hash jumps to a section. If one of those characters is part of your data instead, it must be encoded, or the browser will read it as structure.</li>
+            <li><strong>Non-English characters:</strong> letters with accents, Arabic, Chinese, Urdu script and emojis are all encoded as UTF-8 byte sequences. A single emoji can turn into twelve characters of percent codes, which is why shared links with emojis look so long.</li>
+            <li><strong>Unsafe characters:</strong> characters like spaces, quotes, angle brackets and backslashes are unsafe in an address and are always encoded when a link is built properly.</li>
+        </ul>
+        <p>Encoding is not encryption. Anyone can decode a percent-encoded URL in a second, and search engines do it routinely. It is a transport format, not a way to hide information, so never put a password or a secret in a URL and assume encoding protects it.</p>
+
+        <h2>Common Percent-Encoding Reference Table</h2>
+        <p>Each encoded character is a percent sign plus the two hexadecimal digits of its byte value. These are the ones you will meet most often:</p>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr><th>Character</th><th>Encoded</th><th>Where you see it</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Space</td><td>%20</td><td>Search terms, file names</td></tr>
+                    <tr><td>!</td><td>%21</td><td>Query values</td></tr>
+                    <tr><td>"</td><td>%22</td><td>Quoted values</td></tr>
+                    <tr><td>#</td><td>%23</td><td>Tags, anchors as data</td></tr>
+                    <tr><td>$</td><td>%24</td><td>Prices in parameters</td></tr>
+                    <tr><td>%</td><td>%25</td><td>Percent values as data</td></tr>
+                    <tr><td>&amp;</td><td>%26</td><td>Text containing "and"</td></tr>
+                    <tr><td>'</td><td>%27</td><td>Names like O'Brien</td></tr>
+                    <tr><td>+</td><td>%2B</td><td>Plus as data, not a space</td></tr>
+                    <tr><td>,</td><td>%2C</td><td>Lists in parameters</td></tr>
+                    <tr><td>/</td><td>%2F</td><td>Paths passed as data</td></tr>
+                    <tr><td>:</td><td>%3A</td><td>Times, URLs as data</td></tr>
+                    <tr><td>=</td><td>%3D</td><td>Equations in values</td></tr>
+                    <tr><td>?</td><td>%3F</td><td>Questions in values</td></tr>
+                    <tr><td>@</td><td>%40</td><td>Email addresses</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p>One useful habit: if a link looks broken, decode it and read it. A wrong % code is often the whole problem, and it is much easier to spot in the decoded form.</p>
+
+        <h2>How to Decode a URL With the Free Tool</h2>
+        <p>Decoding a URL takes less than a minute:</p>
+        <div class="steps-card">
+            <ol>
+                <li><strong>Open the tool:</strong> Visit the <a href="url-decoder.html">URL Decoder</a> page. There is nothing to install and no account to create.</li>
+                <li><strong>Paste the encoded URL:</strong> Drop the full address, or just the encoded part, into the box.</li>
+                <li><strong>Read the decoded result:</strong> The readable URL appears instantly. Copy it, or switch to encode mode to go the other way.</li>
+                <li><strong>Check the query string:</strong> Parameters are shown separately, so you can see exactly what the link is carrying before you click it.</li>
+            </ol>
+        </div>
+        <div class="test-card">
+            <h3>Test: decoding a real encoded address</h3>
+            <p>We pasted this encoded address into the tool: "https%3A%2F%2Fexample.com%2Fsearch%3Fq%3Dhello%20world"</p>
+            <p>The tool decoded it to: "https://example.com/search?q=hello world"</p>
+            <p>Every code resolved correctly: %3A became a colon, %2F became slashes, %3F became the question mark, %3D became the equals sign, and %20 became the space.</p>
+        </div>
+        <p>Because the decoder runs in your browser, your links are never uploaded anywhere. That matters for links that contain tracking IDs, tokens or anything you would rather keep private.</p>
+
+        <h2>The Plus Sign Problem: %20 vs +</h2>
+        <p>The most confusing part of URL encoding is the plus sign. In a query string, a plus means a space, but only there. This comes from the way web forms send data: a form encodes a space as a plus when it submits, and the server reads it back as a space. So "hello+world" in a search query means "hello world".</p>
+        <p>Outside a query string, a plus is just a plus. In the path part of a URL, "hello+world" means the literal text "hello+world" with a plus in it, not a space. This is why decoding tools have to know where they are in the address. Our decoder handles both cases: in query strings it reads a plus as a space, and in the path it leaves it alone. If you are building a link by hand and want a space, %20 works everywhere, and a plus works only in the query string.</p>
+
+        <h2>encodeURI vs encodeURIComponent</h2>
+        <p>If you write JavaScript, you have probably met the two built-in encoding functions, and they are easy to confuse. They do different jobs:</p>
+        <ul>
+            <li><strong>encodeURI</strong> encodes a complete URL. It leaves the structural characters alone, so : / ? # and the rest stay readable, and it only encodes the characters that would break the address, like spaces and non-English letters. Use it when you have a whole address and want to make it safe.</li>
+            <li><strong>encodeURIComponent</strong> encodes a single piece of data, like one query value. It encodes almost everything except letters, numbers and a few safe marks, so a value containing &amp; or = cannot break out of its parameter and corrupt the query string. Use it when you are building a query string from user input.</li>
+        </ul>
+        <p>The classic mistake is using encodeURI on a value that contains an ampersand. The ampersand survives, the server reads it as a parameter separator, and your value gets split in half. Use encodeURIComponent for values and encodeURI for whole addresses, and that mistake goes away.</p>
+
+        <h2>When to Encode Instead of Decode</h2>
+        <p>Decoding is for reading. Encoding is for building. You need to encode when you are putting data into a URL yourself: a search term with spaces, a name with an apostrophe, a redirect address passed as a parameter, or a file name in another language. If you paste raw data into a link without encoding it, the link will break or, worse, silently mean something different from what you intended.</p>
+        <p>A good rule is to encode early and decode late. Encode values at the moment you build the link, and decode them at the moment you read the link. If you are working with data that will be encoded more than once, for example a URL inside a URL inside an email tracker, decode it step by step and check each layer. Double encoding, where %20 becomes %2520, is the most common cause of links that look right but go nowhere.</p>
+
+        <h2>Conclusion</h2>
+        <p>URL encoding looks messy, but it is just a way of writing unsafe characters safely. A percent sign and two digits stand in for a character that cannot travel in an address as-is, and decoding puts the readable form back. Learn the common codes, remember that a plus means a space only in a query string, and use the right encoding function for the job. Try it now with our <a href="url-decoder.html">free URL Decoder</a>, and check related conversions with our <a href="base64-encoder.html">Base64 Encoder</a> and <a href="text-to-binary.html">Text to Binary Converter</a> while you are here.</p>
+
+        <!-- Bottom Call to Action -->
+        <aside class="cta-banner" role="region" aria-label="Tool Link">
+            <div class="cta-content">
+                <div class="cta-icon" aria-hidden="true">%</div>
+                <div class="cta-text">
+                    <div class="cta-title">Ready to decode a URL?</div>
+                    <p>Try the official URL Decoder tool now, 100% free, browser-local, and privacy-protected.</p>
+                </div>
+            </div>
+            <a href="url-decoder.html" class="cta-button">Launch URL Decoder &rarr;</a>
+        </aside>
+
+
+        <h2>Frequently Asked Questions</h2>
+        <details>
+            <summary>Why do spaces in URLs sometimes appear as %20 and other times as a plus?</summary>
+            <p>Both mean a space, but in different places. In a query string, web forms encode a space as a plus, so "hello+world" means "hello world". Everywhere else in a URL, a space is encoded as %20. If you want a space that works in every part of an address, use %20.</p>
+        </details>
+        <details>
+            <summary>What characters are considered reserved in URLs?</summary>
+            <p>Reserved characters have a special job in a URL: : / ? # [ ] @ ! $ & ' ( ) * + , ; and =. They mark the scheme, the path, the query string and the fragment. When one of them is part of your data instead of structure, it must be encoded, or the browser will read it as structure.</p>
+        </details>
+        <details>
+            <summary>Can this tool decode malformed or partially encoded URLs?</summary>
+            <p>Yes. The tool decodes every valid percent code it finds and leaves the rest alone. A lone percent sign with no two hex digits after it stays as it is, so a half-encoded address still decodes as far as it safely can.</p>
+        </details>
+        <details>
+            <summary>Does the URL decoder handle international characters and emojis?</summary>
+            <p>Yes. Non-English characters and emojis are encoded as UTF-8 byte sequences, and the decoder reads those sequences back into the original characters, so an encoded emoji comes back as the emoji itself.</p>
+        </details>
+        <details>
+            <summary>Is my URL data stored on your server?</summary>
+            <p>No. Decoding runs entirely in your browser. Your links are never uploaded, stored or logged, so tracking IDs and tokens in your URLs stay private.</p>
+        </details>
+
+        <h2>Explore Related Text Tools</h2>
+        <div class="tools-grid">
+            <a href="url-decoder.html" class="tool-card-item"><div><h3>URL Decoder</h3><p>Decode percent-encoded URLs and query strings instantly.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="base64-encoder.html" class="tool-card-item"><div><h3>Base64 Encoder</h3><p>Convert text and UTF-8 strings into Base64 encoding.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="base64-decoder.html" class="tool-card-item"><div><h3>Base64 Decoder</h3><p>Decode Base64 strings back into plain text.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="html-entity-encoder.html" class="tool-card-item"><div><h3>HTML Entity Encoder</h3><p>Convert special characters into named, decimal or hex entities.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="text-to-binary.html" class="tool-card-item"><div><h3>Text to Binary Converter</h3><p>Convert text into 8-bit binary code instantly.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="text-formatter.html" class="tool-card-item"><div><h3>Text Formatter</h3><p>Format line prefixes, suffixes and sentence spacing.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+        </div>
+
+    </div>
+</section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 theconvertertool.com. All rights reserved.</p>
+        <p class="footer-links" style="margin-top: 8px; font-size: 0.88rem;">
+            <a href="about.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">About</a> |
+            <a href="contact.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">Contact</a> |
+            <a href="privacy-policy.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">Privacy Policy</a> |
+            <a href="terms.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">Terms of Use</a>
+        </p>
+    </div>
+</footer>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SXGC2PG51C"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag("consent", "default", {"ad_storage": "denied", "analytics_storage": "denied"});
+gtag("js", new Date());
+gtag("config", "G-SXGC2PG51C");
+</script>
+<script src="js/common.js" defer></script>
+</body>
+</html>

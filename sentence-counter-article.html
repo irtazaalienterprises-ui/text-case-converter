@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how sentence counting works, what average sentence length says about readability, and how to check sentence structure with a free online sentence counter.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Sentence Counter Guide: Count Sentences and Check Readability | The Converter Tool">
+    <meta property="og:description" content="Learn how sentence counting works, what average sentence length says about readability, and how to check sentence structure with a free online sentence counter.">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="The Converter Tool">
+    <meta property="og:url" content="https://theconvertertool.com/sentence-counter-article.html">
+    <meta property="og:image" content="https://theconvertertool.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://theconvertertool.com/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sentence Counter Guide: Count Sentences and Check Readability | The Converter Tool">
+    <meta name="twitter:description" content="Learn how sentence counting works, what average sentence length says about readability, and how to check sentence structure with a free online sentence counter.">
+    <link rel="canonical" href="https://theconvertertool.com/sentence-counter-article.html">
+    <title>Sentence Counter Guide: Count Sentences and Check Readability | The Converter Tool</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Article JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Sentence Counter Guide: Count Sentences and Check Readability | The Converter Tool",
+        "description": "Learn how sentence counting works, what average sentence length says about readability, and how to check sentence structure with a free online sentence counter.",
+        "url": "https://theconvertertool.com/sentence-counter-article.html",
+        "datePublished": "2026-12-07",
+        "dateModified": "2026-12-07",
+        "author": {
+            "@type": "Organization",
+            "name": "The Converter Tool",
+            "url": "https://theconvertertool.com/"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "The Converter Tool",
+            "url": "https://theconvertertool.com/",
+            "logo": "https://theconvertertool.com/favicon.ico"
+        },
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://theconvertertool.com/sentence-counter-article.html"
+        }
+    }
+    </script>
+
+    <!-- FAQ JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "How does the counter treat abbreviations like Dr. and Mr.?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The counter knows common abbreviations such as Dr., Mr., Mrs. and e.g., and does not split a sentence after them. It also keeps decimals like 3.14 and times like 9 a.m. whole, so \"Dr. Smith arrived late\" counts as one sentence, not two."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What is a good average sentence length?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "For most online writing, 15 to 20 words per sentence is a good target. Short sentences under 10 words add punch, and the occasional long sentence is fine, but an average above 25 usually means some sentences need splitting."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Does sentence length affect SEO?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Not directly. Search engines do not rank pages by sentence length alone. But clear, readable writing keeps visitors on the page longer, and that is something search engines do notice. Short sentences are a readability habit, not a ranking trick."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Can I count sentences in a PDF or Word file?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Copy the text from your document and paste it into the counter. The tool works on plain text, so it counts whatever you paste, no matter where the text came from."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is the sentence counter free to use?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, our Sentence Counter is completely free. There is no account, no signup and no limit on how often you use it. Your text is processed in your own browser and is never uploaded or stored."
+                }
+            }
+        ]
+    }
+    </script>
+    <style>
+/* Editorial Knowledge Base Styling */
+body { line-height: 1.7; }
+.hero { padding: 38px 0 28px !important; text-align: center; }
+.hero .badge {
+    display: inline-block;
+    padding: 6px 14px;
+    background: rgba(101, 217, 242, 0.12);
+    border: 1px solid rgba(101, 217, 242, 0.35);
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: var(--accent, #65d9f2);
+    margin-bottom: 14px;
+}
+.hero h1 {
+    font-size: clamp(2rem, 4.2vw, 2.75rem) !important;
+    line-height: 1.2 !important;
+    margin: 0 auto 14px !important;
+    letter-spacing: -0.025em;
+    max-width: 920px;
+}
+.hero .hero-subtitle {
+    max-width: 780px;
+    margin: 0 auto !important;
+    font-size: 1.08rem;
+    line-height: 1.6;
+    color: var(--text-muted, #94a3b8);
+}
+.content-section { padding: 28px 0 52px !important; }
+.content-section .container.narrow { max-width: 880px !important; }
+.content-section h2 {
+    font-size: clamp(1.35rem, 2.5vw, 1.7rem) !important;
+    line-height: 1.3 !important;
+    margin: 40px 0 16px !important;
+    letter-spacing: -0.015em;
+    color: var(--heading, #f8fafc);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-bottom: 8px;
+}
+.content-section h2:first-of-type { margin-top: 0 !important; }
+.content-section h3 {
+    font-size: 1.22rem !important;
+    margin: 24px 0 10px !important;
+    color: var(--accent, #65d9f2);
+}
+.content-section p { margin: 0 0 14px !important; line-height: 1.75 !important; }
+.content-section ol, .content-section ul { margin: 10px 0 20px !important; padding-left: 1.5rem !important; }
+.content-section li { margin-bottom: 8px !important; line-height: 1.65 !important; }
+
+/* Call-to-Action (CTA) Box */
+.cta-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: linear-gradient(135deg, rgba(101, 217, 242, 0.12) 0%, rgba(30, 41, 59, 0.7) 100%);
+    border: 1px solid rgba(101, 217, 242, 0.35);
+    border-radius: 12px;
+    padding: 22px 26px;
+    margin: 28px 0 34px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+.cta-content { display: flex; align-items: flex-start; gap: 16px; flex: 1; }
+.cta-icon { font-size: 2.2rem; line-height: 1; }
+.cta-text .cta-title { margin: 0 0 6px !important; font-size: 1.25rem !important; font-weight: 700; color: #fff !important; }
+.cta-text p { margin: 0 !important; font-size: 0.95rem; line-height: 1.5 !important; color: var(--text-muted, #94a3b8); }
+.cta-button {
+    display: inline-block;
+    white-space: nowrap;
+    padding: 12px 22px;
+    background: var(--accent, #65d9f2);
+    color: #0b1120 !important;
+    font-weight: 700;
+    font-size: 0.98rem;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(101, 217, 242, 0.35);
+}
+@media (max-width: 680px) {
+    .cta-banner { flex-direction: column; align-items: stretch; text-align: left; padding: 18px; }
+    .cta-button { text-align: center; width: 100%; box-sizing: border-box; }
+}
+
+/* Data Tables */
+.table-wrapper { overflow-x: auto; margin: 18px 0 28px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, 0.1); }
+.content-section table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.95rem; }
+.content-section th { background: rgba(255, 255, 255, 0.05); color: #fff; font-weight: 700; padding: 12px 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+.content-section td { padding: 12px 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+.content-section tr:last-child td { border-bottom: none; }
+.content-section tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.02); }
+
+/* Empirical Test Case Card */
+.test-card {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-left: 4px solid var(--accent, #65d9f2);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 16px 0 22px;
+}
+.test-card h3 { margin: 0 0 8px; font-size: 1.08rem; color: #fff; }
+.test-card code { background: rgba(0, 0, 0, 0.3); padding: 3px 6px; border-radius: 4px; font-size: 0.92rem; color: #65d9f2; }
+.test-stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-top: 10px; }
+.test-stat-item { background: rgba(0,0,0,0.2); padding: 8px 10px; border-radius: 6px; text-align: center; }
+.test-stat-item strong { display: block; font-size: 1.15rem; color: #fff; }
+.test-stat-item span { font-size: 0.78rem; color: var(--text-muted, #94a3b8); }
+
+/* Step-by-Step Card */
+.steps-card {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 22px 26px;
+    margin: 18px 0 28px;
+}
+.steps-card ol { margin: 0; padding-left: 1.4rem; }
+.steps-card li { margin-bottom: 14px; }
+.steps-card li:last-child { margin-bottom: 0; }
+
+/* FAQ Accordions */
+.content-section details { padding: 14px 18px; margin: 10px 0; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 9px; background: rgba(255, 255, 255, 0.02); }
+.content-section summary { cursor: pointer; font-weight: 650; font-size: 1.05rem; color: #fff; }
+.content-section details p { margin: 12px 0 0 !important; color: var(--text-muted, #94a3b8); }
+
+/* Comparison preview */
+.comparison-layout { display: flex; flex-direction: column; align-items: center; gap: 14px; margin: 22px auto 32px; max-width: 780px; }
+.comparison-layout .article-example-image { width: 100%; margin: 0 !important; display: flex; justify-content: center; }
+.comparison-layout .comparison-shot { display: block; width: 100%; max-width: 720px; height: auto; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.2); }
+.versus-divider { display: flex; align-items: center; justify-content: center; gap: 14px; width: 100%; color: var(--accent, #65d9f2); font-size: 13px; font-weight: 900; letter-spacing: 2px; }
+.versus-divider::before, .versus-divider::after { content: ""; height: 1px; flex: 1; max-width: 180px; background: linear-gradient(90deg, transparent, rgba(101,217,242,0.5), transparent); }
+
+.tools-grid { gap: 14px !important; margin-top: 14px; }
+    </style>
+</head>
+<body>
+<header class="site-header">
+    <div class="container nav">
+        <a href="index.html" class="logo">Text<span>Case</span></a>
+        <nav>
+            <a href="index.html">Case Converter</a>
+            <a href="character-counter.html">Character Counter</a>
+            <a href="word-counter.html">Word Counter</a>
+            <a href="sentence-counter.html">Sentence Counter</a>
+            <a href="reading-time-calculator.html">Reading Time</a>
+            <a href="decimal-to-hex.html">Decimal to Hex</a>
+            <a href="text-to-binary.html">Text to Binary</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+<section class="hero">
+    <div class="container">
+        <span class="badge">GUIDE &amp; TUTORIAL</span>
+        <h1>Sentence Counter Guide: Count Sentences and Check Readability</h1>
+        <p class="hero-subtitle">
+            A practical guide to sentence counting: how sentences are spotted, what average sentence length means for readability, and how to keep your writing clear.
+        </p>
+    </div>
+</section>
+
+<section class="content-section">
+    <div class="container narrow">
+
+
+        <!-- Top Call to Action -->
+        <aside class="cta-banner" role="region" aria-label="Tool Link">
+            <div class="cta-content">
+                <div class="cta-icon" aria-hidden="true">S</div>
+                <div class="cta-text">
+                    <div class="cta-title">Need to count sentences right now?</div>
+                    <p>Use our free, private online counter to count sentences, words and average sentence length in real time.</p>
+                </div>
+            </div>
+            <a href="sentence-counter.html" class="cta-button">Open Sentence Counter Tool &rarr;</a>
+        </aside>
+
+        <div class="comparison-layout">
+            <figure class="article-example-image"><img class="comparison-shot" src="images/sentence-counter.webp" alt="Sentence Counter tool showing live sentence, word and character counts for a sample paragraph"></figure>
+        </div>
+
+        <h2>What Is a Sentence Counter?</h2>
+        <p>A sentence counter is a tool that tells you how many sentences a piece of text contains. You paste your writing into the box, and it counts the sentences instantly, along with words, characters and average sentence length. No installing software, no uploading a document, no waiting. Writers, students, teachers, editors and marketers use sentence counters because sentence structure is one of the clearest signs of readable writing.</p>
+        <p>Sentence count on its own is a small number, but it opens up the more useful number: average sentence length. A 300-word paragraph made of 30 short sentences reads very differently from the same 300 words made of 10 long ones. The first feels punchy and quick. The second feels dense and slow. Counting sentences is how you find out which kind of writing you have, and whether it matches the reader you are writing for.</p>
+        <p>Our <a href="sentence-counter.html">free sentence counter</a> counts sentences, words, characters, paragraphs and average sentence length live as you type. It also flags the longest sentences, so you can see at a glance where a reader might get lost. Everything runs in your browser, so your text never leaves your device.</p>
+
+        <h2>How Does a Sentence Counter Spot a Sentence?</h2>
+        <p>A sentence counter looks for sentence-ending punctuation: full stops, question marks and exclamation marks. That sounds simple, and for clean text it is, but real writing is full of marks that look like sentence ends and are not. A good counter has to tell the difference.</p>
+        <ul>
+            <li><strong>Abbreviations:</strong> "Dr." and "Mr." end with a full stop, but they are not sentences. A counter that splits after every full stop would count "Dr. Smith arrived late" as two sentences. Ours knows the common abbreviations and keeps them whole.</li>
+            <li><strong>Decimals and times:</strong> "3.14" and "9 a.m." contain full stops that are part of a number or a time, not sentence ends. The counter reads the characters around the stop before deciding.</li>
+            <li><strong>Ellipses:</strong> "Wait for it..." is one sentence trailing off, not three empty ones. The counter treats a run of dots as a single ending.</li>
+            <li><strong>Quotations:</strong> a sentence can end inside closing quotes, as in: She said, "Come here." The counter looks past the quote mark to find the real ending.</li>
+            <li><strong>Lists and fragments:</strong> headings, bullet points and fragments without a full stop are not counted as sentences. That is correct, even though it can surprise people counting a slide deck or a set of notes.</li>
+        </ul>
+        <p>No counter is perfect, because English punctuation is genuinely ambiguous. A full stop after a single capital letter could be an initial ("J. Smith") or the end of a sentence ("I met J. He was kind."). The tool makes the sensible call in almost every case, and for normal prose it agrees with a careful human count.</p>
+
+        <h2>What Is Average Sentence Length, and Why Does It Matter?</h2>
+        <p>Average sentence length is the number of words divided by the number of sentences. If your text has 210 words in 14 sentences, your average is 15 words per sentence. It is a rough measure, but it is one of the most useful numbers in writing, because it tracks readability more honestly than almost anything else.</p>
+        <p>Short sentences are easy to follow. Long sentences ask more of the reader: they have to hold the beginning in mind while they reach the end. A paragraph of very long sentences feels heavy even when the words are simple. A paragraph of very short sentences feels choppy, like a list of facts with no flow. Most good writing mixes the two, with an average somewhere in the middle.</p>
+        <div class="test-card">
+            <h3>Test: counting a real paragraph</h3>
+            <p>We pasted this paragraph into the tool: "The quick brown fox jumps over the lazy dog. Good writing starts with clear words. Short sentences are easy to read."</p>
+            <div class="test-stats-grid">
+                <div class="test-stat-item"><strong>3</strong><span>Sentences</span></div>
+                <div class="test-stat-item"><strong>21</strong><span>Words</span></div>
+                <div class="test-stat-item"><strong>7</strong><span>Average words per sentence</span></div>
+            </div>
+            <p style="margin-top: 10px;">Three short sentences, 21 words, an average of 7 words per sentence. That is very punchy writing, fine for a caption or a warning, but most articles aim higher.</p>
+        </div>
+        <p>Readability scores used by editors and teachers are built on the same idea. They combine average sentence length with average word length to estimate how hard a text is to read. You do not need the formula to use the idea: if your average is climbing past 25, your sentences are probably doing too much work each.</p>
+
+        <h2>Sentence Length Targets</h2>
+        <p>There is no single correct average. The right length depends on who is reading and what they are reading for. These are the ranges most writers aim for. Treat them as a starting point, not a rule.</p>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr><th>Type of writing</th><th>Typical average sentence length</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Social media posts and captions</td><td>8 to 12 words</td></tr>
+                    <tr><td>Blog posts and web articles</td><td>15 to 20 words</td></tr>
+                    <tr><td>News articles</td><td>15 to 20 words</td></tr>
+                    <tr><td>Business emails and reports</td><td>15 to 22 words</td></tr>
+                    <tr><td>School and university essays</td><td>18 to 25 words</td></tr>
+                    <tr><td>Academic papers</td><td>20 to 28 words</td></tr>
+                    <tr><td>Legal and technical documents</td><td>25 words or more</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p>Notice that web writing sits at the short end. People read on screens in short bursts, and a long sentence on a phone is easy to lose track of. Academic writing sits at the long end, because complex ideas sometimes need a long sentence to hold them together. The target follows the reader, not the other way round.</p>
+
+        <h2>How to Use the Free Sentence Counter Tool</h2>
+        <p>Counting your sentences takes less than a minute:</p>
+        <div class="steps-card">
+            <ol>
+                <li><strong>Open the tool:</strong> Visit the <a href="sentence-counter.html">Sentence Counter</a> page. There is nothing to install and no account to create.</li>
+                <li><strong>Paste or type your text:</strong> Drop your draft into the box. The count updates live as you type, so you can watch the numbers change while you edit.</li>
+                <li><strong>Read the breakdown:</strong> Along with the sentence total, you get words, characters, paragraphs and average sentence length, plus your longest sentences.</li>
+                <li><strong>Fix the long ones:</strong> Split any sentence that runs past 25 or 30 words, then check the average again until it sits where you want it.</li>
+            </ol>
+        </div>
+        <p>Because the counter runs in your browser, your draft is never uploaded anywhere. That matters for school essays, client work and anything you would rather keep private.</p>
+
+        <h2>Sentence Count vs Word Count vs Reading Time</h2>
+        <p>Sentences, words and reading time measure different things, and each one has a job. A sentence count tells you about structure and flow. A word count tells you about length and depth. Reading time tells you how long someone will spend with your text.</p>
+        <p>They are connected. A 1,000-word article with an average sentence length of 20 words has about 50 sentences. The same 1,000 words at an average of 10 words per sentence has about 100 sentences, and it will feel twice as fast to read. If you want to check all three at once, use our <a href="word-counter.html">Word Counter</a> for the word totals, our <a href="character-counter.html">Character Counter</a> for the character totals and our <a href="reading-time-calculator.html">Reading Time Calculator</a> for the time estimate.</p>
+
+        <h2>How to Fix Sentences That Are Too Long</h2>
+        <p>When the counter shows a sentence running past 30 words, do not just cut words at random. Most long sentences are long for a reason, and the fix is usually structural:</p>
+        <ul>
+            <li><strong>Split at the conjunction:</strong> a long sentence joined by "and" or "but" is often two sentences waiting to happen. Put a full stop where the conjunction sits and start again.</li>
+            <li><strong>Cut filler phrases:</strong> phrases like "it is important to note that" and "due to the fact that" add words without adding meaning. Remove them and the sentence shortens on its own.</li>
+            <li><strong>One idea per sentence:</strong> if a sentence makes two or three separate points, give each point its own sentence. The writing gets clearer and the count improves at the same time.</li>
+            <li><strong>Read it aloud:</strong> if you run out of breath before the sentence ends, so will your reader. That is the most reliable test there is.</li>
+        </ul>
+        <p>The goal is not to make every sentence short. A paragraph of identical short sentences reads like a robot wrote it. The goal is variety with a sensible average, long sentences where the idea needs one, short ones where the point needs punch.</p>
+
+        <h2>Conclusion</h2>
+        <p>Sentence counting is a small habit that makes writing easier to read. It tells you when a paragraph is dense, when a sentence is doing too much work, and when your writing has a rhythm worth keeping. Count your sentences before you publish, aim for the average your reader needs rather than the shortest possible number, and let the count guide you instead of ruling you. Try it now with our <a href="sentence-counter.html">free Sentence Counter</a>, and check your words and reading time with the rest of our free text tools while you are here.</p>
+
+        <!-- Bottom Call to Action -->
+        <aside class="cta-banner" role="region" aria-label="Tool Link">
+            <div class="cta-content">
+                <div class="cta-icon" aria-hidden="true">S</div>
+                <div class="cta-text">
+                    <div class="cta-title">Ready to count your sentences?</div>
+                    <p>Try the official Sentence Counter tool now, 100% free, browser-local, and privacy-protected.</p>
+                </div>
+            </div>
+            <a href="sentence-counter.html" class="cta-button">Launch Sentence Counter &rarr;</a>
+        </aside>
+
+
+        <h2>Frequently Asked Questions</h2>
+        <details>
+            <summary>How does the counter treat abbreviations like Dr. and Mr.?</summary>
+            <p>The counter knows common abbreviations such as Dr., Mr., Mrs. and e.g., and does not split a sentence after them. It also keeps decimals like 3.14 and times like 9 a.m. whole, so "Dr. Smith arrived late" counts as one sentence, not two.</p>
+        </details>
+        <details>
+            <summary>What is a good average sentence length?</summary>
+            <p>For most online writing, 15 to 20 words per sentence is a good target. Short sentences under 10 words add punch, and the occasional long sentence is fine, but an average above 25 usually means some sentences need splitting.</p>
+        </details>
+        <details>
+            <summary>Does sentence length affect SEO?</summary>
+            <p>Not directly. Search engines do not rank pages by sentence length alone. But clear, readable writing keeps visitors on the page longer, and that is something search engines do notice. Short sentences are a readability habit, not a ranking trick.</p>
+        </details>
+        <details>
+            <summary>Can I count sentences in a PDF or Word file?</summary>
+            <p>Yes. Copy the text from your document and paste it into the counter. The tool works on plain text, so it counts whatever you paste, no matter where the text came from.</p>
+        </details>
+        <details>
+            <summary>Is the sentence counter free to use?</summary>
+            <p>Yes, our Sentence Counter is completely free. There is no account, no signup and no limit on how often you use it. Your text is processed in your own browser and is never uploaded or stored.</p>
+        </details>
+
+        <h2>Explore Related Text Tools</h2>
+        <div class="tools-grid">
+            <a href="sentence-counter.html" class="tool-card-item"><div><h3>Sentence Counter</h3><p>Count sentences accurately, calculate average sentence length and readability metrics.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="word-counter.html" class="tool-card-item"><div><h3>Word Counter</h3><p>Count words, characters, sentences and reading time live as you type.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="character-counter.html" class="tool-card-item"><div><h3>Character Counter</h3><p>Count characters with and without spaces in real time.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="reading-time-calculator.html" class="tool-card-item"><div><h3>Reading Time Calculator</h3><p>Estimate reading and speaking time from your word count.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="text-formatter.html" class="tool-card-item"><div><h3>Text Formatter</h3><p>Format line prefixes, suffixes and sentence spacing.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="line-counter.html" class="tool-card-item"><div><h3>Line Counter</h3><p>Count lines, non-empty lines and blank lines in any text.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+        </div>
+
+    </div>
+</section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 theconvertertool.com. All rights reserved.</p>
+        <p class="footer-links" style="margin-top: 8px; font-size: 0.88rem;">
+            <a href="about.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">About</a> |
+            <a href="contact.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">Contact</a> |
+            <a href="privacy-policy.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">Privacy Policy</a> |
+            <a href="terms.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">Terms of Use</a>
+        </p>
+    </div>
+</footer>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SXGC2PG51C"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag("consent", "default", {"ad_storage": "denied", "analytics_storage": "denied"});
+gtag("js", new Date());
+gtag("config", "G-SXGC2PG51C");
+</script>
+<script src="js/common.js" defer></script>
+</body>
+</html>
