@@ -110,6 +110,12 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
+    function applyAcceptedConsent() {
+        if (typeof gtag === "function") {
+            gtag("consent", "update", { "analytics_storage": "granted" });
+        }
+    }
+
     function saveChoice(choice) {
         try {
             window.localStorage.setItem(CHOICE_KEY, choice);
@@ -149,12 +155,18 @@ document.addEventListener("DOMContentLoaded", () => {
 
         banner.querySelector(".cookie-accept").addEventListener("click", function () {
             saveChoice("accepted");
+            applyAcceptedConsent();
             banner.remove();
         });
         banner.querySelector(".cookie-decline").addEventListener("click", function () {
             saveChoice("declined");
             banner.remove();
         });
+    }
+
+    // A returning visitor who already accepted: re-apply consent immediately.
+    if (getChoice() === "accepted") {
+        applyAcceptedConsent();
     }
 
     if (document.readyState === "loading") {
