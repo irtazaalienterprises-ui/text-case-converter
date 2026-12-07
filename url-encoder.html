@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-SXGC2PG51C"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('consent', 'default', {'ad_storage': 'denied', 'analytics_storage': 'denied'});
+        gtag('js', new Date());
+
+        gtag('config', 'G-SXGC2PG51C');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free URL Encoder online. Encode URLs, links and query strings into safe percent-encoded format with encodeURIComponent and encodeURI modes. No sign-up.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="URL Encoder: Encode URLs Online Free | The Converter Tool">
+    <meta property="og:description" content="Free URL Encoder online. Encode URLs, links and query strings into safe percent-encoded format with encodeURIComponent and encodeURI modes. No sign-up.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="The Converter Tool">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="URL Encoder: Encode URLs Online Free | The Converter Tool">
+    <meta name="twitter:description" content="Free URL Encoder online. Encode URLs, links and query strings into safe percent-encoded format with encodeURIComponent and encodeURI modes. No sign-up.">
+
+    <link rel="canonical" href="https://theconvertertool.com/url-encoder.html">
+    <meta property="og:url" content="https://theconvertertool.com/url-encoder.html">
+    <meta property="og:image" content="https://theconvertertool.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://theconvertertool.com/og-image.png">
+    <title>URL Encoder: Encode URLs Online Free | The Converter Tool</title>
+        <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "URL Encoder",
+        "url": "https://theconvertertool.com/url-encoder.html",
+        "description": "Free URL Encoder online. Encode URLs, links and query strings into safe percent-encoded format with encodeURIComponent and encodeURI modes. No sign-up.",
+        "applicationCategory": "UtilityApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript. Requires HTML5."
+    }
+    </script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav">
+        <a href="index.html" class="logo">The Converter <span>Tool</span></a>
+        <nav>
+            <a href="index.html">Case Converter</a>
+            <a href="character-counter.html">Character Counter</a>
+            <a href="word-counter.html">Word Counter</a>
+            <a href="sentence-counter.html">Sentence Counter</a>
+            <a href="reading-time-calculator.html">Reading Time</a>
+            <a href="decimal-to-hex.html">Decimal to Hex</a>
+            <a href="text-to-binary.html">Text to Binary</a>
+            <a href="text-reverser.html">Text Reverser</a>
+            <a href="letter-counter.html">Letter Counter</a>
+            <a href="line-counter.html">Line Counter</a>
+            <a href="text-cleaner.html">Text Cleaner</a>
+            <a href="alphabetical-sorter.html">Alphabetical Sorter</a>
+            <a href="line-break-remover.html">Line Break Remover</a>
+            <a href="title-capitalization.html">Title Capitalization</a>
+            <a href="text-formatter.html">Text Formatter</a>
+            <a href="whitespace-remover.html">Whitespace Remover</a>
+            <a href="word-frequency-counter.html">Word Frequency Counter</a>
+            <a href="html-entity-encoder.html">HTML Entity Encoder</a>
+            <a href="base64-encoder.html">Base64 Encoder</a>
+            <a href="base64-decoder.html">Base64 Decoder</a>
+            <a href="url-decoder.html">URL Decoder</a>
+            <a href="url-encoder.html" class="active">URL Encoder</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container">
+            <div class="badge">FREE ONLINE TEXT TOOL</div>
+            <h1>URL <span>Encoder</span></h1>
+            <p class="hero-text">
+                Encode plain text and URLs into safe percent-encoded format. Turn spaces into %20, ampersands into %26, and non-English characters into clean UTF-8 percent codes.
+            </p>
+
+            <section id="converter" class="converter-card">
+                <div class="tool-header">
+                    <div>
+                        <h2>Encode URLs</h2>
+                        <p>Paste plain text or a URL to encode it instantly.</p>
+                    </div>
+                </div>
+
+                <div id="alertBox" class="alert-box alert-danger" style="display:none; margin-bottom:1rem; padding:0.8rem; background:rgba(239,68,68,0.15); border:1px solid #ef4444; color:#fca5a5; border-radius:6px; font-size:0.9rem;">
+                    Please enter some text or a URL to encode first.
+                </div>
+
+                <textarea id="inputText" placeholder="Type or paste text or a URL here (e.g. https://example.com/hello world?search=fish &amp; chips)..."></textarea>
+
+                <div class="action-buttons">
+                    <button id="encodeComponentBtn" class="primary">Encode URL Component</button>
+                    <button id="encodeFullBtn">Encode Full URL</button>
+                    <button id="decodeUrlBtn">Decode URL</button>
+                    <button id="copyBtn">Copy Text</button>
+                    <button id="downloadBtn">Download TXT</button>
+                    <button id="clearBtn" class="danger">Clear</button>
+                </div>
+
+                <div class="stats" style="margin-top:1.5rem; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));">
+                    <div class="stat">
+                        <strong id="totalChars">0</strong>
+                        <span>Characters</span>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </section>
+
+    <section id="about" class="content-section">
+        <div class="container narrow">
+            <h2>What is URL Percent-Encoding?</h2>
+            <p>
+                <strong>URL encoding</strong>, also known as percent-encoding, is the process of converting characters that are not allowed in a URL into a safe format. Under the <strong>RFC 3986</strong> standard, a URL may only contain a defined set of ASCII characters. Any character outside that set, including spaces, punctuation, non-English letters, and emojis, must be replaced with a percent sign followed by two hexadecimal digits that represent the character in UTF-8.
+            </p>
+            <p>
+                Our free <strong>URL Encoder</strong> does that conversion for you in one click. Type or paste plain text, a link, or a query string, and the tool returns the percent-encoded version, ready to paste into a browser address bar, an API request, or a line of code.
+            </p>
+
+            <h2>How to Encode a URL Online</h2>
+            <ol>
+                <li><strong>Paste Input:</strong> Paste your plain text, link, or query string into the input box above.</li>
+                <li><strong>Choose an Encoding Mode:</strong>
+                    <ul>
+                        <li><kbd>Encode URL Component</kbd>: Encodes everything that is not a plain letter, digit, or a few safe marks. Use this for a single value you want to pass inside a query string, such as a search term or a full link used as a parameter value.</li>
+                        <li><kbd>Encode Full URL</kbd>: Encodes spaces and non-ASCII characters but keeps the structure of a complete URL intact, so <code>https://</code>, slashes, question marks, and ampersands stay as they are.</li>
+                        <li><kbd>Decode URL</kbd>: Reverses the process and turns percent codes back into readable characters.</li>
+                    </ul>
+                </li>
+                <li><strong>Copy or Download:</strong> Click <kbd>Copy Text</kbd> to copy the encoded result to your clipboard, or click <kbd>Download TXT</kbd> to save it to your device.</li>
+            </ol>
+
+            <h2>Common URL Percent-Encoding Reference Table</h2>
+            <p>The table below lists the most frequent percent-encoded characters you will meet in web links and API query parameters:</p>
+            <div style="overflow-x: auto; margin-top: 1rem;">
+                <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid var(--border); background: rgba(255,255,255,0.03);">
+                            <th style="padding: 10px;">Character</th>
+                            <th style="padding: 10px;">Name / Meaning</th>
+                            <th style="padding: 10px;">Percent Code</th>
+                            <th style="padding: 10px;">URL Function</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 10px;"><code>(space)</code></td>
+                            <td style="padding: 10px;">Space</td>
+                            <td style="padding: 10px;"><code>%20</code></td>
+                            <td style="padding: 10px;">Word separator in query strings</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 10px;"><code>/</code></td>
+                            <td style="padding: 10px;">Forward Slash</td>
+                            <td style="padding: 10px;"><code>%2F</code></td>
+                            <td style="padding: 10px;">Path segment delimiter</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 10px;"><code>:</code></td>
+                            <td style="padding: 10px;">Colon</td>
+                            <td style="padding: 10px;"><code>%3A</code></td>
+                            <td style="padding: 10px;">Protocol separator (<code>https:</code>)</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 10px;"><code>?</code></td>
+                            <td style="padding: 10px;">Question Mark</td>
+                            <td style="padding: 10px;"><code>%3F</code></td>
+                            <td style="padding: 10px;">Query string initiator</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 10px;"><code>&amp;</code></td>
+                            <td style="padding: 10px;">Ampersand</td>
+                            <td style="padding: 10px;"><code>%26</code></td>
+                            <td style="padding: 10px;">Parameter separator in query strings</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 10px;"><code>=</code></td>
+                            <td style="padding: 10px;">Equals</td>
+                            <td style="padding: 10px;"><code>%3D</code></td>
+                            <td style="padding: 10px;">Key-value separator in query strings</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 10px;"><code>#</code></td>
+                            <td style="padding: 10px;">Hash / Number Sign</td>
+                            <td style="padding: 10px;"><code>%23</code></td>
+                            <td style="padding: 10px;">Fragment anchor identifier</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 10px;"><code>+</code></td>
+                            <td style="padding: 10px;">Plus</td>
+                            <td style="padding: 10px;"><code>%2B</code></td>
+                            <td style="padding: 10px;">Often used as an alternate space symbol</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2>When Do You Need to Encode a URL?</h2>
+            <ul>
+                <li><strong>Passing a link inside another link:</strong> When a whole URL is a parameter value, for example in an OAuth <code>redirect_uri</code> or a share link, it must be encoded so its own question marks and ampersands do not break the outer URL.</li>
+                <li><strong>Search terms with spaces and symbols:</strong> A query like <code>fish &amp; chips</code> becomes <code>fish%20%26%20chips</code>. Without encoding, the ampersand would be read as the start of a new parameter.</li>
+                <li><strong>Non-English text in links:</strong> Words with accents (like <code>café</code>) or other scripts must be percent-encoded so servers and browsers read them the same way every time.</li>
+                <li><strong>Building API requests:</strong> REST APIs expect query values to be encoded. An unencoded space or hash in a request can cause a 400 Bad Request error or silently change what the API receives.</li>
+                <li><strong>Sharing links in emails and documents:</strong> Encoding keeps long links with special characters intact when they are copied, wrapped, or clicked from another app.</li>
+            </ul>
+
+            <h2>Difference Between encodeURIComponent and encodeURI</h2>
+            <p>
+                In web development, two distinct levels of encoding exist:
+            </p>
+            <ul>
+                <li><strong>Full URL Encoding (<code>encodeURI</code>):</strong> Encodes non-ASCII characters but preserves protocol delimiters (like <code>http://</code>, <code>/</code>, <code>?</code>, <code>#</code>, <code>&amp;</code>) because they serve valid structural roles in a complete web address.</li>
+                <li><strong>Component Encoding (<code>encodeURIComponent</code>):</strong> Encodes <em>all</em> reserved characters (including slashes, ampersands, colons, and question marks). This is the right choice when you need to pass an entire URL as a single parameter value inside another URL's query string.</li>
+            </ul>
+            <p>
+                A quick rule of thumb: encoding one value, use <code>encodeURIComponent</code>. Encoding a whole link you still want to work as a link, use <code>encodeURI</code>. For example, <code>hello world</code> becomes <code>hello%20world</code> with either mode, but <code>https://example.com/hello world</code> keeps its <code>https://</code> only under <code>encodeURI</code>.
+            </p>
+            <p style="margin-top: 1.5rem;">
+                Need to convert between other web encoding formats? Check out our <a href="url-decoder.html">URL Decoder</a>, encode special characters with the <a href="html-entity-encoder.html">HTML Entity Encoder</a>, convert binary strings with the <a href="base64-encoder.html">Base64 Encoder</a>, or clean unwanted characters with the <a href="text-cleaner.html">Text Cleaner</a>.
+            </p>
+        </div>
+    </section>
+
+    <section class="content-section related-tools">
+        <div class="container narrow">
+            <h2>Related tools</h2>
+            <p>Encoding a URL is only part of the job. These tools go well with the URL Encoder:</p>
+            <div class="tools-grid">
+                <a href="url-decoder.html" class="tool-card-item"><div><h3>URL Decoder</h3><p>Decode URL-encoded strings, percent encodings, and parse query parameters.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="base64-encoder.html" class="tool-card-item"><div><h3>Base64 Encoder</h3><p>Encode UTF-8 text into standard or URL-safe Base64 format.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="html-entity-encoder.html" class="tool-card-item"><div><h3>HTML Entity Encoder</h3><p>Encode special HTML characters into Named, Decimal, or Hexadecimal HTML entities.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="text-to-binary.html" class="tool-card-item"><div><h3>Text to Binary Converter</h3><p>Convert plain text into 8-bit binary code (0s and 1s).</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+        <div class="container narrow">
+            <h2>Frequently Asked Questions</h2>
+
+            <details>
+                <summary>What does a URL encoder do?</summary>
+                <p>A URL encoder converts characters that are not allowed in a URL into percent-encoded form. For example, a space becomes <code>%20</code>, an ampersand becomes <code>%26</code>, and a question mark becomes <code>%3F</code>, so the text can travel safely inside a link or an API request.</p>
+            </details>
+
+            <details>
+                <summary>What is the difference between encodeURI and encodeURIComponent?</summary>
+                <p><code>encodeURI</code> is for a complete URL: it keeps <code>https://</code>, slashes, question marks, and ampersands intact and only encodes spaces and non-ASCII characters. <code>encodeURIComponent</code> is for a single value inside a URL: it encodes every reserved character, so a whole link passed as a parameter does not break the outer URL. This tool offers both modes.</p>
+            </details>
+
+            <details>
+                <summary>Why is a space encoded as %20?</summary>
+                <p>Spaces are not allowed in URLs, so the percent-encoding standard (RFC 3986) represents a space as <code>%20</code>, the hexadecimal code for the space character in UTF-8. Some HTML forms use a plus sign (<code>+</code>) for spaces instead, but <code>%20</code> is the standard form for URLs.</p>
+            </details>
+
+            <details>
+                <summary>Do I need to encode a whole URL or just part of it?</summary>
+                <p>Encode just the part that carries user data, usually a query string value. If you encode a whole working link with <code>encodeURIComponent</code>, its slashes and colons will be encoded too and it will stop working as a link. Use the Encode Full URL mode for complete links.</p>
+            </details>
+
+            <details>
+                <summary>Is my URL data stored on your server?</summary>
+                <p>No. All encoding and decoding happens 100% locally in your browser using JavaScript. No URLs, query parameters, API keys, or private tokens are ever transmitted to or logged on our servers.</p>
+            </details>
+        </div>
+    </section>
+    <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "What does a URL encoder do?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A URL encoder converts characters that are not allowed in a URL into percent-encoded form. For example, a space becomes %20, an ampersand becomes %26, and a question mark becomes %3F, so the text can travel safely inside a link or an API request."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What is the difference between encodeURI and encodeURIComponent?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "encodeURI is for a complete URL: it keeps https://, slashes, question marks, and ampersands intact and only encodes spaces and non-ASCII characters. encodeURIComponent is for a single value inside a URL: it encodes every reserved character, so a whole link passed as a parameter does not break the outer URL. This tool offers both modes."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Why is a space encoded as %20?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Spaces are not allowed in URLs, so the percent-encoding standard (RFC 3986) represents a space as %20, the hexadecimal code for the space character in UTF-8. Some HTML forms use a plus sign (+) for spaces instead, but %20 is the standard form for URLs."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Do I need to encode a whole URL or just part of it?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Encode just the part that carries user data, usually a query string value. If you encode a whole working link with encodeURIComponent, its slashes and colons will be encoded too and it will stop working as a link. Use the Encode Full URL mode for complete links."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is my URL data stored on your server?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. All encoding and decoding happens 100% locally in your browser using JavaScript. No URLs, query parameters, API keys, or private tokens are ever transmitted to or logged on our servers."
+            }
+        }
+    ]
+}
+    </script>
+
+
+    <section class="tools-section">
+        <div class="container">
+            <h2>Explore More Free Text & Conversion Tools</h2>
+            <p class="subtitle">Fast, secure, and easy-to-use online text utilities built for creators and developers.</p>
+
+            <div class="tools-grid">
+                <a href="index.html" class="tool-card-item"><div><div class="tool-card-icon">Aa</div><h3>Text Case Converter</h3><p>Convert text between UPPERCASE, lowercase, Title Case, Sentence case and Capitalized case.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="character-counter.html" class="tool-card-item"><div><div class="tool-card-icon">#</div><h3>Character Counter</h3><p>Count total characters with and without spaces, words, sentences, and lines in real-time.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="word-counter.html" class="tool-card-item"><div><div class="tool-card-icon">W</div><h3>Word Counter Online</h3><p>Accurately count words, unique vocabulary, characters, reading time, and word frequency.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="sentence-counter.html" class="tool-card-item"><div><div class="tool-card-icon">.!?</div><h3>Sentence Counter</h3><p>Count sentences accurately, calculate average sentence length and readability metrics.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="reading-time-calculator.html" class="tool-card-item"><div><div class="tool-card-icon">⏱</div><h3>Reading Time Calculator</h3><p>Estimate reading and speaking time based on custom WPM reading speeds.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="decimal-to-hex.html" class="tool-card-item"><div><div class="tool-card-icon">0x</div><h3>Decimal to Hex Converter</h3><p>Convert base-10 decimal numbers to hexadecimal format with prefix and padding controls.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="text-reverser.html" class="tool-card-item"><div><div class="tool-card-icon">⇄</div><h3>Text Reverser</h3><p>Reverse text characters, word order, line order, or flip text upside down instantly.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="letter-counter.html" class="tool-card-item"><div><div class="tool-card-icon">L</div><h3>Letter Counter</h3><p>Accurately count total letters (A-Z), vowels, consonants, and analyze letter frequencies.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="line-counter.html" class="tool-card-item"><div><div class="tool-card-icon">≡</div><h3>Line Counter</h3><p>Count total lines, non-empty lines, empty lines, and add line numbers automatically.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="text-cleaner.html" class="tool-card-item"><div><div class="tool-card-icon">🧹</div><h3>Text Cleaner</h3><p>Clean duplicate spaces, strip HTML tags, remove empty lines, symbols, and numbers.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="alphabetical-sorter.html" class="tool-card-item"><div><div class="tool-card-icon">A-Z</div><h3>Alphabetical Order Sorter</h3><p>Sort lines or words alphabetically (A-Z / Z-A), remove duplicates, or sort by length.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="line-break-remover.html" class="tool-card-item"><div><div class="tool-card-icon">↵</div><h3>Line Break Remover</h3><p>Remove newlines, replace breaks with custom delimiters, and preserve paragraphs.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="title-capitalization.html" class="tool-card-item"><div><div class="tool-card-icon">Tt</div><h3>Title Capitalization Tool</h3><p>Convert text into proper title case following AP Style and Chicago style guidelines.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="text-formatter.html" class="tool-card-item"><div><div class="tool-card-icon">¶</div><h3>Text Formatter</h3><p>Format line prefixes, suffixes, paragraph indentations, and sentence spacing.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="whitespace-remover.html" class="tool-card-item"><div><div class="tool-card-icon">␣</div><h3>Whitespace Remover</h3><p>Remove all spaces, collapse multiple spaces, trim lines, and remove tab characters.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="word-frequency-counter.html" class="tool-card-item"><div><div class="tool-card-icon">📊</div><h3>Word Frequency Counter</h3><p>Analyze word frequency counts, filter stop words, and sort vocabulary density.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="html-entity-encoder.html" class="tool-card-item"><div><div class="tool-card-icon">&lt;&gt;</div><h3>HTML Entity Encoder</h3><p>Encode special HTML characters into Named, Decimal, or Hexadecimal HTML entities.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="base64-encoder.html" class="tool-card-item"><div><div class="tool-card-icon">B64</div><h3>Base64 Encoder</h3><p>Encode UTF-8 text or strings into standard or URL-safe Base64 format.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="base64-decoder.html" class="tool-card-item"><div><div class="tool-card-icon">🔓</div><h3>Base64 Decoder</h3><p>Decode Base64 string data back to readable UTF-8 text with input error validation.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="url-decoder.html" class="tool-card-item"><div><div class="tool-card-icon">🔗</div><h3>URL Decoder</h3><p>Decode URL-encoded strings, percent encodings, and parse query parameters.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="url-encoder.html" class="tool-card-item"><div><div class="tool-card-icon">🔗</div><h3>URL Encoder</h3><p>Encode URLs and text into safe percent-encoded format with encodeURIComponent or encodeURI.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="text-to-binary.html" class="tool-card-item"><div><div class="tool-card-icon">01</div><h3>Text to Binary Converter</h3><p>Convert plain text strings into 8-bit binary code (0s and 1s) with UTF-8 byte encoding.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2026 theconvertertool.com. All rights reserved.</p>
+        <p class="footer-links" style="margin-top: 8px; font-size: 0.88rem;">
+            <a href="about.html" style="color: var(--muted, #9eabc0); margin: 0 8px; text-decoration: none;">About</a> |
+            <a href="contact.html" style="color: var(--muted, #9eabc0); margin: 0 8px; text-decoration: none;">Contact</a> |
+            <a href="privacy-policy.html" style="color: var(--muted, #9eabc0); margin: 0 8px; text-decoration: none;">Privacy Policy</a> |
+            <a href="terms.html" style="color: var(--muted, #9eabc0); margin: 0 8px; text-decoration: none;">Terms &amp; Conditions</a>
+        </p>
+    </div>
+</footer>
+
+<script src="js/common.js" defer></script>
+<script>
+(function () {
+    var input = document.getElementById('inputText');
+    var alertBox = document.getElementById('alertBox');
+    var totalChars = document.getElementById('totalChars');
+
+    function updateStats() {
+        if (totalChars) totalChars.textContent = input.value.length;
+    }
+
+    function hideAlert() {
+        if (alertBox) alertBox.style.display = 'none';
+    }
+
+    function showAlert(message) {
+        if (!alertBox) return;
+        if (message) alertBox.textContent = message;
+        alertBox.style.display = 'block';
+    }
+
+    function convert(fn) {
+        var value = input.value;
+        if (!value) {
+            showAlert('Please enter some text or a URL to encode first.');
+            return;
+        }
+        try {
+            input.value = fn(value);
+            hideAlert();
+            updateStats();
+        } catch (err) {
+            showAlert('Unable to encode this input. Please check the text and try again.');
+        }
+    }
+
+    function decode() {
+        var value = input.value;
+        if (!value) {
+            showAlert('Please enter some text or a URL to decode first.');
+            return;
+        }
+        try {
+            input.value = decodeURIComponent(value.replace(/\+/g, ' '));
+            hideAlert();
+            updateStats();
+        } catch (err) {
+            showAlert('Invalid URI encoding detected. Unable to decode URI component.');
+        }
+    }
+
+    document.getElementById('encodeComponentBtn').addEventListener('click', function () {
+        convert(function (v) { return encodeURIComponent(v); });
+    });
+    document.getElementById('encodeFullBtn').addEventListener('click', function () {
+        convert(function (v) { return encodeURI(v); });
+    });
+    document.getElementById('decodeUrlBtn').addEventListener('click', decode);
+    document.getElementById('copyBtn').addEventListener('click', function () {
+        copyToClipboard(input.value, this);
+    });
+    document.getElementById('downloadBtn').addEventListener('click', function () {
+        downloadTextFile('url-encoded.txt', input.value);
+    });
+    document.getElementById('clearBtn').addEventListener('click', function () {
+        input.value = '';
+        hideAlert();
+        updateStats();
+        input.focus();
+    });
+    input.addEventListener('input', function () {
+        hideAlert();
+        updateStats();
+    });
+    updateStats();
+})();
+</script>
+</body>
+</html>
