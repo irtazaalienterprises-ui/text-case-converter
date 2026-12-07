@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-SXGC2PG51C"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('consent', 'default', {'ad_storage': 'denied', 'analytics_storage': 'denied'});
+        gtag('js', new Date());
+
+        gtag('config', 'G-SXGC2PG51C');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free HTML Entity Decoder online. Decode named, decimal and hex HTML entities back to plain characters instantly. Fast, private, no sign-up needed. Try it now.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="HTML Entity Decoder: Decode HTML Entities Online Free | The Converter Tool">
+    <meta property="og:description" content="Free HTML Entity Decoder online. Decode named, decimal and hex HTML entities back to plain characters instantly. Fast, private, no sign-up needed. Try it now.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="The Converter Tool">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="HTML Entity Decoder: Decode HTML Entities Online Free | The Converter Tool">
+    <meta name="twitter:description" content="Free HTML Entity Decoder online. Decode named, decimal and hex HTML entities back to plain characters instantly. Fast, private, no sign-up needed. Try it now.">
+
+    <link rel="canonical" href="https://theconvertertool.com/html-entity-decoder.html">
+    <meta property="og:url" content="https://theconvertertool.com/html-entity-decoder.html">
+    <meta property="og:image" content="https://theconvertertool.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://theconvertertool.com/og-image.png">
+    <title>HTML Entity Decoder: Decode HTML Entities Online Free | The Converter Tool</title>
+        <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "HTML Entity Decoder",
+        "url": "https://theconvertertool.com/html-entity-decoder.html",
+        "description": "Free HTML Entity Decoder online. Decode named, decimal and hex HTML entities back to plain characters instantly. Fast, private, no sign-up needed. Try it now.",
+        "applicationCategory": "UtilityApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript. Requires HTML5."
+    }
+    </script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav">
+        <a href="index.html" class="logo">The Converter <span>Tool</span></a>
+        <nav>
+            <a href="index.html">Case Converter</a>
+            <a href="character-counter.html">Character Counter</a>
+            <a href="word-counter.html">Word Counter</a>
+            <a href="sentence-counter.html">Sentence Counter</a>
+            <a href="reading-time-calculator.html">Reading Time</a>
+            <a href="decimal-to-hex.html">Decimal to Hex</a>
+            <a href="text-to-binary.html">Text to Binary</a>
+            <a href="text-reverser.html">Text Reverser</a>
+            <a href="letter-counter.html">Letter Counter</a>
+            <a href="line-counter.html">Line Counter</a>
+            <a href="text-cleaner.html">Text Cleaner</a>
+            <a href="alphabetical-sorter.html">Alphabetical Sorter</a>
+            <a href="line-break-remover.html">Line Break Remover</a>
+            <a href="title-capitalization.html">Title Capitalization</a>
+            <a href="text-formatter.html">Text Formatter</a>
+            <a href="whitespace-remover.html">Whitespace Remover</a>
+            <a href="word-frequency-counter.html">Word Frequency Counter</a>
+            <a href="html-entity-encoder.html">HTML Entity Encoder</a>
+            <a href="html-entity-decoder.html" class="active">HTML Entity Decoder</a>
+            <a href="base64-encoder.html">Base64 Encoder</a>
+            <a href="base64-decoder.html">Base64 Decoder</a>
+            <a href="url-decoder.html">URL Decoder</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container">
+            <div class="badge">FREE ONLINE TEXT TOOL</div>
+            <h1>HTML Entity <span>Decoder</span></h1>
+            <p class="hero-text">
+                Decode HTML entities back into plain, readable characters. Turn &amp;amp;, &amp;lt;, &amp;#169; and &amp;#x27; into &amp;, &lt;, &copy; and an apostrophe in one click.
+            </p>
+
+            <section id="converter" class="converter-card">
+                <div class="tool-header">
+                    <div>
+                        <h2>Decode HTML Entities</h2>
+                        <p>Enter entity-encoded HTML or text to decode it instantly.</p>
+                    </div>
+                </div>
+
+                <div id="alertBox" class="alert-box alert-danger" style="display:none; margin-bottom:1rem; padding:0.8rem; background:rgba(239,68,68,0.15); border:1px solid #ef4444; color:#fca5a5; border-radius:6px; font-size:0.9rem;">
+                    Please enter some entity-encoded text to decode first.
+                </div>
+
+                <textarea id="inputText" placeholder="Type or paste HTML entities here... e.g. &amp;lt;div&amp;gt;Tom &amp;amp; Jerry &amp;#169; 2026&amp;lt;/div&amp;gt;"></textarea>
+
+                <div class="action-buttons">
+                    <button id="decodeBtn" class="primary">Decode Entities</button>
+                    <button id="encodeBtn">Encode (Named Entities)</button>
+                    <button id="copyBtn">Copy Output</button>
+                    <button id="downloadBtn">Download TXT</button>
+                    <button id="clearBtn" class="danger">Clear</button>
+                </div>
+
+                <div class="stats" style="margin-top:1.5rem; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));">
+                    <div class="stat">
+                        <strong id="totalChars">0</strong>
+                        <span>Characters</span>
+                    </div>
+                    <div class="stat">
+                        <strong id="totalLines">0</strong>
+                        <span>Lines</span>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </section>
+
+    <section id="about" class="content-section">
+        <div class="container narrow">
+            <h2>What is HTML Entity Decoding?</h2>
+            <p>
+                An <strong>HTML Entity</strong> is a character sequence used in HTML and XML to represent reserved characters, invisible spaces, and symbols that are not readily available on standard keyboards. When a browser sees <code>&amp;lt;</code> it shows a less-than sign instead of opening a new HTML element. <strong>HTML entity decoding</strong> is the reverse step: it turns those entity references back into the plain characters they stand for, so encoded markup becomes readable text again.
+            </p>
+            <p>
+                Our free <strong>HTML Entity Decoder</strong> handles all three entity formats in one pass: <strong>Named Entities</strong> (e.g., <code>&amp;amp;</code>, <code>&amp;copy;</code>), <strong>Decimal Entities</strong> (e.g., <code>&amp;#38;</code>, <code>&amp;#169;</code>), and <strong>Hexadecimal Entities</strong> (e.g., <code>&amp;#x26;</code>, <code>&amp;#xA9;</code>). Paste encoded text and the tool restores the original characters instantly.
+            </p>
+
+            <h2>How to Decode HTML Entities Online</h2>
+            <ol>
+                <li><strong>Enter Your Encoded Text:</strong> Paste your entity-encoded HTML snippet, XML data, or scraped text into the input box above.</li>
+                <li><strong>Click Decode Entities:</strong> Every named, decimal, and hex entity code is converted back into its plain character at once. For example, <code>&amp;lt;div&amp;gt;</code> becomes <code>&lt;div&gt;</code> and <code>&amp;#169;</code> becomes &copy;.</li>
+                <li><strong>Copy or Download:</strong> Click <kbd>Copy Output</kbd> to copy the decoded text to your clipboard, or click <kbd>Download TXT</kbd> to save the file. Need the reverse direction? The <kbd>Encode (Named Entities)</kbd> button and our <a href="html-entity-encoder.html">HTML Entity Encoder</a> turn plain characters back into entities.</li>
+            </ol>
+
+            <h2>Named vs. Numeric Entities: What Gets Decoded</h2>
+            <p>
+                Entities come in three forms, and all three decode to the same character:
+            </p>
+            <ul>
+                <li><strong>Named Entities:</strong> Easy for humans to read and remember (e.g., <code>&amp;copy;</code> for &copy; or <code>&amp;trade;</code> for &trade;). Supported across all modern HTML5 browsers.</li>
+                <li><strong>Decimal Entities:</strong> Use the character's Unicode code point in base 10 (such as <code>&amp;#60;</code> for &lt; or <code>&amp;#169;</code> for &copy;). They work in XML, SVG, and RSS, where only five named entities are recognised.</li>
+                <li><strong>Hexadecimal Entities:</strong> Use the same code point in base 16 (such as <code>&amp;#x3C;</code> for &lt; or <code>&amp;#xA9;</code> for &copy;). Common in output from scrapers and code generators.</li>
+            </ul>
+
+            <h2>The 5 Essential Entities Quick Reference</h2>
+            <p>The table below lists the five entities every web developer meets first, plus three common symbols:</p>
+            <div style="overflow-x: auto; margin-top: 1rem;">
+                <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid var(--border); background: rgba(255,255,255,0.03);">
+                            <th style="padding: 10px;">Character</th>
+                            <th style="padding: 10px;">Description</th>
+                            <th style="padding: 10px;">Named Entity</th>
+                            <th style="padding: 10px;">Decimal Entity</th>
+                            <th style="padding: 10px;">Hex Entity</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 10px;"><code>&amp;</code></td>
+                            <td style="padding: 10px;">Ampersand</td>
+                            <td style="padding: 10px;"><code>&amp;amp;</code></td>
+                            <td style="padding: 10px;"><code>&amp;#38;</code></td>
+                            <td style="padding: 10px;"><code>&amp;#x26;</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 10px;"><code>&lt;</code></td>
+                            <td style="padding: 10px;">Less Than</td>
+                            <td style="padding: 10px;"><code>&amp;lt;</code></td>
+                            <td style="padding: 10px;"><code>&amp;#60;</code></td>
+                            <td style="padding: 10px;"><code>&amp;#x3C;</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 10px;"><code>&gt;</code></td>
+                            <td style="padding: 10px;">Greater Than</td>
+                            <td style="padding: 10px;"><code>&amp;gt;</code></td>
+                            <td style="padding: 10px;"><code>&amp;#62;</code></td>
+                            <td style="padding: 10px;"><code>&amp;#x3E;</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 10px;"><code>&quot;</code></td>
+                            <td style="padding: 10px;">Double Quote</td>
+                            <td style="padding: 10px;"><code>&amp;quot;</code></td>
+                            <td style="padding: 10px;"><code>&amp;#34;</code></td>
+                            <td style="padding: 10px;"><code>&amp;#x22;</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 10px;"><code>&#39;</code></td>
+                            <td style="padding: 10px;">Single Quote / Apostrophe</td>
+                            <td style="padding: 10px;"><code>&amp;apos;</code></td>
+                            <td style="padding: 10px;"><code>&amp;#39;</code></td>
+                            <td style="padding: 10px;"><code>&amp;#x27;</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 10px;"><code>&nbsp;</code></td>
+                            <td style="padding: 10px;">Non-Breaking Space</td>
+                            <td style="padding: 10px;"><code>&amp;nbsp;</code></td>
+                            <td style="padding: 10px;"><code>&amp;#160;</code></td>
+                            <td style="padding: 10px;"><code>&amp;#xA0;</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 10px;"><code>&copy;</code></td>
+                            <td style="padding: 10px;">Copyright Symbol</td>
+                            <td style="padding: 10px;"><code>&amp;copy;</code></td>
+                            <td style="padding: 10px;"><code>&amp;#169;</code></td>
+                            <td style="padding: 10px;"><code>&amp;#xA9;</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 10px;"><code>&mdash;</code></td>
+                            <td style="padding: 10px;">Em Dash</td>
+                            <td style="padding: 10px;"><code>&amp;mdash;</code></td>
+                            <td style="padding: 10px;"><code>&amp;#8212;</code></td>
+                            <td style="padding: 10px;"><code>&amp;#x2014;</code></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2>When Do You Need to Decode HTML Entities?</h2>
+            <ul>
+                <li><strong>Reading scraped web content:</strong> When scraping web pages or consuming third-party API data, text often arrives entity-encoded. Decoding restores natural, human-readable sentences.</li>
+                <li><strong>Cleaning up copied code and text:</strong> Text copied from a page source or a CMS database may be full of <code>&amp;amp;</code> and <code>&amp;quot;</code>. Decoding it makes the text editable again.</li>
+                <li><strong>Fixing double-encoded content:</strong> Content that was encoded twice shows up as <code>&amp;amp;lt;</code> instead of <code>&lt;</code>. Run the decoder once to peel off one layer, and again if a second layer remains.</li>
+                <li><strong>Preparing text for search and analysis:</strong> Word counts, keyword checks, and text analysis all work better on decoded text, because <code>&amp;copy;</code> and &copy; should count as the same symbol.</li>
+                <li><strong>Viewing escaped markup as real markup:</strong> Tutorials and documentation often show code as entities so browsers display it. Decoding turns <code>&amp;lt;div&amp;gt;</code> back into a real <code>&lt;div&gt;</code> tag you can copy into your own code.</li>
+            </ul>
+            <p style="margin-top: 1.5rem;">
+                Looking for complementary encoding and text tools? Try our companion <a href="html-entity-encoder.html">HTML Entity Encoder</a>, decode web links with the <a href="url-decoder.html">URL Decoder</a>, inspect byte values with the <a href="text-to-binary.html">Text to Binary Converter</a>, or strip HTML tags with the <a href="text-cleaner.html">Text Cleaner</a>.
+            </p>
+        </div>
+    </section>
+
+    <section class="content-section related-tools">
+        <div class="container narrow">
+            <h2>Related tools</h2>
+            <p>Decoding HTML is only part of working with markup. These tools go well with the HTML Entity Decoder:</p>
+            <div class="tools-grid">
+                <a href="html-entity-encoder.html" class="tool-card-item"><div><h3>HTML Entity Encoder</h3><p>Encode special HTML characters into Named, Decimal, or Hexadecimal HTML entities.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="url-decoder.html" class="tool-card-item"><div><h3>URL Decoder</h3><p>Decode URL-encoded strings, percent encodings, and parse query parameters.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="base64-decoder.html" class="tool-card-item"><div><h3>Base64 Decoder</h3><p>Decode Base64 data back to readable UTF-8 text.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="text-cleaner.html" class="tool-card-item"><div><h3>Text Cleaner</h3><p>Clean duplicate spaces, strip HTML tags, remove empty lines, symbols, and numbers.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+        <div class="container narrow">
+            <h2>Frequently Asked Questions</h2>
+
+            <details>
+                <summary>What does an HTML entity decoder do?</summary>
+                <p>An HTML entity decoder turns entity references back into the plain characters they represent. For example, <code>&amp;amp;</code> becomes <code>&amp;</code>, <code>&amp;lt;</code> becomes <code>&lt;</code>, and <code>&amp;#169;</code> becomes the copyright symbol &copy;. It works with named, decimal, and hexadecimal entities.</p>
+            </details>
+
+            <details>
+                <summary>What is the difference between named, decimal, and hexadecimal entities?</summary>
+                <p>Named entities use English words (like <code>&amp;lt;</code>), making them easy for developers to recognise. Decimal (<code>&amp;#60;</code>) and hexadecimal (<code>&amp;#x3C;</code>) entities use the character's numerical Unicode code point, which keeps them working in XML, SVG, and RSS files where most named entities are not allowed. This decoder handles all three forms.</p>
+            </details>
+
+            <details>
+                <summary>Why is my scraped text full of &amp;amp; and &amp;quot;?</summary>
+                <p>Web pages store reserved characters as entities so browsers do not mistake them for markup. When you scrape a page or read raw data from an API, you get the encoded form. Paste it into this decoder and it is restored to normal readable text.</p>
+            </details>
+
+            <details>
+                <summary>Can this tool decode double-encoded entities?</summary>
+                <p>Yes, in two passes. Double-encoded text like <code>&amp;amp;lt;</code> decodes to <code>&amp;lt;</code> on the first click and to <code>&lt;</code> on the second. Click Decode Entities again if the output still shows entity codes.</p>
+            </details>
+
+            <details>
+                <summary>Is my text stored on your server?</summary>
+                <p>No. All decoding happens 100% locally in your browser using JavaScript. No HTML, code, or text you paste is ever transmitted to or logged on our servers.</p>
+            </details>
+        </div>
+    </section>
+    <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "What does an HTML entity decoder do?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An HTML entity decoder turns entity references back into the plain characters they represent. For example, &amp; becomes &, &lt; becomes <, and &#169; becomes the copyright symbol. It works with named, decimal, and hexadecimal entities."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What is the difference between named, decimal, and hexadecimal entities?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Named entities use English words (like &lt;), making them easy for developers to recognise. Decimal (&#60;) and hexadecimal (&#x3C;) entities use the character's numerical Unicode code point, which keeps them working in XML, SVG, and RSS files where most named entities are not allowed. This decoder handles all three forms."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Why is my scraped text full of &amp; and &quot;?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Web pages store reserved characters as entities so browsers do not mistake them for markup. When you scrape a page or read raw data from an API, you get the encoded form. Paste it into this decoder and it is restored to normal readable text."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can this tool decode double-encoded entities?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, in two passes. Double-encoded text like &amp;lt; decodes to &lt; on the first click and to < on the second. Click Decode Entities again if the output still shows entity codes."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is my text stored on your server?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. All decoding happens 100% locally in your browser using JavaScript. No HTML, code, or text you paste is ever transmitted to or logged on our servers."
+            }
+        }
+    ]
+}
+    </script>
+
+
+    <section class="tools-section">
+        <div class="container">
+            <h2>Explore More Free Text & Conversion Tools</h2>
+            <p class="subtitle">Fast, secure, and easy-to-use online text utilities built for creators and developers.</p>
+
+            <div class="tools-grid">
+                <a href="index.html" class="tool-card-item"><div><div class="tool-card-icon">Aa</div><h3>Text Case Converter</h3><p>Convert text between UPPERCASE, lowercase, Title Case, Sentence case and Capitalized case.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="character-counter.html" class="tool-card-item"><div><div class="tool-card-icon">#</div><h3>Character Counter</h3><p>Count total characters with and without spaces, words, sentences, and lines in real-time.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="word-counter.html" class="tool-card-item"><div><div class="tool-card-icon">W</div><h3>Word Counter Online</h3><p>Accurately count words, unique vocabulary, characters, reading time, and word frequency.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="sentence-counter.html" class="tool-card-item"><div><div class="tool-card-icon">.!?</div><h3>Sentence Counter</h3><p>Count sentences accurately, calculate average sentence length and readability metrics.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="reading-time-calculator.html" class="tool-card-item"><div><div class="tool-card-icon">⏱</div><h3>Reading Time Calculator</h3><p>Estimate reading and speaking time based on custom WPM reading speeds.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="decimal-to-hex.html" class="tool-card-item"><div><div class="tool-card-icon">0x</div><h3>Decimal to Hex Converter</h3><p>Convert base-10 decimal numbers to hexadecimal format with prefix and padding controls.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="text-reverser.html" class="tool-card-item"><div><div class="tool-card-icon">⇄</div><h3>Text Reverser</h3><p>Reverse text characters, word order, line order, or flip text upside down instantly.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="letter-counter.html" class="tool-card-item"><div><div class="tool-card-icon">L</div><h3>Letter Counter</h3><p>Accurately count total letters (A-Z), vowels, consonants, and analyze letter frequencies.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="line-counter.html" class="tool-card-item"><div><div class="tool-card-icon">≡</div><h3>Line Counter</h3><p>Count total lines, non-empty lines, empty lines, and add line numbers automatically.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="text-cleaner.html" class="tool-card-item"><div><div class="tool-card-icon">🧹</div><h3>Text Cleaner</h3><p>Clean duplicate spaces, strip HTML tags, remove empty lines, symbols, and numbers.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="alphabetical-sorter.html" class="tool-card-item"><div><div class="tool-card-icon">A-Z</div><h3>Alphabetical Order Sorter</h3><p>Sort lines or words alphabetically (A-Z / Z-A), remove duplicates, or sort by length.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="line-break-remover.html" class="tool-card-item"><div><div class="tool-card-icon">↵</div><h3>Line Break Remover</h3><p>Remove newlines, replace breaks with custom delimiters, and preserve paragraphs.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="title-capitalization.html" class="tool-card-item"><div><div class="tool-card-icon">Tt</div><h3>Title Capitalization Tool</h3><p>Convert text into proper title case following AP Style and Chicago style guidelines.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="text-formatter.html" class="tool-card-item"><div><div class="tool-card-icon">¶</div><h3>Text Formatter</h3><p>Format line prefixes, suffixes, paragraph indentations, and sentence spacing.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="whitespace-remover.html" class="tool-card-item"><div><div class="tool-card-icon">␣</div><h3>Whitespace Remover</h3><p>Remove all spaces, collapse multiple spaces, trim lines, and remove tab characters.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="word-frequency-counter.html" class="tool-card-item"><div><div class="tool-card-icon">📊</div><h3>Word Frequency Counter</h3><p>Analyze word frequency counts, filter stop words, and sort vocabulary density.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="html-entity-encoder.html" class="tool-card-item"><div><div class="tool-card-icon">&lt;&gt;</div><h3>HTML Entity Encoder</h3><p>Encode special HTML characters into Named, Decimal, or Hexadecimal HTML entities.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="html-entity-decoder.html" class="tool-card-item"><div><div class="tool-card-icon">&lt;&gt;</div><h3>HTML Entity Decoder</h3><p>Decode named, decimal, and hex HTML entities back to plain readable characters.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="base64-encoder.html" class="tool-card-item"><div><div class="tool-card-icon">B64</div><h3>Base64 Encoder</h3><p>Encode UTF-8 text or strings into standard or URL-safe Base64 format.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="base64-decoder.html" class="tool-card-item"><div><div class="tool-card-icon">🔓</div><h3>Base64 Decoder</h3><p>Decode Base64 string data back to readable UTF-8 text with input error validation.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="url-decoder.html" class="tool-card-item"><div><div class="tool-card-icon">🔗</div><h3>URL Decoder</h3><p>Decode URL-encoded strings, percent encodings, and parse query parameters.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+                <a href="text-to-binary.html" class="tool-card-item"><div><div class="tool-card-icon">01</div><h3>Text to Binary Converter</h3><p>Convert plain text strings into 8-bit binary code (0s and 1s) with UTF-8 byte encoding.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2026 theconvertertool.com. All rights reserved.</p>
+        <p class="footer-links" style="margin-top: 8px; font-size: 0.88rem;">
+            <a href="about.html" style="color: var(--muted, #9eabc0); margin: 0 8px; text-decoration: none;">About</a> |
+            <a href="contact.html" style="color: var(--muted, #9eabc0); margin: 0 8px; text-decoration: none;">Contact</a> |
+            <a href="privacy-policy.html" style="color: var(--muted, #9eabc0); margin: 0 8px; text-decoration: none;">Privacy Policy</a> |
+            <a href="terms.html" style="color: var(--muted, #9eabc0); margin: 0 8px; text-decoration: none;">Terms &amp; Conditions</a>
+        </p>
+    </div>
+</footer>
+
+<script src="js/common.js" defer></script>
+<script>
+(function () {
+    var input = document.getElementById('inputText');
+    var alertBox = document.getElementById('alertBox');
+    var totalChars = document.getElementById('totalChars');
+    var totalLines = document.getElementById('totalLines');
+
+    function updateStats() {
+        var value = input.value;
+        if (totalChars) totalChars.textContent = value.length;
+        if (totalLines) totalLines.textContent = value ? value.split('\n').length : 0;
+    }
+
+    function hideAlert() {
+        if (alertBox) alertBox.style.display = 'none';
+    }
+
+    function showAlert(message) {
+        if (!alertBox) return;
+        if (message) alertBox.textContent = message;
+        alertBox.style.display = 'block';
+    }
+
+    function decodeEntities(text) {
+        var temp = document.createElement('textarea');
+        temp.innerHTML = text;
+        return temp.value;
+    }
+
+    function encodeNamed(text) {
+        return text
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    document.getElementById('decodeBtn').addEventListener('click', function () {
+        if (!input.value) {
+            showAlert('Please enter some entity-encoded text to decode first.');
+            return;
+        }
+        input.value = decodeEntities(input.value);
+        hideAlert();
+        updateStats();
+    });
+    document.getElementById('encodeBtn').addEventListener('click', function () {
+        if (!input.value) {
+            showAlert('Please enter some text to encode first.');
+            return;
+        }
+        input.value = encodeNamed(input.value);
+        hideAlert();
+        updateStats();
+    });
+    document.getElementById('copyBtn').addEventListener('click', function () {
+        copyToClipboard(input.value, this);
+    });
+    document.getElementById('downloadBtn').addEventListener('click', function () {
+        downloadTextFile('html-entities-decoded.txt', input.value);
+    });
+    document.getElementById('clearBtn').addEventListener('click', function () {
+        input.value = '';
+        hideAlert();
+        updateStats();
+        input.focus();
+    });
+    input.addEventListener('input', function () {
+        hideAlert();
+        updateStats();
+    });
+    updateStats();
+})();
+</script>
+</body>
+</html>
