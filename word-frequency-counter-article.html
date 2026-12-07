@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how a word frequency counter finds your most used words, checks keyword density, spots repeated words and measures vocabulary variety, free online.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Word Frequency Counter Guide | The Converter Tool">
+    <meta property="og:description" content="Learn how a word frequency counter finds your most used words, checks keyword density, spots repeated words and measures vocabulary variety, free online.">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="The Converter Tool">
+    <meta property="og:url" content="https://theconvertertool.com/word-frequency-counter-article.html">
+    <meta property="og:image" content="https://theconvertertool.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://theconvertertool.com/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Word Frequency Counter Guide | The Converter Tool">
+    <meta name="twitter:description" content="Learn how a word frequency counter finds your most used words, checks keyword density, spots repeated words and measures vocabulary variety, free online.">
+    <link rel="canonical" href="https://theconvertertool.com/word-frequency-counter-article.html">
+    <title>Word Frequency Counter Guide | The Converter Tool</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Article JSON-LD Schema -->
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Word Frequency Counter Guide | The Converter Tool",
+    "description": "Learn how a word frequency counter finds your most used words, checks keyword density, spots repeated words and measures vocabulary variety, free online.",
+    "url": "https://theconvertertool.com/word-frequency-counter-article.html",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "author": {
+        "@type": "Organization",
+        "name": "The Converter Tool",
+        "url": "https://theconvertertool.com/"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "The Converter Tool",
+        "url": "https://theconvertertool.com/",
+        "logo": "https://theconvertertool.com/favicon.ico"
+    },
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://theconvertertool.com/word-frequency-counter-article.html"
+    }
+}
+    </script>
+
+    <!-- FAQ JSON-LD Schema -->
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "How many times does a word appear in my text?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Paste your text into a word frequency counter and it shows a ranked table of every word with its exact count and percentage. The word at the top is the one you used most."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What is a good keyword density for SEO?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "About 1 to 2 percent is a sensible target for most pages, which means your main keyword appears once or twice in every 100 words. Higher densities start to look forced. Write naturally first, then check the density and trim repeats."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What are stop words in a word frequency counter?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Stop words are very common words like the, and, of, to and in. They appear in almost every text, so they usually sit at the top of a frequency table without telling you anything useful. Most counters let you hide them."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What is an n-gram frequency counter?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An n-gram counter counts phrases of two or more words instead of single words. A 2-gram is a two-word phrase like digital marketing, and a 3-gram is a three-word phrase like search engine optimization."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is the word frequency counter free to use?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, our Word Frequency Counter is completely free. There is no account, no signup and no limit on how often you use it. Your text is processed in your own browser and is never uploaded or stored."
+            }
+        }
+    ]
+}
+    </script>
+    <style>
+/* Editorial Knowledge Base Styling */
+body { line-height: 1.7; }
+.hero { padding: 38px 0 28px !important; text-align: center; }
+.hero .badge {
+    display: inline-block;
+    padding: 6px 14px;
+    background: rgba(101, 217, 242, 0.12);
+    border: 1px solid rgba(101, 217, 242, 0.35);
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: var(--accent, #65d9f2);
+    margin-bottom: 14px;
+}
+.hero h1 {
+    font-size: clamp(2rem, 4.2vw, 2.75rem) !important;
+    line-height: 1.2 !important;
+    margin: 0 auto 14px !important;
+    letter-spacing: -0.025em;
+    max-width: 920px;
+}
+.hero .hero-subtitle {
+    max-width: 780px;
+    margin: 0 auto !important;
+    font-size: 1.08rem;
+    line-height: 1.6;
+    color: var(--text-muted, #94a3b8);
+}
+.content-section { padding: 28px 0 52px !important; }
+.content-section .container.narrow { max-width: 880px !important; }
+.content-section h2 {
+    font-size: clamp(1.35rem, 2.5vw, 1.7rem) !important;
+    line-height: 1.3 !important;
+    margin: 40px 0 16px !important;
+    letter-spacing: -0.015em;
+    color: var(--heading, #f8fafc);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-bottom: 8px;
+}
+.content-section h2:first-of-type { margin-top: 0 !important; }
+.content-section h3 {
+    font-size: 1.22rem !important;
+    margin: 24px 0 10px !important;
+    color: var(--accent, #65d9f2);
+}
+.content-section p { margin: 0 0 14px !important; line-height: 1.75 !important; }
+.content-section ol, .content-section ul { margin: 10px 0 20px !important; padding-left: 1.5rem !important; }
+.content-section li { margin-bottom: 8px !important; line-height: 1.65 !important; }
+
+/* Call-to-Action (CTA) Box */
+.cta-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: linear-gradient(135deg, rgba(101, 217, 242, 0.12) 0%, rgba(30, 41, 59, 0.7) 100%);
+    border: 1px solid rgba(101, 217, 242, 0.35);
+    border-radius: 12px;
+    padding: 22px 26px;
+    margin: 28px 0 34px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+.cta-content { display: flex; align-items: flex-start; gap: 16px; flex: 1; }
+.cta-icon { font-size: 2.2rem; line-height: 1; }
+.cta-text .cta-title { margin: 0 0 6px !important; font-size: 1.25rem !important; font-weight: 700; color: #fff !important; }
+.cta-text p { margin: 0 !important; font-size: 0.95rem; line-height: 1.5 !important; color: var(--text-muted, #94a3b8); }
+.cta-button {
+    display: inline-block;
+    white-space: nowrap;
+    padding: 12px 22px;
+    background: var(--accent, #65d9f2);
+    color: #0b1120 !important;
+    font-weight: 700;
+    font-size: 0.98rem;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(101, 217, 242, 0.35);
+}
+@media (max-width: 680px) {
+    .cta-banner { flex-direction: column; align-items: stretch; text-align: left; padding: 18px; }
+    .cta-button { text-align: center; width: 100%; box-sizing: border-box; }
+}
+
+/* Data Tables */
+.table-wrapper { overflow-x: auto; margin: 18px 0 28px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, 0.1); }
+.content-section table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.95rem; }
+.content-section th { background: rgba(255, 255, 255, 0.05); color: #fff; font-weight: 700; padding: 12px 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+.content-section td { padding: 12px 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+.content-section tr:last-child td { border-bottom: none; }
+.content-section tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.02); }
+
+/* Empirical Test Case Card */
+.test-card {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-left: 4px solid var(--accent, #65d9f2);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 16px 0 22px;
+}
+.test-card h3 { margin: 0 0 8px; font-size: 1.08rem; color: #fff; }
+.test-card code { background: rgba(0, 0, 0, 0.3); padding: 3px 6px; border-radius: 4px; font-size: 0.92rem; color: #65d9f2; }
+.test-stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-top: 10px; }
+.test-stat-item { background: rgba(0,0,0,0.2); padding: 8px 10px; border-radius: 6px; text-align: center; }
+.test-stat-item strong { display: block; font-size: 1.15rem; color: #fff; }
+.test-stat-item span { font-size: 0.78rem; color: var(--text-muted, #94a3b8); }
+
+/* Step-by-Step Card */
+.steps-card {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 22px 26px;
+    margin: 18px 0 28px;
+}
+.steps-card ol { margin: 0; padding-left: 1.4rem; }
+.steps-card li { margin-bottom: 14px; }
+.steps-card li:last-child { margin-bottom: 0; }
+
+/* FAQ Accordions */
+.content-section details { padding: 14px 18px; margin: 10px 0; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 9px; background: rgba(255, 255, 255, 0.02); }
+.content-section summary { cursor: pointer; font-weight: 650; font-size: 1.05rem; color: #fff; }
+.content-section details p { margin: 12px 0 0 !important; color: var(--text-muted, #94a3b8); }
+
+/* Comparison preview */
+.comparison-layout { display: flex; flex-direction: column; align-items: center; gap: 14px; margin: 22px auto 32px; max-width: 780px; }
+.comparison-layout .article-example-image { width: 100%; margin: 0 !important; display: flex; justify-content: center; }
+.comparison-layout .comparison-shot { display: block; width: 100%; max-width: 720px; height: auto; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.2); }
+.versus-divider { display: flex; align-items: center; justify-content: center; gap: 14px; width: 100%; color: var(--accent, #65d9f2); font-size: 13px; font-weight: 900; letter-spacing: 2px; }
+.versus-divider::before, .versus-divider::after { content: ""; height: 1px; flex: 1; max-width: 180px; background: linear-gradient(90deg, transparent, rgba(101,217,242,0.5), transparent); }
+
+.tools-grid { gap: 14px !important; margin-top: 14px; }
+    </style>
+</head>
+<body>
+<header class="site-header">
+    <div class="container nav">
+        <a href="index.html" class="logo">Text<span>Case</span></a>
+        <nav>
+            <a href="index.html">Case Converter</a>
+            <a href="character-counter.html">Character Counter</a>
+            <a href="word-counter.html">Word Counter</a>
+            <a href="sentence-counter.html">Sentence Counter</a>
+            <a href="reading-time-calculator.html">Reading Time</a>
+            <a href="decimal-to-hex.html">Decimal to Hex</a>
+            <a href="text-to-binary.html">Text to Binary</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+<section class="hero">
+    <div class="container">
+        <span class="badge">GUIDE &amp; TUTORIAL</span>
+        <h1>Word Frequency Counter: Find Your Most Used Words</h1>
+        <p class="hero-subtitle">
+            A practical guide to word frequency: find your most used words, check keyword density, spot repetition in essays, and measure your vocabulary with a free online counter.
+        </p>
+    </div>
+</section>
+
+<section class="content-section">
+    <div class="container narrow">
+
+
+        <!-- Top Call to Action -->
+        <aside class="cta-banner" role="region" aria-label="Tool Link">
+            <div class="cta-content">
+                <div class="cta-icon" aria-hidden="true">W</div>
+                <div class="cta-text">
+                    <div class="cta-title">Need to check your most used words?</div>
+                    <p>Use our free word frequency counter to see a ranked list of every word in your text.</p>
+                </div>
+            </div>
+            <a href="word-frequency-counter.html" class="cta-button">Open Word Frequency Counter &rarr;</a>
+        </aside>
+
+        <h2>What Is a Word Frequency Counter?</h2>
+        <p>A word frequency counter reads a piece of text and counts how many times each word appears in it. You paste your writing into the box, and the tool returns a ranked table, with the most used words at the top. Each row shows the word, its count, and its share of the whole text.</p>
+        <p>A plain <a href="word-counter.html">word counter</a> tells you the total length of a text. A word frequency counter goes further and opens up the text itself. Two essays can both be 1,000 words long, but one might use the word "important" 14 times while the other uses it twice. It is also called a word frequency analyser, a most used words counter, a repeated words counter and a word occurrence counter.</p>
+        <p>Our <a href="word-frequency-counter.html">free word frequency counter</a> works entirely in your browser, with no account and no upload. Your text is never stored.</p>
+
+        <h2>How Does a Word Frequency Counter Work?</h2>
+        <p>The counting itself is straightforward. The tool splits your text into words, normalises them so "Marketing", "marketing" and "marketing," count as the same word, and counts how many times each one appears. Results are sorted from the highest count to the lowest, with a percentage for each word, because a raw count means little without the size of the text.</p>
+        <div class="steps-card">
+            <ol>
+                <li><strong>Paste your text:</strong> copy the whole article or essay into the <a href="word-frequency-counter.html">word frequency counter</a>. Long texts work fine.</li>
+                <li><strong>Hide stop words if you want:</strong> switch on the filter to remove words like the, and and of, so content words rise to the top of the table.</li>
+                <li><strong>Read the ranked table:</strong> the top 10 to 20 rows are the words that define your text.</li>
+                <li><strong>Search for a specific word:</strong> find your keyword in the table and note its count and percentage.</li>
+                <li><strong>Act on what you find:</strong> replace overused words or trim a keyword that appears too often, then re-check the edited text.</li>
+            </ol>
+        </div>
+        <h2>Reading a Frequency Table</h2>
+        <p>A frequency table has three columns: the word, its count, and its percentage of all words. Here is an example from a short paragraph about gardening, with 60 words in total:</p>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr><th>Word</th><th>Count</th><th>Percentage</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>plants</td><td>6</td><td>10.0%</td></tr>
+                    <tr><td>water</td><td>4</td><td>6.7%</td></tr>
+                    <tr><td>soil</td><td>3</td><td>5.0%</td></tr>
+                    <tr><td>sunlight</td><td>2</td><td>3.3%</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p>Here, "plants" is the main topic at 10 percent of the text, a high share for one word. A healthy table has a long tail, with many words appearing once or twice. The real story of your text lives in the first ten content words, so if those words do not match the topic you meant to write about, the text has drifted.</p>
+
+        <h2>Stop Words: The Words You Should Ignore</h2>
+        <p>Stop words are the small glue words of English: the, and, of, to, in, a, is, that, it, for, on, with, as, are, was. They appear in almost every text and carry almost no information about your topic, so without a filter, the top five rows of a frequency table are almost always stop words. That is useless for analysis, which is why counters let you hide them with one click.</p>
+        <p>Hiding stop words does not change your text, only the table, so you see the words that actually carry meaning. With them, the top of the table says "the, and, of". Without them, it says the words your article is really about, like "climate", "policy" or "budget".</p>
+
+        <h2>Keyword Density and SEO</h2>
+        <p>A word frequency counter doubles as a free keyword density checker. Density is the percentage of your text made up of one keyword: the keyword count divided by the total word count, times 100. If a 1,000-word article uses "best running shoes" 12 times, the density is 1.2 percent.</p>
+        <p>There is no magic density that guarantees a ranking. But density is still a useful check. Near zero, the page barely mentions its topic. Very high, the keyword has been forced into sentences where it does not belong, which reads badly and can look like spam.</p>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr><th>Keyword density</th><th>What it usually means</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Below 0.5%</td><td>The keyword is barely present, so the topic is unclear.</td></tr>
+                    <tr><td>0.5% to 1%</td><td>Light coverage, fine for a long article on a broad topic.</td></tr>
+                    <tr><td>1% to 2%</td><td>A sensible target for most pages.</td></tr>
+                    <tr><td>Above 3%</td><td>Often reads as stuffed. Replace some repeats.</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p>Use density as a check after writing, not a target while writing. Write naturally, then paste the article into the <a href="word-frequency-counter.html">word frequency counter</a> and look at your main keyword. Between 1 and 2 percent, you are in good shape. Far above that, replace some occurrences with pronouns or synonyms.</p>
+
+        <h2>Repeated Words in Essays and School Work</h2>
+        <p>For students, the most common use of a word frequency counter is finding the most frequent words in an essay. Repetition is easy to fix and hard to spot in your own writing, because the same words keep coming back. A frequency table shows you exactly which ones. Common offenders are "very", "really", "important", "good", "thing", "people" and "shows". None of these words is wrong, but used ten times in one essay they make the writing feel flat.</p>
+        <p>Take the top five content words from your table and ask whether a more precise word would do the job better. "Important" might become "essential" or "critical", and "shows" might become "demonstrates" or "proves". Replace just enough that no single vague word dominates the essay.</p>
+        <h2>N-Grams: Finding Repeated Phrases</h2>
+        <p>Single words only tell half the story. An n-gram frequency counter counts phrases of two or more words, where repeated ideas hide. A 2-gram is a two-word phrase, like "digital marketing", and a 3-gram is a three-word phrase, like "search engine optimization". If your essay uses "in my opinion" eight times, a single-word counter will not flag it, because "my" and "opinion" look harmless on their own.</p>
+        <p>This matters for SEO too. Search engines rank pages for phrases, not just single words, so the 2-gram and 3-gram tables show which phrases your page is actually targeting. If your target phrase appears only once in a 1,500-word article, the page is not really about that phrase. If it appears 20 times, the phrasing may be forced. The same 1 to 2 percent guide is a reasonable starting point for phrases.</p>
+        <p>To use n-grams in editing, look at the top five 2-grams and 3-grams: do these phrases match your topic, and are you leaning on one phrase as a crutch? Stock phrases like "at the end of the day" are easy to cut once the table points them out.</p>
+
+        <h2>Type-Token Ratio: Measuring Vocabulary Variety</h2>
+        <p>Type-token ratio sounds technical, but the idea is simple. Count the total words in a text, that is the tokens. Then count how many different words appear, that is the types. Divide the types by the tokens, and you have the ratio. A text of 100 words with 60 different words has a ratio of 0.60, and one with only 40 different words has a ratio of 0.40. The higher the number, the more varied the vocabulary.</p>
+        <p>A low ratio means you are using the same words again and again, which usually makes writing feel repetitive. A very high ratio can mean the opposite, that the writing jumps between too many different terms. Most natural writing sits in the middle. For a 500-word essay, a ratio around 0.50 to 0.60 is typical. For a 2,000-word article, the ratio naturally drops to around 0.40 to 0.50, because common words keep reappearing while new words arrive more slowly.</p>
+        <p>Do not chase a perfect number. The ratio is a diagnostic, not a grade. Use it to compare two drafts of the same piece. The table and the ratio together give you the full picture: the table shows which words repeat, and the ratio shows how much repetition there is overall.</p>
+
+        <h2>How to Use the Free Word Frequency Counter Tool</h2>
+        <p>Checking your text takes less than a minute:</p>
+        <div class="steps-card">
+            <ol>
+                <li><strong>Open the tool:</strong> visit the <a href="word-frequency-counter.html">Word Frequency Counter</a> page. There is nothing to install and no account to create.</li>
+                <li><strong>Paste your text:</strong> drop your essay or article into the box. The table updates live.</li>
+                <li><strong>Read the ranked table:</strong> check the top words and switch the stop word filter on to see the content words.</li>
+                <li><strong>Check phrases and density:</strong> look at the 2-gram and 3-gram counts, and find your main keyword.</li>
+                <li><strong>Edit and re-check:</strong> replace overused words, then paste the edited version back in.</li>
+            </ol>
+        </div>
+        <p>Our <a href="word-counter.html">Word Counter</a> gives you the word and character counts, our <a href="character-counter.html">Character Counter</a> handles character limits, and our <a href="sentence-counter.html">Sentence Counter</a> breaks down your sentence lengths. All of them run privately in your browser.</p>
+
+        <h2>Conclusion</h2>
+        <p>A word frequency counter turns a vague feeling about your writing into hard numbers: the words you lean on, the phrases you repeat, the keyword density of your page and the variety of your vocabulary, all from one paste. Use it after every draft: hide the stop words, read the top ten content words, and check your main keyword density. Then make the small edits the numbers suggest. Try it now with our <a href="word-frequency-counter.html">free word frequency counter</a>.</p>
+
+        <!-- Bottom Call to Action -->
+        <aside class="cta-banner" role="region" aria-label="Tool Link">
+            <div class="cta-content">
+                <div class="cta-icon" aria-hidden="true">W</div>
+                <div class="cta-text">
+                    <div class="cta-title">Ready to find your most used words?</div>
+                    <p>Try the official Word Frequency Counter tool now, 100% free, browser-local, and privacy-protected.</p>
+                </div>
+            </div>
+            <a href="word-frequency-counter.html" class="cta-button">Launch Word Frequency Counter &rarr;</a>
+        </aside>
+
+
+        <h2>Frequently Asked Questions</h2>
+        <details>
+            <summary>How many times does a word appear in my text?</summary>
+            <p>Paste your text into a word frequency counter and it shows a ranked table of every word with its exact count and percentage. The word at the top is the one you used most.</p>
+        </details>
+        <details>
+            <summary>What is a good keyword density for SEO?</summary>
+            <p>About 1 to 2 percent is a sensible target for most pages, which means your main keyword appears once or twice in every 100 words. Higher densities start to look forced. Write naturally first, then check the density and trim repeats.</p>
+        </details>
+        <details>
+            <summary>What are stop words in a word frequency counter?</summary>
+            <p>Stop words are very common words like the, and, of, to and in. They appear in almost every text, so they usually sit at the top of a frequency table without telling you anything useful. Most counters let you hide them.</p>
+        </details>
+        <details>
+            <summary>What is an n-gram frequency counter?</summary>
+            <p>An n-gram counter counts phrases of two or more words instead of single words. A 2-gram is a two-word phrase like digital marketing, and a 3-gram is a three-word phrase like search engine optimization.</p>
+        </details>
+        <details>
+            <summary>Is the word frequency counter free to use?</summary>
+            <p>Yes, our Word Frequency Counter is completely free. There is no account, no signup and no limit on how often you use it. Your text is processed in your own browser and is never uploaded or stored.</p>
+        </details>
+
+        <h2>Explore Related Text Tools</h2>
+        <div class="tools-grid">
+            <a href="word-frequency-counter.html" class="tool-card-item"><div><h3>Word Frequency Counter</h3><p>Find your most used words and check keyword density.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="word-counter.html" class="tool-card-item"><div><h3>Word Counter</h3><p>Count words, characters and sentences live as you type.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="character-counter.html" class="tool-card-item"><div><h3>Character Counter</h3><p>Count characters with and without spaces.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="sentence-counter.html" class="tool-card-item"><div><h3>Sentence Counter</h3><p>Count sentences and average sentence length.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="reading-time-calculator.html" class="tool-card-item"><div><h3>Reading Time Calculator</h3><p>Estimate reading and speaking time.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="letter-counter.html" class="tool-card-item"><div><h3>Letter Counter</h3><p>Count letters, vowels and consonants.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+        </div>
+
+    </div>
+</section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 theconvertertool.com. All rights reserved.</p>
+        <p class="footer-links" style="margin-top: 8px; font-size: 0.88rem;">
+            <a href="about.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">About</a> |
+            <a href="contact.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">Contact</a> |
+            <a href="privacy-policy.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">Privacy Policy</a> |
+            <a href="terms.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">Terms of Use</a>
+        </p>
+    </div>
+</footer>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SXGC2PG51C"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag("consent", "default", {"ad_storage": "denied", "analytics_storage": "denied"});
+gtag("js", new Date());
+gtag("config", "G-SXGC2PG51C");
+</script>
+<script src="js/common.js" defer></script>
+</body>
+</html>
