@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Calculate reading time for any text, book or article. See how long 1,000 or 5,000 words take at slow, average and fast reading speeds, plus speaking time.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Reading Time Calculator: How Long to Read Any Text | The Converter Tool">
+    <meta property="og:description" content="Calculate reading time for any text, book or article. See how long 1,000 or 5,000 words take at slow, average and fast reading speeds, plus speaking time.">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="The Converter Tool">
+    <meta property="og:url" content="https://theconvertertool.com/reading-time-calculator-article.html">
+    <meta property="og:image" content="https://theconvertertool.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://theconvertertool.com/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Reading Time Calculator: How Long to Read Any Text | The Converter Tool">
+    <meta name="twitter:description" content="Calculate reading time for any text, book or article. See how long 1,000 or 5,000 words take at slow, average and fast reading speeds, plus speaking time.">
+    <link rel="canonical" href="https://theconvertertool.com/reading-time-calculator-article.html">
+    <title>Reading Time Calculator: How Long to Read Any Text | The Converter Tool</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Article JSON-LD Schema -->
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Reading Time Calculator: How Long to Read Any Text | The Converter Tool",
+    "description": "Calculate reading time for any text, book or article. See how long 1,000 or 5,000 words take at slow, average and fast reading speeds, plus speaking time.",
+    "url": "https://theconvertertool.com/reading-time-calculator-article.html",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "author": {
+        "@type": "Organization",
+        "name": "The Converter Tool",
+        "url": "https://theconvertertool.com/"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "The Converter Tool",
+        "url": "https://theconvertertool.com/",
+        "logo": "https://theconvertertool.com/favicon.ico"
+    },
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://theconvertertool.com/reading-time-calculator-article.html"
+    }
+}
+    </script>
+
+    <!-- FAQ JSON-LD Schema -->
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "How long does it take to read 1000 words?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "About 4 to 5 minutes at an average reading speed of 200 to 250 words per minute. A slow reader at 150 words per minute takes about 7 minutes, and a fast reader at 350 words per minute takes about 3 minutes."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How long does it take to read 100 pages?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "About 1 hour 40 minutes to 2 hours at an average reading speed. A typical page holds 250 to 300 words, so 100 pages is roughly 25,000 to 30,000 words. A slow reader should allow closer to 3 hours."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How long does it take to read a 300-page book?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "About 5 to 6 hours of actual reading time at an average speed. At 30 minutes a day that is about 12 days, and at one hour a day it is about 6 days."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What is the average reading speed?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most adults read at 200 to 250 words per minute when reading normal fiction, news and articles. Slow readers read at about 150 words per minute, and fast readers at about 350."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is reading time the same as speaking time?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. People speak at about 130 to 150 words per minute, much slower than they read. A 1,000-word script takes about 4 minutes to read silently but about 7 minutes to speak out loud, so always plan talks and videos on speaking time, not reading time."
+            }
+        }
+    ]
+}
+    </script>
+    <style>
+/* Editorial Knowledge Base Styling */
+body { line-height: 1.7; }
+.hero { padding: 38px 0 28px !important; text-align: center; }
+.hero .badge {
+    display: inline-block;
+    padding: 6px 14px;
+    background: rgba(101, 217, 242, 0.12);
+    border: 1px solid rgba(101, 217, 242, 0.35);
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: var(--accent, #65d9f2);
+    margin-bottom: 14px;
+}
+.hero h1 {
+    font-size: clamp(2rem, 4.2vw, 2.75rem) !important;
+    line-height: 1.2 !important;
+    margin: 0 auto 14px !important;
+    letter-spacing: -0.025em;
+    max-width: 920px;
+}
+.hero .hero-subtitle {
+    max-width: 780px;
+    margin: 0 auto !important;
+    font-size: 1.08rem;
+    line-height: 1.6;
+    color: var(--text-muted, #94a3b8);
+}
+.content-section { padding: 28px 0 52px !important; }
+.content-section .container.narrow { max-width: 880px !important; }
+.content-section h2 {
+    font-size: clamp(1.35rem, 2.5vw, 1.7rem) !important;
+    line-height: 1.3 !important;
+    margin: 40px 0 16px !important;
+    letter-spacing: -0.015em;
+    color: var(--heading, #f8fafc);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-bottom: 8px;
+}
+.content-section h2:first-of-type { margin-top: 0 !important; }
+.content-section h3 {
+    font-size: 1.22rem !important;
+    margin: 24px 0 10px !important;
+    color: var(--accent, #65d9f2);
+}
+.content-section p { margin: 0 0 14px !important; line-height: 1.75 !important; }
+.content-section ol, .content-section ul { margin: 10px 0 20px !important; padding-left: 1.5rem !important; }
+.content-section li { margin-bottom: 8px !important; line-height: 1.65 !important; }
+
+/* Call-to-Action (CTA) Box */
+.cta-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: linear-gradient(135deg, rgba(101, 217, 242, 0.12) 0%, rgba(30, 41, 59, 0.7) 100%);
+    border: 1px solid rgba(101, 217, 242, 0.35);
+    border-radius: 12px;
+    padding: 22px 26px;
+    margin: 28px 0 34px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+.cta-content { display: flex; align-items: flex-start; gap: 16px; flex: 1; }
+.cta-icon { font-size: 2.2rem; line-height: 1; }
+.cta-text .cta-title { margin: 0 0 6px !important; font-size: 1.25rem !important; font-weight: 700; color: #fff !important; }
+.cta-text p { margin: 0 !important; font-size: 0.95rem; line-height: 1.5 !important; color: var(--text-muted, #94a3b8); }
+.cta-button {
+    display: inline-block;
+    white-space: nowrap;
+    padding: 12px 22px;
+    background: var(--accent, #65d9f2);
+    color: #0b1120 !important;
+    font-weight: 700;
+    font-size: 0.98rem;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(101, 217, 242, 0.35);
+}
+@media (max-width: 680px) {
+    .cta-banner { flex-direction: column; align-items: stretch; text-align: left; padding: 18px; }
+    .cta-button { text-align: center; width: 100%; box-sizing: border-box; }
+}
+
+/* Data Tables */
+.table-wrapper { overflow-x: auto; margin: 18px 0 28px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, 0.1); }
+.content-section table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.95rem; }
+.content-section th { background: rgba(255, 255, 255, 0.05); color: #fff; font-weight: 700; padding: 12px 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+.content-section td { padding: 12px 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+.content-section tr:last-child td { border-bottom: none; }
+.content-section tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.02); }
+
+/* Empirical Test Case Card */
+.test-card {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-left: 4px solid var(--accent, #65d9f2);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 16px 0 22px;
+}
+.test-card h3 { margin: 0 0 8px; font-size: 1.08rem; color: #fff; }
+.test-card code { background: rgba(0, 0, 0, 0.3); padding: 3px 6px; border-radius: 4px; font-size: 0.92rem; color: #65d9f2; }
+.test-stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-top: 10px; }
+.test-stat-item { background: rgba(0,0,0,0.2); padding: 8px 10px; border-radius: 6px; text-align: center; }
+.test-stat-item strong { display: block; font-size: 1.15rem; color: #fff; }
+.test-stat-item span { font-size: 0.78rem; color: var(--text-muted, #94a3b8); }
+
+/* Step-by-Step Card */
+.steps-card {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 22px 26px;
+    margin: 18px 0 28px;
+}
+.steps-card ol { margin: 0; padding-left: 1.4rem; }
+.steps-card li { margin-bottom: 14px; }
+.steps-card li:last-child { margin-bottom: 0; }
+
+/* FAQ Accordions */
+.content-section details { padding: 14px 18px; margin: 10px 0; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 9px; background: rgba(255, 255, 255, 0.02); }
+.content-section summary { cursor: pointer; font-weight: 650; font-size: 1.05rem; color: #fff; }
+.content-section details p { margin: 12px 0 0 !important; color: var(--text-muted, #94a3b8); }
+
+/* Comparison preview */
+.comparison-layout { display: flex; flex-direction: column; align-items: center; gap: 14px; margin: 22px auto 32px; max-width: 780px; }
+.comparison-layout .article-example-image { width: 100%; margin: 0 !important; display: flex; justify-content: center; }
+.comparison-layout .comparison-shot { display: block; width: 100%; max-width: 720px; height: auto; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.2); }
+.versus-divider { display: flex; align-items: center; justify-content: center; gap: 14px; width: 100%; color: var(--accent, #65d9f2); font-size: 13px; font-weight: 900; letter-spacing: 2px; }
+.versus-divider::before, .versus-divider::after { content: ""; height: 1px; flex: 1; max-width: 180px; background: linear-gradient(90deg, transparent, rgba(101,217,242,0.5), transparent); }
+
+.tools-grid { gap: 14px !important; margin-top: 14px; }
+    </style>
+</head>
+<body>
+<header class="site-header">
+    <div class="container nav">
+        <a href="index.html" class="logo">Text<span>Case</span></a>
+        <nav>
+            <a href="index.html">Case Converter</a>
+            <a href="character-counter.html">Character Counter</a>
+            <a href="word-counter.html">Word Counter</a>
+            <a href="sentence-counter.html">Sentence Counter</a>
+            <a href="reading-time-calculator.html">Reading Time</a>
+            <a href="decimal-to-hex.html">Decimal to Hex</a>
+            <a href="text-to-binary.html">Text to Binary</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+<section class="hero">
+    <div class="container">
+        <span class="badge">GUIDE &amp; TUTORIAL</span>
+        <h1>Reading Time Calculator: How Long Does It Take to Read?</h1>
+        <p class="hero-subtitle">
+            Find out how long any text, article or book takes to read. Paste your words, pick a reading speed, and get an instant estimate.
+        </p>
+    </div>
+</section>
+
+<section class="content-section">
+    <div class="container narrow">
+
+
+        <!-- Top Call to Action -->
+        <aside class="cta-banner" role="region" aria-label="Tool Link">
+            <div class="cta-content">
+                <div class="cta-icon" aria-hidden="true">&#9684;</div>
+                <div class="cta-text">
+                    <div class="cta-title">How long will your text take to read?</div>
+                    <p>Use our free reading time calculator to estimate reading and speaking time from any word count, in seconds.</p>
+                </div>
+            </div>
+            <a href="reading-time-calculator.html" class="cta-button">Open Reading Time Calculator &rarr;</a>
+        </aside>
+
+        <h2>What Is a Reading Time Calculator?</h2>
+        <p>A reading time calculator tells you how long it takes to read a piece of text, based on its word count and your reading speed. You paste the text in or type the number of words, and the calculator divides the words by a reading speed measured in words per minute, or WPM. The answer comes back as minutes, hours or days. It is also called a reading time estimator, and the job is the same either way: turn a word count into a time.</p>
+        <p>The maths is simple, but the answer is genuinely useful. Writers use it to check whether a blog post is a three-minute read or a fifteen-minute read, because readers decide whether to start an article based on that number. Students use it to plan how long an assignment will take. Speakers use it to check whether a talk fits its time slot. And readers use it to answer the most common question of all: how long does it take to read this book?</p>
+        <p>Our free <a href="reading-time-calculator.html">reading time calculator</a> works with pasted text, a word count or a page count, and it shows both reading time and speaking time, so one check covers a blog post, a book and a presentation script. If you only need the word count first, our free <a href="word-counter.html">Word Counter</a> gives it to you live as you type.</p>
+
+        <h2>Average Reading Speeds</h2>
+        <p>Reading time depends on one number more than any other: how fast you read. Most adults fall into one of three bands, and the difference between them is large. A slow reader takes nearly twice as long as a fast reader on the same text.</p>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr><th>Reading speed</th><th>Words per minute</th><th>Who reads this fast</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Slow</td><td>150 WPM</td><td>Careful readers, people reading in a second language, or anyone reading dense technical text</td></tr>
+                    <tr><td>Average</td><td>200 to 250 WPM</td><td>Most adult readers reading normal fiction, news and articles</td></tr>
+                    <tr><td>Fast</td><td>350 WPM</td><td>Experienced readers, light fiction, and familiar topics you can skim through</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p>The average of 200 to 250 words per minute is the number most calculators use as the default, and it is a good starting point. But your real speed changes with the material. A familiar novel reads faster than a legal contract, and a textbook chapter full of diagrams reads slower than a news article of the same length. If you are reading to learn something, use the slow or average speed in the calculator, not the fast one. The honest estimate is the useful one.</p>
+
+        <h2>Words to Minutes: How Long to Read Any Word Count</h2>
+        <p>Once you know your speed, reading time is just division. These are the times at a slow speed of 150 words per minute and an average speed of 250 words per minute, the two numbers most people should plan around. If you want to calculate reading time for a different speed, this words to minutes calculator table is the reference to use.</p>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr><th>Word count</th><th>At 150 WPM (slow)</th><th>At 250 WPM (average)</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>500 words</td><td>About 3 minutes</td><td>About 2 minutes</td></tr>
+                    <tr><td>1,000 words</td><td>About 7 minutes</td><td>About 4 minutes</td></tr>
+                    <tr><td>2,000 words</td><td>About 13 minutes</td><td>About 8 minutes</td></tr>
+                    <tr><td>5,000 words</td><td>About 33 minutes</td><td>About 20 minutes</td></tr>
+                    <tr><td>10,000 words</td><td>About 1 hour 7 minutes</td><td>About 40 minutes</td></tr>
+                    <tr><td>25,000 words</td><td>About 2 hours 47 minutes</td><td>About 1 hour 40 minutes</td></tr>
+                    <tr><td>50,000 words</td><td>About 5 hours 33 minutes</td><td>About 3 hours 20 minutes</td></tr>
+                    <tr><td>100,000 words</td><td>About 11 hours 7 minutes</td><td>About 6 hours 40 minutes</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p>A few of these numbers come up again and again. A 1,000-word blog post is a four to five minute read, which is why "4 min read" is the most common label you see on articles. Reading time for 5000 words is about twenty minutes at average speed, and a 100,000-word novel takes an average reader six to seven hours of actual reading time.</p>
+
+        <h2>How Long Does It Take to Read 100 Pages?</h2>
+        <p>Books are measured in pages, not words, so the first step is converting pages to words. A typical printed page holds about 250 to 300 words, depending on font size, margins and line spacing. A paperback novel is usually near 250 words a page, while a non-fiction book with wider margins can be closer to 300.</p>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr><th>Pages</th><th>Approximate words</th><th>Reading time at 250 WPM</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>50 pages</td><td>About 12,500 to 15,000 words</td><td>50 to 60 minutes</td></tr>
+                    <tr><td>100 pages</td><td>About 25,000 to 30,000 words</td><td>1 hour 40 minutes to 2 hours</td></tr>
+                    <tr><td>200 pages</td><td>About 50,000 to 60,000 words</td><td>3 hours 20 minutes to 4 hours</td></tr>
+                    <tr><td>300 pages</td><td>About 75,000 to 90,000 words</td><td>5 to 6 hours</td></tr>
+                    <tr><td>400 pages</td><td>About 100,000 to 120,000 words</td><td>6 hours 40 minutes to 8 hours</td></tr>
+                    <tr><td>500 pages</td><td>About 125,000 to 150,000 words</td><td>8 hours 20 minutes to 10 hours</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p>So how long does it take to read 100 pages? About two hours at an average reading speed, or closer to three hours if you read slowly or the book is dense. That is one focused evening for most people, or two or three shorter sessions. A 300-page book, which is a standard novel, takes five to six hours of reading time in total.</p>
+
+        <h2>How Long to Read a Book: Plan Your Days</h2>
+        <p>Total reading time is only half the question. The other half is how many days it will take, and that depends on how much you read each day. A simple plan turns a big number into a daily habit.</p>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr><th>Daily reading</th><th>300-page book (about 6 hours)</th><th>500-page book (about 10 hours)</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>15 minutes a day</td><td>About 24 days</td><td>About 40 days</td></tr>
+                    <tr><td>30 minutes a day</td><td>About 12 days</td><td>About 20 days</td></tr>
+                    <tr><td>1 hour a day</td><td>About 6 days</td><td>About 10 days</td></tr>
+                    <tr><td>2 hours a day</td><td>About 3 days</td><td>About 5 days</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p>The most reliable plan is the smallest one you will actually keep. Fifteen minutes a day finishes a 300-page book in under a month, and thirty minutes a day does it in under two weeks. That is how regular readers finish dozens of books a year: not by reading for hours at a time, but by reading a little every day without fail.</p>
+
+        <h2>Reading Time vs Speaking Time</h2>
+        <p>Reading time and speaking time are not the same, and mixing them up is the most common mistake in planning a talk. People speak much more slowly than they read. A normal speaking pace is about 130 to 150 words per minute, while a normal reading pace is 200 to 250. That gap means a script that takes four minutes to read silently takes about seven minutes to say out loud.</p>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr><th>Word count</th><th>Reading time (250 WPM)</th><th>Speaking time (140 WPM)</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>500 words</td><td>About 2 minutes</td><td>About 3 to 4 minutes</td></tr>
+                    <tr><td>1,000 words</td><td>About 4 minutes</td><td>About 7 minutes</td></tr>
+                    <tr><td>1,500 words</td><td>About 6 minutes</td><td>About 11 minutes</td></tr>
+                    <tr><td>2,000 words</td><td>About 8 minutes</td><td>About 14 minutes</td></tr>
+                    <tr><td>3,000 words</td><td>About 12 minutes</td><td>About 21 minutes</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p>This matters for presentations, video scripts, podcast episodes and speeches. A 1,500-word talk is an eleven-minute talk, not a six-minute one, and a speaker who plans on reading time will run badly over. The fix is simple: plan a talk on speaking time, and use about 140 words per minute as the default. Our <a href="reading-time-calculator.html">reading time calculator</a> doubles as a speaking time calculator, showing both numbers side by side, and our <a href="word-counter.html">Word Counter</a> tells you the word count of the script itself.</p>
+
+        <h2>How to Use the Free Reading Time Calculator Tool</h2>
+        <p>Getting an estimate takes less than a minute:</p>
+        <div class="steps-card">
+            <ol>
+                <li><strong>Open the tool:</strong> Visit the <a href="reading-time-calculator.html">Reading Time Calculator</a> page. There is nothing to install and no account to create.</li>
+                <li><strong>Enter your text or numbers:</strong> Paste the text itself, type the word count, or enter the number of pages if you are checking a book.</li>
+                <li><strong>Pick your reading speed:</strong> Choose slow (150 WPM), average (200 to 250 WPM) or fast (350 WPM). If you are not sure, use average.</li>
+                <li><strong>Read the result:</strong> The tool shows reading time and speaking time instantly, in minutes and hours, so you can plan around the real number.</li>
+            </ol>
+        </div>
+        <p>Because the calculator runs in your browser, your text never leaves your device. That matters for unpublished drafts, client scripts and anything you would rather keep private.</p>
+
+        <h2>Conclusion</h2>
+        <p>Reading time is a small number that answers big planning questions: is this article worth starting, can I finish this book this week, and does my talk fit its slot? The maths is simple, words divided by speed, but the answer changes what you do next. A 1,000-word article is a four-minute read, a 100-page book is about two hours, and a 300-page novel is five to six hours spread over as many days as you choose. Check your own text with our <a href="reading-time-calculator.html">free reading time calculator online</a>, and use the <a href="word-counter.html">Word Counter</a> and <a href="character-counter.html">Character Counter</a> alongside it whenever you need the full picture of a piece of writing.</p>
+
+        <!-- Bottom Call to Action -->
+        <aside class="cta-banner" role="region" aria-label="Tool Link">
+            <div class="cta-content">
+                <div class="cta-icon" aria-hidden="true">&#9684;</div>
+                <div class="cta-text">
+                    <div class="cta-title">Ready to check your reading time?</div>
+                    <p>Try the official Reading Time Calculator tool now, 100% free, browser-local, and privacy-protected.</p>
+                </div>
+            </div>
+            <a href="reading-time-calculator.html" class="cta-button">Launch Reading Time Calculator &rarr;</a>
+        </aside>
+
+
+        <h2>Frequently Asked Questions</h2>
+        <details>
+            <summary>How long does it take to read 1000 words?</summary>
+            <p>About 4 to 5 minutes at an average reading speed of 200 to 250 words per minute. A slow reader at 150 words per minute takes about 7 minutes, and a fast reader at 350 words per minute takes about 3 minutes.</p>
+        </details>
+        <details>
+            <summary>How long does it take to read 100 pages?</summary>
+            <p>About 1 hour 40 minutes to 2 hours at an average reading speed. A typical page holds 250 to 300 words, so 100 pages is roughly 25,000 to 30,000 words. A slow reader should allow closer to 3 hours.</p>
+        </details>
+        <details>
+            <summary>How long does it take to read a 300-page book?</summary>
+            <p>About 5 to 6 hours of actual reading time at an average speed. At 30 minutes a day that is about 12 days, and at one hour a day it is about 6 days.</p>
+        </details>
+        <details>
+            <summary>What is the average reading speed?</summary>
+            <p>Most adults read at 200 to 250 words per minute when reading normal fiction, news and articles. Slow readers read at about 150 words per minute, and fast readers at about 350.</p>
+        </details>
+        <details>
+            <summary>Is reading time the same as speaking time?</summary>
+            <p>No. People speak at about 130 to 150 words per minute, much slower than they read. A 1,000-word script takes about 4 minutes to read silently but about 7 minutes to speak out loud, so always plan talks and videos on speaking time, not reading time.</p>
+        </details>
+
+        <h2>Explore Related Text Tools</h2>
+        <div class="tools-grid">
+            <a href="reading-time-calculator.html" class="tool-card-item"><div><h3>Reading Time Calculator</h3><p>Estimate reading and speaking time from your word count.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="word-counter.html" class="tool-card-item"><div><h3>Word Counter</h3><p>Count words, characters, sentences and reading time live as you type.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="character-counter.html" class="tool-card-item"><div><h3>Character Counter</h3><p>Count characters with and without spaces in real time.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="sentence-counter.html" class="tool-card-item"><div><h3>Sentence Counter</h3><p>Count sentences and check average sentence length.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="word-frequency-counter.html" class="tool-card-item"><div><h3>Word Frequency Counter</h3><p>Find your most used words and check vocabulary density.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+            <a href="letter-counter.html" class="tool-card-item"><div><h3>Letter Counter</h3><p>Count letters, vowels and consonants in any text.</p></div><span class="tool-card-link">Use Tool &rarr;</span></a>
+        </div>
+
+    </div>
+</section>
+</main>
+
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 theconvertertool.com. All rights reserved.</p>
+        <p class="footer-links" style="margin-top: 8px; font-size: 0.88rem;">
+            <a href="about.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">About</a> |
+            <a href="contact.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">Contact</a> |
+            <a href="privacy-policy.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">Privacy Policy</a> |
+            <a href="terms.html" style="color: var(--text-muted, #94a3b8); margin: 0 10px; text-decoration: none;">Terms of Use</a>
+        </p>
+    </div>
+</footer>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SXGC2PG51C"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag("consent", "default", {"ad_storage": "denied", "analytics_storage": "denied"});
+gtag("js", new Date());
+gtag("config", "G-SXGC2PG51C");
+</script>
+<script src="js/common.js" defer></script>
+</body>
+</html>
