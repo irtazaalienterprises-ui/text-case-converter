@@ -12,6 +12,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const clearBtn = document.getElementById("clearBtn");
     const downloadBtn = document.getElementById("downloadBtn");
 
+    const uploadBtn = document.getElementById("uploadBtn");
+    const fileInput = document.getElementById("fileInput");
+    const fileStatusEl = document.getElementById("fileUploadStatus");
+
     function getWordFrequency(text, limit = 8) {
         const words = text.toLowerCase().match(/\b[a-z0-9'-]{2,}\b/gi);
         if (!words) return [];
@@ -107,6 +111,88 @@ document.addEventListener("DOMContentLoaded", () => {
 
     downloadBtn.addEventListener("click", () => {
         downloadTextFile("word-count-text.txt", textInput.value);
+    });
+
+    // ---- File upload (.txt / .docx / .pdf) ----
+    // Everything is read in the browser; no file is ever uploaded anywhere.
+    function setFileStatus(message, isError) {
+        if (!fileStatusEl) return;
+        fileStatusEl.textContent = message;
+        fileStatusEl.classList.toggle("upload-error", !!isError);
+    }
+
+    async function extractTextFromFile(file) {
+        const name = file.name || "";
+        const ext = name.split(".").pop().toLowerCase();
+        if (ext === "txt") {
+            return await file.text();
+        }
+        if (ext === "docx") {
+            if (typeof mammoth === "undefined") {
+                throw new Error("The Word file reader failed to load. Please check your connection and try again.");
+            }
+            const result = await mammoth.extractRawText({ arrayBuffer: await file.arrayBuffer() });
+            return result.value;
+        }
+        if (ext === "pdf") {
+            if (typeof pdfjsLib === "undefined") {
+                throw new Error("The PDF reader failed to load. Please check your connection and try again.");
+            }
+            pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+            const pdf = await pdfjsLib.getDocument({ data: new Uint8Array(await file.arrayBuffer()) }).promise;
+            let text = "";
+            for (let pageNum = 1; pageNum <= pdf.numPages; pageNum++) {
+                const page = await pdf.getPage(pageNum);
+                const content = await page.getTextContent();
+                text += content.items.map(item => item.str).join(" ") + "\n";
+            }
+            return text;
+        }
+        throw new Error("Unsupported file type. Please upload a .txt, .docx or .pdf file.");
+    }
+
+    async function handleFile(file) {
+        if (!file) return;
+        setFileStatus("Reading " + file.name + "\u2026", false);
+        try {
+            const text = await extractTextFromFile(file);
+            if (!text.trim()) {
+                setFileStatus("Could not find any text in " + file.name + ".", true);
+                return;
+            }
+            textInput.value = text;
+            updateWordStats();
+            setFileStatus("Loaded: " + file.name, false);
+            textInput.focus();
+        } catch (err) {
+            console.error("File upload failed", err);
+            setFileStatus("Could not read " + file.name + ". Please try a .txt, .docx or .pdf file.", true);
+        }
+    }
+
+    if (uploadBtn && fileInput) {
+        uploadBtn.addEventListener("click", () => fileInput.click());
+        fileInput.addEventListener("change", () => {
+            handleFile(fileInput.files[0]);
+            fileInput.value = "";
+        });
+    }
+
+    // Drag-and-drop onto the textarea
+    ["dragover", "dragenter"].forEach(eventName => {
+        textInput.addEventListener(eventName, event => {
+            event.preventDefault();
+            textInput.classList.add("drag-over");
+        });
+    });
+    ["dragleave", "drop"].forEach(eventName => {
+        textInput.addEventListener(eventName, event => {
+            event.preventDefault();
+            textInput.classList.remove("drag-over");
+        });
+    });
+    textInput.addEventListener("drop", event => {
+        handleFile(event.dataTransfer && event.dataTransfer.files[0]);
     });
 
     updateWordStats();

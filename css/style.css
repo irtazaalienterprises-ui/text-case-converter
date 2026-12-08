@@ -218,6 +218,28 @@ button.danger {
     color: #ffb0b8;
 }
 
+.file-upload-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.file-upload-status {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.file-upload-status.upload-error {
+    color: #ffb0b8;
+}
+
+textarea.drag-over {
+    border-color: rgba(110, 231, 255, 0.55);
+    box-shadow: 0 0 0 3px rgba(110, 231, 255, 0.08);
+}
+
 .stats {
     display: grid;
     grid-template-columns: repeat(3, 1fr);

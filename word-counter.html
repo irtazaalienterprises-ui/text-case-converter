@@ -36,6 +36,9 @@
     <title>Word Counter Online - Free Word & Character Counting Tool</title>
         <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <link rel="stylesheet" href="css/style.css">
+    <!-- File upload libraries (.docx / .pdf reading, all client-side) -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
     {
@@ -98,6 +101,12 @@
                     </div>
                 </div>
 
+                <div class="file-upload-row">
+                    <button type="button" id="uploadBtn">Upload file</button>
+                    <span id="fileUploadStatus" class="file-upload-status" role="status" aria-live="polite">Upload a .txt, .docx or .pdf file, or drag one onto the text box below. Files are read in your browser, never uploaded.</span>
+                </div>
+                <input type="file" id="fileInput" accept=".txt,.docx,.pdf" hidden>
+
                 <textarea id="wordTextInput" placeholder="Type or paste your article, essay, or text here to count words..."></textarea>
 
                 <div class="action-buttons">
@@ -156,7 +165,7 @@
             <h2>How to use this word counter</h2>
             <p>It takes less than a minute:</p>
             <ol>
-                <li><strong>Paste or type your text</strong> into the box above — an essay, an article, a post, anything.</li>
+                <li><strong>Paste or type your text</strong> into the box above — an essay, an article, a post, anything. You can also upload a .txt, .docx or .pdf file, or drag one onto the box.</li>
                 <li><strong>Watch the counts update live</strong> as you type. No button to press, no waiting.</li>
                 <li><strong>Check the details</strong> — total words, characters, unique words, paragraphs, and reading time.</li>
                 <li><strong>Copy or download</strong> your text when you are done, or clear it and start again.</li>
@@ -266,6 +275,11 @@
             </details>
 
             <details>
+                <summary>Can I upload a .txt, .docx or .pdf file to count its words?</summary>
+                <p>Yes. Click "Upload file" above the text box, or drag a .txt, .docx or .pdf file onto it. The text is extracted in your browser and placed in the box, so all counts update exactly as if you had pasted it. Files are read in your browser, never uploaded.</p>
+            </details>
+
+            <details>
                 <summary>How many words should a blog post be?</summary>
                 <p>It depends, but most SEO blog posts people write are 1,500 to 2,500 words. A short news post can be much less. The right length is the one that answers the question properly without padding.</p>
             </details>
@@ -292,6 +306,7 @@
             {"@type": "Question", "name": "What is unique word count?", "acceptedAnswer": {"@type": "Answer", "text": "Unique word count is how many different words you used. If you write 'the' ten times, it counts as one unique word."}},
             {"@type": "Question", "name": "Is my content stored or sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser. Your text is never uploaded, stored, or shared. Close the page and it is gone."}},
             {"@type": "Question", "name": "How many words should a blog post be?", "acceptedAnswer": {"@type": "Answer", "text": "It depends, but most SEO blog posts people write are 1,500 to 2,500 words. A short news post can be much less."}},
+            {"@type": "Question", "name": "Can I upload a .txt, .docx or .pdf file to count its words?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Click Upload file above the text box, or drag a .txt, .docx or .pdf file onto it. The text is extracted in your browser and placed in the box, so all counts update exactly as if you had pasted it. Files are read in your browser, never uploaded."}},
             {"@type": "Question", "name": "Does it count characters too?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You get characters with spaces and without spaces, plus words, paragraphs, and reading time, all on the same page."}},
             {"@type": "Question", "name": "Does this work on mobile?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It works on Android, iPhone, tablets, and computers. Just open the page, paste your text, and check the count."}}
         ]
