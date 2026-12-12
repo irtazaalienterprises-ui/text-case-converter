@@ -103,7 +103,9 @@
                         <label class="control-label" for="titleStyleSelect">Capitalization Standard:</label>
                         <select id="titleStyleSelect" class="form-select">
                             <option value="ap">Associated Press (AP Style)</option>
-                            <option value="chicago">Chicago Manual of Style / APA</option>
+                            <option value="chicago">Chicago Manual of Style</option>
+                            <option value="apa">APA Style</option>
+                            <option value="mla">MLA Style</option>
                             <option value="all">Capitalize All First Letters</option>
                             <option value="upper">UPPERCASE</option>
                             <option value="lower">lowercase</option>
@@ -114,7 +116,9 @@
                         <span class="control-label">Quick Style Presets:</span>
                         <div class="pill-options">
                             <button type="button" id="apStyleBtn" class="pill-btn primary">AP Title Style</button>
-                            <button type="button" id="chicagoStyleBtn" class="pill-btn">Chicago / APA</button>
+                            <button type="button" id="chicagoStyleBtn" class="pill-btn">Chicago</button>
+                            <button type="button" id="apaStyleBtn" class="pill-btn">APA</button>
+                            <button type="button" id="mlaStyleBtn" class="pill-btn">MLA</button>
                             <button type="button" id="allCapBtn" class="pill-btn">Capitalize All</button>
                         </div>
                     </div>
@@ -128,7 +132,7 @@
 
                     <div>
                         <label class="control-label" style="display:block; margin-bottom:8px;">Capitalized Title Output:</label>
-                        <textarea id="titleOutputText" readonly placeholder="Capitalized title will appear here..." style="background: rgba(0,0,0,0.4);"></textarea>
+                        <textarea id="titleOutputText" readonly placeholder="Capitalized title will appear here..." style="background: #f7f8f9;"></textarea>
                     </div>
                 </div>
 
@@ -170,7 +174,7 @@
             <p>It updates as you type:</p>
             <ol>
                 <li><strong>Paste or type your title</strong> — a blog headline, a video title, an essay heading, an email subject line.</li>
-                <li><strong>Pick a style</strong> — AP, Chicago, All Capitalized, UPPERCASE, or lowercase. Both AP and Chicago here follow the same minor-word list, so either one gives you a properly capitalized title.</li>
+                <li><strong>Pick a style</strong> — AP, Chicago, All Capitalized, UPPERCASE, or lowercase. AP and APA capitalize prepositions of four letters or more, while Chicago and MLA keep every preposition lowercase.</li>
                 <li><strong>Check the stats</strong> — total words, title words, and how many minor words were kept lowercase.</li>
                 <li><strong>Copy or download</strong> the result when it looks right.</li>
             </ol>
@@ -220,7 +224,7 @@
                     <tr><td>MLA title case</td><td>Lowercase, including all prepositions whatever their length</td><td>Always capitalized</td><td>Always capitalized</td><td>A Walk through the Forest and Back Again</td></tr>
                 </tbody>
             </table>
-            <p>The example title above shows the one real split: APA and AP capitalize "Through" because it has four or more letters, while Chicago and MLA keep it lowercase. The tool on this page lets you pick AP or Chicago/APA from the style menu, and both choices use the same minor-word list, so either one gives you a title with minor words lowercase and the first and last word capitalized, closest to Chicago/AP title case.</p>
+            <p>The example title above shows the one real split: APA and AP capitalize "Through" because it has four or more letters, while Chicago and MLA keep it lowercase. The tool on this page lets you pick AP, Chicago, APA or MLA from the style menu. AP and APA capitalize prepositions of four letters or more, such as "Through" and "Between". Chicago and MLA keep all prepositions lowercase. Every style capitalizes the first and last word.</p>
         </div>
     </section>
 
@@ -248,7 +252,7 @@
 
             <details>
                 <summary>What is the difference between AP and Chicago title style?</summary>
-                <p>In the style guides themselves, AP and Chicago differ slightly on longer prepositions. This tool applies one consistent minor-word list for both, so AP and Chicago give you the same result here — a properly capitalized title either way.</p>
+                <p>In the style guides themselves, AP and Chicago differ slightly on longer prepositions. AP capitalizes prepositions of four letters or more, while Chicago keeps every preposition lowercase. Pick AP in the style menu for the first result and Chicago for the second.</p>
             </details>
 
             <details>
@@ -290,7 +294,7 @@
             "name": "What is the difference between AP and Chicago title style?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "In the style guides themselves, AP and Chicago differ slightly on longer prepositions. This tool applies one consistent minor-word list for both, so AP and Chicago give you the same result here — a properly capitalized title either way."
+                "text": "In the style guides themselves, AP and Chicago differ slightly on longer prepositions. AP capitalizes prepositions of four letters or more, while Chicago keeps every preposition lowercase. Pick AP in the style menu for the first result and Chicago for the second."
             }
         },
         {

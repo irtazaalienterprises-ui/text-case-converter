@@ -5,6 +5,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const styleSelect = document.getElementById("titleStyleSelect");
     const btnApStyle = document.getElementById("apStyleBtn");
     const btnChicagoStyle = document.getElementById("chicagoStyleBtn");
+    const btnApaStyle = document.getElementById("apaStyleBtn");
+    const btnMlaStyle = document.getElementById("mlaStyleBtn");
     const btnAllCap = document.getElementById("allCapBtn");
 
     const copyBtn = document.getElementById("copyBtn");
@@ -16,11 +18,19 @@ document.addEventListener("DOMContentLoaded", () => {
     const minorWordsEl = document.getElementById("minorWords");
 
     const minorWordsSet = new Set([
-        'a', 'an', 'the', 'and', 'but', 'or', 'for', 'nor', 'on', 'at', 'to', 'from',
-        'by', 'in', 'of', 'with', 'as', 'via', 'vs', 'v', 'so', 'yet'
+        'a', 'an', 'the', 'and', 'but', 'or', 'nor', 'so', 'yet', 'as', 'via', 'vs', 'v'
     ]);
 
-    function toApTitleCase(text) {
+    const prepositionsSet = new Set([
+        'about', 'above', 'across', 'after', 'against', 'along', 'among', 'around',
+        'at', 'before', 'behind', 'below', 'beneath', 'beside', 'between', 'beyond',
+        'by', 'down', 'during', 'for', 'from', 'in', 'inside', 'into', 'like', 'near',
+        'of', 'off', 'on', 'onto', 'out', 'over', 'past', 'per', 'plus', 'round',
+        'since', 'through', 'throughout', 'to', 'toward', 'towards', 'under', 'until',
+        'up', 'upon', 'via', 'with', 'within', 'without'
+    ]);
+
+    function toStyleTitleCase(text, style) {
         if (!text) return "";
         const lines = text.split(/\r?\n/);
 
@@ -39,7 +49,12 @@ document.addEventListener("DOMContentLoaded", () => {
                 const isLast = (wordIndex === totalWordsInLine - 1);
                 wordIndex++;
 
-                if (!isFirst && !isLast && minorWordsSet.has(cleanLower)) {
+                const capitalizeLongPrepositions = (style === 'ap' || style === 'apa');
+                const isMinor = minorWordsSet.has(cleanLower) ||
+                    (prepositionsSet.has(cleanLower) &&
+                        !(capitalizeLongPrepositions && cleanLower.length >= 4));
+
+                if (!isFirst && !isLast && isMinor) {
                     return word.toLowerCase();
                 }
 
@@ -74,7 +89,9 @@ document.addEventListener("DOMContentLoaded", () => {
         switch (selectedStyle) {
             case "ap":
             case "chicago":
-                result = toApTitleCase(text);
+            case "apa":
+            case "mla":
+                result = toStyleTitleCase(text, selectedStyle);
                 break;
             case "all":
                 result = toAllCapitalized(text);
@@ -86,7 +103,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 result = text.toLowerCase();
                 break;
             default:
-                result = toApTitleCase(text);
+                result = toStyleTitleCase(text, "ap");
         }
 
         outputText.value = result;
@@ -115,6 +132,20 @@ document.addEventListener("DOMContentLoaded", () => {
     if (btnChicagoStyle) {
         btnChicagoStyle.addEventListener("click", () => {
             if (styleSelect) styleSelect.value = "chicago";
+            convertTitleStyle();
+        });
+    }
+
+    if (btnApaStyle) {
+        btnApaStyle.addEventListener("click", () => {
+            if (styleSelect) styleSelect.value = "apa";
+            convertTitleStyle();
+        });
+    }
+
+    if (btnMlaStyle) {
+        btnMlaStyle.addEventListener("click", () => {
+            if (styleSelect) styleSelect.value = "mla";
             convertTitleStyle();
         });
     }

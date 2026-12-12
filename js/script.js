@@ -1,4 +1,4 @@
-﻿const textInput = document.getElementById("textInput");
+const textInput = document.getElementById("textInput");
 const wordCount = document.getElementById("wordCount");
 const charCount = document.getElementById("charCount");
 const lineCount = document.getElementById("lineCount");
@@ -40,6 +40,40 @@ function toCapitalizedCase(text) {
         .replace(/\b\w/g, char => char.toUpperCase());
 }
 
+function splitWords(text) {
+    return text
+        .replace(/([a-z0-9])([A-Z])/g, "$1 $2")
+        .replace(/([A-Z]+)([A-Z][a-z])/g, "$1 $2")
+        .split(/[^A-Za-z0-9]+/)
+        .filter(Boolean)
+        .map(word => word.toLowerCase());
+}
+
+function capitalizeWord(word) {
+    return word.charAt(0).toUpperCase() + word.slice(1);
+}
+
+function toCamelCase(text) {
+    const words = splitWords(text);
+    return words.map((word, i) => i === 0 ? word : capitalizeWord(word)).join("");
+}
+
+function toPascalCase(text) {
+    return splitWords(text).map(capitalizeWord).join("");
+}
+
+function toSnakeCase(text) {
+    return splitWords(text).join("_");
+}
+
+function toKebabCase(text) {
+    return splitWords(text).join("-");
+}
+
+function toConstantCase(text) {
+    return splitWords(text).join("_").toUpperCase();
+}
+
 document.querySelectorAll("[data-case]").forEach(button => {
     button.addEventListener("click", () => {
         const value = textInput.value;
@@ -63,6 +97,26 @@ document.querySelectorAll("[data-case]").forEach(button => {
 
             case "capitalized":
                 textInput.value = toCapitalizedCase(value);
+                break;
+
+            case "camel":
+                textInput.value = toCamelCase(value);
+                break;
+
+            case "pascal":
+                textInput.value = toPascalCase(value);
+                break;
+
+            case "snake":
+                textInput.value = toSnakeCase(value);
+                break;
+
+            case "kebab":
+                textInput.value = toKebabCase(value);
+                break;
+
+            case "constant":
+                textInput.value = toConstantCase(value);
                 break;
         }
 
