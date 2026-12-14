@@ -1,0 +1,59 @@
+# The Converter Tool
+
+Free online text tools that run in the browser: text case conversion, word and character counting, Base64 and URL encoding/decoding, binary and hex conversion, sorting, cleaning and formatting text. No signup; text is processed locally and never uploaded.
+
+## Tools and guides
+
+- [Theconvertertool.Com](https://theconvertertool.com/)
+- [Alphabetical Sorter](https://theconvertertool.com/alphabetical-sorter.html)
+- [Base64 Decoder](https://theconvertertool.com/base64-decoder.html)
+- [Base64 Encoder](https://theconvertertool.com/base64-encoder.html)
+- [Base64 Encoder Article](https://theconvertertool.com/base64-encoder-article.html)
+- [Character Counter](https://theconvertertool.com/character-counter.html)
+- [Character Counter Article](https://theconvertertool.com/character-counter-article.html)
+- [Decimal To Hex](https://theconvertertool.com/decimal-to-hex.html)
+- [Html Entity Encoder](https://theconvertertool.com/html-entity-encoder.html)
+- [Html Entity Encoder Article](https://theconvertertool.com/html-entity-encoder-article.html)
+- [Letter Counter](https://theconvertertool.com/letter-counter.html)
+- [Line Break Remover](https://theconvertertool.com/line-break-remover.html)
+- [Line Counter](https://theconvertertool.com/line-counter.html)
+- [Reading Time Calculator](https://theconvertertool.com/reading-time-calculator.html)
+- [Sentence Counter](https://theconvertertool.com/sentence-counter.html)
+- [Sentence Counter Article](https://theconvertertool.com/sentence-counter-article.html)
+- [Text Case Converter Article](https://theconvertertool.com/text-case-converter-article.html)
+- [Text Cleaner](https://theconvertertool.com/text-cleaner.html)
+- [Text Formatter](https://theconvertertool.com/text-formatter.html)
+- [Text Formatter Article](https://theconvertertool.com/text-formatter-article.html)
+- [Text Reverser](https://theconvertertool.com/text-reverser.html)
+- [Text To Binary](https://theconvertertool.com/text-to-binary.html)
+- [Text To Binary Article](https://theconvertertool.com/text-to-binary-article.html)
+- [Title Capitalization](https://theconvertertool.com/title-capitalization.html)
+- [Title Capitalization Article](https://theconvertertool.com/title-capitalization-article.html)
+- [Url Decoder](https://theconvertertool.com/url-decoder.html)
+- [Url Decoder Article](https://theconvertertool.com/url-decoder-article.html)
+- [Whitespace Remover](https://theconvertertool.com/whitespace-remover.html)
+- [Whitespace Remover Article](https://theconvertertool.com/whitespace-remover-article.html)
+- [Word Counter](https://theconvertertool.com/word-counter.html)
+- [Word Counter Article](https://theconvertertool.com/word-counter-article.html)
+- [Word Frequency Counter](https://theconvertertool.com/word-frequency-counter.html)
+- [About](https://theconvertertool.com/about.html)
+- [Contact](https://theconvertertool.com/contact.html)
+- [Privacy Policy](https://theconvertertool.com/privacy-policy.html)
+- [Terms](https://theconvertertool.com/terms.html)
+- [Text Reverser Article](https://theconvertertool.com/text-reverser-article.html)
+- [Letter Counter Article](https://theconvertertool.com/letter-counter-article.html)
+- [Line Counter Article](https://theconvertertool.com/line-counter-article.html)
+- [Word Frequency Counter Article](https://theconvertertool.com/word-frequency-counter-article.html)
+- [Alphabetical Sorter Article](https://theconvertertool.com/alphabetical-sorter-article.html)
+- [Decimal To Hex Article](https://theconvertertool.com/decimal-to-hex-article.html)
+- [Line Break Remover Article](https://theconvertertool.com/line-break-remover-article.html)
+- [Reading Time Calculator Article](https://theconvertertool.com/reading-time-calculator-article.html)
+- [Text Cleaner Article](https://theconvertertool.com/text-cleaner-article.html)
+- [Url Encoder](https://theconvertertool.com/url-encoder.html)
+- [Html Entity Decoder](https://theconvertertool.com/html-entity-decoder.html)
+- [Hex To Decimal](https://theconvertertool.com/hex-to-decimal.html)
+
+## Notes
+
+- Each tool page starts with a short direct answer and a worked example.
+- FAQ sections on each page match the FAQPage structured data on that page.

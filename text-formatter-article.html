@@ -53,51 +53,51 @@
     <!-- FAQ JSON-LD Schema -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "How do I format lines for a SQL WHERE IN clause?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Paste your values into the tool, add a single quote as the prefix and a single quote plus a comma as the suffix, then join the lines with commas and wrap the result in parentheses. That turns a plain column of values into a list like ('apple','banana','cherry'), ready to paste into your query."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Does adding line numbers replace existing text?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "No. Line numbers are added in front of each line, and the original text stays exactly as it was. You can remove the numbers again by formatting the numbered text back, or just keep a copy of the original."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Can I combine prefixes, suffixes, and indentations at the same time?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. The tool applies all the options you pick in a single pass, so you can add a prefix, a suffix and an indent together instead of running the text through three times."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Does this tool work on blank or empty lines?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. Blank lines are handled by the option you choose: they can be kept, skipped, or removed entirely. If you want a compact list with no gaps, use the remove blank lines option."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Is there a limit on the number of lines I can format?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "There is no set limit. The tool runs in your browser, so very large pastes depend on your machine, but ordinary lists of hundreds or thousands of lines format instantly."
-                }
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "How do I format lines for a SQL WHERE IN clause?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Paste your values into the tool, add a single quote as the prefix and a single quote plus a comma as the suffix, then join the lines with commas and wrap the result in parentheses. That turns a plain column of values into a list like ('apple','banana','cherry'), ready to paste into your query."
             }
-        ]
-    }
+        },
+        {
+            "@type": "Question",
+            "name": "Does adding line numbers replace existing text?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Line numbers are added in front of each line, and the original text stays exactly as it was. You can remove the numbers again by formatting the numbered text back, or just keep a copy of the original."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can I combine prefixes, suffixes, and indentations at the same time?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The tool applies all the options you pick in a single pass, so you can add a prefix, a suffix and an indent together instead of running the text through three times."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does this tool work on blank or empty lines?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Blank lines are handled by the option you choose: they can be kept, skipped, or removed entirely. If you want a compact list with no gaps, use the remove blank lines option."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is there a limit on the number of lines I can format?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "There is no set limit. The tool runs in your browser, so very large pastes depend on your machine, but ordinary lists of hundreds or thousands of lines format instantly."
+            }
+        }
+    ]
+}
     </script>
     <style>
 /* Editorial Knowledge Base Styling */
@@ -263,6 +263,7 @@ body { line-height: 1.7; }
         <p class="hero-subtitle">
             A practical guide to text formatting: how to clean up pasted text, number lines, build SQL lists and fix spacing in seconds.
         </p>
+            <p class="direct-answer" style="max-width:820px;margin:14px auto 0;line-height:1.65;"><strong>Quick answer:</strong> Formatting text by hand — fixing double spaces, uneven paragraph gaps and random capitals — is slow and easy to miss. A formatter applies those fixes uniformly in one pass. The practical order is: clean the text first, format second, then proofread once. That sequence produces consistent documents from messy source material quickly.</p>
     </div>
 </section>
 

@@ -53,51 +53,51 @@
     <!-- FAQ JSON-LD Schema -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "Which characters must be escaped in HTML?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Always escape the less-than sign, the greater-than sign and the ampersand, because they have special meaning in markup. Escape double quotes inside attribute values, and single quotes inside single-quoted attributes. Ordinary letters, numbers and punctuation need no escaping."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What is the difference between named, decimal, and hexadecimal entities?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "All three show the same character. A named entity uses a word, like &copy; for the copyright sign. A decimal entity uses the character's decimal code, like &#169;. A hexadecimal entity uses its hex code, like &#xA9;. Named entities are easiest to read, while numbers work for every character, including ones with no name."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Does encoding HTML entities prevent Cross-Site Scripting?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "It helps, because encoded markup is shown as text instead of running as code. But it is only one layer of defence. It has to be applied everywhere user input is displayed, and it should be paired with input validation and a content security policy for real protection."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Why does an unescaped ampersand break HTML validators?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "An ampersand starts an entity, so a validator reads \"Tom & Jerry\" as the start of an entity called \" Jerry\" and flags it as an error. Writing \"Tom &amp; Jerry\" in the source removes the ambiguity and the page validates cleanly."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Can this tool decode HTML entities back into regular characters?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. Paste encoded text into the tool and switch to decode mode. Named, decimal and hexadecimal entities all decode back into the plain characters, ready to paste into a document."
-                }
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Which characters must be escaped in HTML?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Always escape the less-than sign, the greater-than sign and the ampersand, because they have special meaning in markup. Escape double quotes inside attribute values, and single quotes inside single-quoted attributes. Ordinary letters, numbers and punctuation need no escaping."
             }
-        ]
-    }
+        },
+        {
+            "@type": "Question",
+            "name": "What is the difference between named, decimal, and hexadecimal entities?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "All three show the same character. A named entity uses a word, like © for the copyright sign. A decimal entity uses the character's decimal code, like ©. A hexadecimal entity uses its hex code, like ©. Named entities are easiest to read, while numbers work for every character, including ones with no name."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does encoding HTML entities prevent Cross-Site Scripting?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It helps, because encoded markup is shown as text instead of running as code. But it is only one layer of defence. It has to be applied everywhere user input is displayed, and it should be paired with input validation and a content security policy for real protection."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Why does an unescaped ampersand break HTML validators?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An ampersand starts an entity, so a validator reads \"Tom & Jerry\" as the start of an entity called \" Jerry\" and flags it as an error. Writing \"Tom & Jerry\" in the source removes the ambiguity and the page validates cleanly."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can this tool decode HTML entities back into regular characters?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Paste encoded text into the tool and switch to decode mode. Named, decimal and hexadecimal entities all decode back into the plain characters, ready to paste into a document."
+            }
+        }
+    ]
+}
     </script>
     <style>
 /* Editorial Knowledge Base Styling */
@@ -263,6 +263,7 @@ body { line-height: 1.7; }
         <p class="hero-subtitle">
             A practical guide to HTML entities: which characters must be escaped, how named, decimal and hex entities differ, and how to show code on a web page.
         </p>
+            <p class="direct-answer" style="max-width:820px;margin:14px auto 0;line-height:1.65;"><strong>Quick answer:</strong> HTML entities let you show reserved characters safely on a web page. Without encoding, the browser reads &lt; as the start of a tag and your text disappears or breaks the layout. Encoding turns &lt; into &amp;amp;lt; and &amp;amp; into &amp;amp;amp;, so readers see exactly what you typed. It is essential when publishing code examples.</p>
     </div>
 </section>
 

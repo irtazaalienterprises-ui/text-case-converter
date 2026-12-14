@@ -89,6 +89,7 @@
             <p class="hero-text">
                 Count letters, vowels, and consonants — and see which letters you use most. Free, instant, and private.
             </p>
+            <p class="direct-answer" style="max-width:820px;margin:14px auto 0;line-height:1.65;"><strong>Quick answer:</strong> A letter counter counts only alphabetic letters, ignoring spaces, numbers and punctuation. “The quick brown fox jumps over the lazy dog.” contains 35 letters, even though it has 44 characters in total. Because that sentence is a pangram, its letter-frequency table shows every letter from a to z at least once.</p>
 
             <section id="counter" class="converter-card">
                 <div class="tool-header">
@@ -241,17 +242,59 @@
 
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {"@type": "Question", "name": "Is this letter counter free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, completely free. No account, no trial, no catch. Count as many letters as you like."}},
-            {"@type": "Question", "name": "Are uppercase and lowercase letters counted together?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Uppercase A and lowercase a are counted together in the frequency totals."}},
-            {"@type": "Question", "name": "Which characters are considered vowels?", "acceptedAnswer": {"@type": "Answer", "text": "The standard English vowels — A, E, I, O, U — in both upper and lower case. Every other letter is counted as a consonant."}},
-            {"@type": "Question", "name": "Does it count numbers and spaces?", "acceptedAnswer": {"@type": "Answer", "text": "Numbers, spaces, and symbols are not letters, so they are counted separately as Non-Letters. The letter count itself is A to Z only."}},
-            {"@type": "Question", "name": "Is my text stored or sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser. Your text is never uploaded, stored, or shared. Close the page and it is gone."}},
-            {"@type": "Question", "name": "Does this work on mobile?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It works on Android, iPhone, tablets, and computers. Just open the page, paste your text, and check the count."}}
-        ]
-    }
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Is this letter counter free?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, completely free. No account, no trial, no catch. Count as many letters as you like."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Are uppercase and lowercase letters counted together?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Uppercase “A” and lowercase “a” are counted together in the frequency totals. The tool counts all alphabetic characters, whatever their case."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Which characters are considered vowels?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The standard English vowels — A, E, I, O, U — in both upper and lower case. Every other letter is counted as a consonant."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does it count numbers and spaces?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Numbers, spaces, and symbols are not letters, so they are counted separately as “Non-Letters”. The letter count itself is A to Z only."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is my text stored or sent anywhere?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Everything runs in your browser. Your text is never uploaded, stored, or shared. Close the page and it is gone."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does this work on mobile?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. It works on Android, iPhone, tablets, and computers. Just open the page, paste your text, and check the count."
+            }
+        }
+    ]
+}
     </script>
 
     <section class="tools-section">

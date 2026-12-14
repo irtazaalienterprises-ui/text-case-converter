@@ -53,51 +53,51 @@
     <!-- FAQ JSON-LD Schema -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "Why do spaces in URLs sometimes appear as %20 and other times as a plus?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Both mean a space, but in different places. In a query string, web forms encode a space as a plus, so \"hello+world\" means \"hello world\". Everywhere else in a URL, a space is encoded as %20. If you want a space that works in every part of an address, use %20."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What characters are considered reserved in URLs?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Reserved characters have a special job in a URL: : / ? # [ ] @ ! $ & ' ( ) * + , ; and =. They mark the scheme, the path, the query string and the fragment. When one of them is part of your data instead of structure, it must be encoded, or the browser will read it as structure."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Can this tool decode malformed or partially encoded URLs?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. The tool decodes every valid percent code it finds and leaves the rest alone. A lone percent sign with no two hex digits after it stays as it is, so a half-encoded address still decodes as far as it safely can."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Does the URL decoder handle international characters and emojis?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. Non-English characters and emojis are encoded as UTF-8 byte sequences, and the decoder reads those sequences back into the original characters, so an encoded emoji comes back as the emoji itself."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Is my URL data stored on your server?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "No. Decoding runs entirely in your browser. Your links are never uploaded, stored or logged, so tracking IDs and tokens in your URLs stay private."
-                }
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Why do spaces in URLs sometimes appear as %20 and other times as a plus?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Both mean a space, but in different places. In a query string, web forms encode a space as a plus, so \"hello+world\" means \"hello world\". Everywhere else in a URL, a space is encoded as %20. If you want a space that works in every part of an address, use %20."
             }
-        ]
-    }
+        },
+        {
+            "@type": "Question",
+            "name": "What characters are considered reserved in URLs?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Reserved characters have a special job in a URL: : / ? # [ ] @ ! $ & ' ( ) * + , ; and =. They mark the scheme, the path, the query string and the fragment. When one of them is part of your data instead of structure, it must be encoded, or the browser will read it as structure."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can this tool decode malformed or partially encoded URLs?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The tool decodes every valid percent code it finds and leaves the rest alone. A lone percent sign with no two hex digits after it stays as it is, so a half-encoded address still decodes as far as it safely can."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does the URL decoder handle international characters and emojis?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Non-English characters and emojis are encoded as UTF-8 byte sequences, and the decoder reads those sequences back into the original characters, so an encoded emoji comes back as the emoji itself."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is my URL data stored on your server?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Decoding runs entirely in your browser. Your links are never uploaded, stored or logged, so tracking IDs and tokens in your URLs stay private."
+            }
+        }
+    ]
+}
     </script>
     <style>
 /* Editorial Knowledge Base Styling */
@@ -263,6 +263,7 @@ body { line-height: 1.7; }
         <p class="hero-subtitle">
             A practical guide to URL decoding: what percent-encoding means, when to decode, when to encode, and how to fix a messy link.
         </p>
+            <p class="direct-answer" style="max-width:820px;margin:14px auto 0;line-height:1.65;"><strong>Quick answer:</strong> Percent-encoding hides readable text inside URLs: %20 is a space, %26 is &amp;, %3F is ?. A decoder restores the original wording so you can audit links before clicking or sharing them. Note the plus sign: in query strings + often means a space, while in path segments it is a literal plus.</p>
     </div>
 </section>
 

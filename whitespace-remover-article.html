@@ -53,51 +53,51 @@
     <!-- FAQ JSON-LD Schema -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "What is the difference between Collapse Multiple Spaces and Remove ALL Spaces?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Collapse turns any run of spaces into a single space, so \"Hello    world\" becomes \"Hello world\" and the sentence stays readable. Remove all deletes every space, so the same text becomes \"Helloworld\". Use collapse for prose and remove all only for codes or IDs."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Does Trim Lines delete empty blank lines?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "No. Trim removes the leading and trailing spaces on each line, but a line that is already empty stays empty. To delete the blank lines themselves, use the remove blank lines option, which turns a list with gaps into a compact list."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "How does this tool handle tab characters?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Tabs can be removed or converted to spaces, depending on the mode you pick. Converting is the safer choice for code, where indentation matters, while removing is fine for pasted lists where tabs are just leftover separators."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Will removing whitespace damage non-English text or emojis?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "No. Letters, accented characters and emojis are left alone. Only spacing characters are touched, so text in any language comes out with the same words, just cleaner spacing."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Is my pasted text secure and private?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. Everything runs in your browser. Your text is never uploaded, stored or logged, so customer lists, log files and private messages stay on your own machine."
-                }
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "What is the difference between Collapse Multiple Spaces and Remove ALL Spaces?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Collapse turns any run of spaces into a single space, so \"Hello    world\" becomes \"Hello world\" and the sentence stays readable. Remove all deletes every space, so the same text becomes \"Helloworld\". Use collapse for prose and remove all only for codes or IDs."
             }
-        ]
-    }
+        },
+        {
+            "@type": "Question",
+            "name": "Does Trim Lines delete empty blank lines?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Trim removes the leading and trailing spaces on each line, but a line that is already empty stays empty. To delete the blank lines themselves, use the remove blank lines option, which turns a list with gaps into a compact list."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How does this tool handle tab characters?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tabs can be removed or converted to spaces, depending on the mode you pick. Converting is the safer choice for code, where indentation matters, while removing is fine for pasted lists where tabs are just leftover separators."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Will removing whitespace damage non-English text or emojis?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Letters, accented characters and emojis are left alone. Only spacing characters are touched, so text in any language comes out with the same words, just cleaner spacing."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is my pasted text secure and private?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Everything runs in your browser. Your text is never uploaded, stored or logged, so customer lists, log files and private messages stay on your own machine."
+            }
+        }
+    ]
+}
     </script>
     <style>
 /* Editorial Knowledge Base Styling */
@@ -263,6 +263,7 @@ body { line-height: 1.7; }
         <p class="hero-subtitle">
             A practical guide to whitespace: what it is, where messy spacing comes from, and how to clean it without breaking your text.
         </p>
+            <p class="direct-answer" style="max-width:820px;margin:14px auto 0;line-height:1.65;"><strong>Quick answer:</strong> Extra whitespace is invisible but harmful: double spaces look sloppy, trailing spaces break exact-match searches, and blank lines bloat documents. A whitespace remover collapses runs of spaces to one and trims line ends in a single pass. Before cleaning data for import, removing whitespace prevents “duplicate” records that differ only by spaces.</p>
     </div>
 </section>
 

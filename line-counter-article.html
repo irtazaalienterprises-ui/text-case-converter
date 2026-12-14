@@ -52,7 +52,7 @@
 
     <!-- FAQ JSON-LD Schema -->
     <script type="application/ld+json">
-{
+    {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
@@ -263,6 +263,7 @@ body { line-height: 1.7; }
         <p class="hero-subtitle">
             A practical guide to counting lines: total, blank and non-blank lines, lines in code, CSV and log files, and wc -l, PowerShell and VS Code.
         </p>
+            <p class="direct-answer" style="max-width:820px;margin:14px auto 0;line-height:1.65;"><strong>Quick answer:</strong> Counting lines sounds trivial until blank lines and trailing newlines appear. Text with four visible lines plus a final empty line can report 5, because the last line break starts a new line. Knowing exactly how your counter treats empty lines matters when checking CSV rows, code files, or lists before an import.</p>
     </div>
 </section>
 

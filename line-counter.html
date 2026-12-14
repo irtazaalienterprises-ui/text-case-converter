@@ -89,6 +89,7 @@
             <p class="hero-text">
                 Count lines, spot the empty ones, and add line numbers in one click — free, instant, and private.
             </p>
+            <p class="direct-answer" style="max-width:820px;margin:14px auto 0;line-height:1.65;"><strong>Quick answer:</strong> A line counter counts how many lines your text contains, splitting at each line break. A five-line list pasted from a spreadsheet returns 5, which helps verify data before importing it. Watch the trailing newline: text ending with a blank line may count one extra empty line, so check before relying on the total.</p>
 
             <section id="counter" class="converter-card">
                 <div class="tool-header">
@@ -239,17 +240,59 @@
 
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {"@type": "Question", "name": "Is this line counter free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, completely free. No account, no trial, no catch. Count as many lines as you like."}},
-            {"@type": "Question", "name": "How are empty lines calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Empty lines are lines with no text in them, or only spaces. They are counted separately."}},
-            {"@type": "Question", "name": "Can I add or remove line numbers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Use the Toggle Line Numbers button to number every line, or remove the numbers again, in one click."}},
-            {"@type": "Question", "name": "Can I remove empty lines?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Remove Empty Lines button deletes all blank lines from your text, leaving only the lines with content."}},
-            {"@type": "Question", "name": "Is my text stored or sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser. Your text is never uploaded, stored, or shared. Close the page and it is gone."}},
-            {"@type": "Question", "name": "Does this work on mobile?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It works on Android, iPhone, tablets, and computers. Just open the page, paste your text, and check the count."}}
-        ]
-    }
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Is this line counter free?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, completely free. No account, no trial, no catch. Count as many lines as you like."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How are empty lines calculated?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Empty lines are lines with no text in them, or only spaces. They are counted separately, so you can see how many of your lines are actually blank."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can I add or remove line numbers?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Use the “Toggle Line Numbers” button to number every line (1., 2., 3.) — or remove the numbers again — in one click."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can I remove empty lines?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The “Remove Empty Lines” button deletes all blank lines from your text, leaving only the lines with content."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is my text stored or sent anywhere?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Everything runs in your browser. Your text is never uploaded, stored, or shared. Close the page and it is gone."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does this work on mobile?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. It works on Android, iPhone, tablets, and computers. Just open the page, paste your text, and check the count."
+            }
+        }
+    ]
+}
     </script>
 
     <section class="tools-section">

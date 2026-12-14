@@ -54,51 +54,51 @@
     <!-- FAQPage JSON-LD Schema -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "How does text to binary conversion work?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Every character is represented by numerical codes (ASCII or UTF-8). The tool reads each character, converts its numerical byte value into base-2 binary format (0s and 1s), and formats each byte into an 8-bit binary sequence."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What is the difference between ASCII and UTF-8 binary encoding?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "ASCII uses 8 bits (1 byte) for standard English letters, numbers, and symbols. UTF-8 is an extended encoding standard that uses 1 byte for ASCII characters and up to 4 bytes for non-English letters, accented characters, and emojis."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Can I convert binary code back to text?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. Select Binary to Text mode from the dropdown or click Swap Input / Output to instantly decode 8-bit binary strings back into plain text."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What is the binary value for a space or a number?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "A standard space character (' ') has a decimal ASCII value of 32, which equals 00100000 in 8-bit binary. The digit '1' is ASCII 49 (00110001)."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Is my data stored or sent to any server?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "No. All text-to-binary and binary-to-text processing occurs 100% locally inside your web browser using HTML5 and JavaScript. Your input text is never saved or transmitted anywhere."
-                }
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "How does text to binary conversion work?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Every character is represented by numerical codes (ASCII or UTF-8). The tool reads each character, converts its numerical byte value into base-2 binary format (0s and 1s), and formats each byte into an 8-bit binary sequence."
             }
-        ]
-    }
+        },
+        {
+            "@type": "Question",
+            "name": "What is the difference between ASCII and UTF-8 binary encoding?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ASCII uses 8 bits (1 byte) for standard English letters, numbers, and symbols. UTF-8 is an extended encoding standard that uses 1 byte for ASCII characters and up to 4 bytes for non-English letters, accented characters, and emojis."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can I convert binary code back to text?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Select Binary to Text mode from the dropdown or click Swap Input / Output to instantly decode 8-bit binary strings back into plain text."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What is the binary value for a space or a number?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A standard space character (' ') has a decimal ASCII value of 32, which equals 00100000 in 8-bit binary. The digit '1' is ASCII 49 (00110001)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is my data stored or sent to any server?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. All text-to-binary and binary-to-text processing occurs 100% locally inside your web browser using HTML5 and JavaScript. Your input text is never saved or transmitted anywhere."
+            }
+        }
+    ]
+}
     </script>
 </head>
 <body>
@@ -140,6 +140,7 @@
             <p class="hero-text">
                 Convert plain text, numbers, symbols, and Unicode strings into 8-bit binary code (0s and 1s) instantly.
             </p>
+            <p class="direct-answer" style="max-width:820px;margin:14px auto 0;line-height:1.65;"><strong>Quick answer:</strong> A text-to-binary converter turns each character into its byte value written in 0s and 1s. “Hi” becomes 01001000 01101001, because H is 72 and i is 105. Accented letters use two UTF-8 bytes and emoji use four, so output length depends on bytes, not the number of characters you see.</p>
 
             <div class="hero-guide-link" style="margin-top: -24px; margin-bottom: 32px;">
                 <a href="text-to-binary-article.html" style="color: var(--accent); font-weight: 600; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; transition: color 0.2s ease;">Read Text to Binary Guide</a>

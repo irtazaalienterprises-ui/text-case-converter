@@ -213,6 +213,7 @@ body { line-height: 1.7; }
         <p class="hero-subtitle">
             An engineering and editorial guide to character calculation mechanics, whitespace handling, Unicode surrogate pairs, cellular SMS payloads, and verified publishing constraints.
         </p>
+            <p class="direct-answer" style="max-width:820px;margin:14px auto 0;line-height:1.65;"><strong>Quick answer:</strong> Counting characters accurately means knowing whether spaces are included. “The quick brown fox jumps over the lazy dog.” is 44 characters with spaces but only 36 without — an 8-character gap from spaces alone. When a platform sets a character limit, it almost always counts spaces, so check the with-spaces total before publishing.</p>
     </div>
 </section>
 
@@ -624,5 +625,45 @@ gtag("js", new Date());
 gtag("config", "G-SXGC2PG51C");
 </script>
 <script src="js/common.js" defer></script>
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Do spacebars count as characters?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Every press of the spacebar produces an ASCII space character (byte value 32), which counts toward characters with spaces. Our tool separates \"Characters (With Spaces)\" and \"Characters (No Spaces)\" so you can satisfy whichever standard your publisher or client requires."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Why does Google truncate my meta title if it is only 55 characters?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Google evaluates title links using a pixel-width container (~600 pixels on desktop) rather than a rigid character count. Proportional fonts mean that wide uppercase letters (such as \"W\" and \"M\") take up significantly more horizontal space than narrow letters (like \"i\" or \"l\"). Keeping titles under 55 characters with title-casing minimizes truncation risk."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is my pasted text stored or sent across the internet?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Our Character Counter executes 100% locally inside your web browser's JavaScript engine. Your text is never transmitted over HTTP, never sent to external AI servers, and never stored in a database."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What are zero-width characters and do they count?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Zero-width spaces (such as U+200B) and zero-width joiners (U+200D) are non-printing Unicode characters used in typography and emoji combinations. Because they exist in the underlying text string, automated counters register them as characters, even though they remain invisible on the screen."
+            }
+        }
+    ]
+}
+</script>
 </body>
 </html>
